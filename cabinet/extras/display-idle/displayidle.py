@@ -16,6 +16,34 @@ import os, select, signal, subprocess, sys, time
 IGNORE = ("power button", "sleep button", "video bus", "hdmi", "hda ", "pc speaker", "wmi hotkeys", "lid switch")
 LOG = "/var/log/displayidle.log"
 ENV = {**os.environ, "DISPLAY": ":0.0"}
+ES_LAUNCHER = "/usr/bin/emulationstation-standalone"
+ES_FIX = "export SDL_VIDEO_ALLOW_SCREENSAVER=1  # displayidle: let screens sleep"
+
+
+def find_display():
+    """X is usually :0, but after an EmulationStation restart it can come back as :1, :2 ..."""
+    try:
+        socks = [os.path.join("/tmp/.X11-unix", f) for f in os.listdir("/tmp/.X11-unix") if f[1:].isdigit()]
+        newest = max(socks, key=os.path.getmtime)
+        ENV["DISPLAY"] = ":" + os.path.basename(newest)[1:]
+    except Exception:
+        pass
+
+
+def ensure_es_fix():
+    """EmulationStation's SDL wakes the screens every 30 s (XResetScreenSaver) unless this variable is set.
+    The launcher lives in /usr, so a Batocera update removes the line; put it back (takes effect at the next boot)."""
+    try:
+        text = open(ES_LAUNCHER).read()
+        if "SDL_VIDEO_ALLOW_SCREENSAVER" in text:
+            return
+        anchor = "export HOME=/userdata/system\n"
+        if anchor in text:
+            open(ES_LAUNCHER, "w").write(text.replace(anchor, anchor + ES_FIX + "\n", 1))
+            subprocess.run(["batocera-save-overlay"], stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL, timeout=120)
+            log("re-added SDL_VIDEO_ALLOW_SCREENSAVER to the ES launcher (active after next reboot)")
+    except Exception as ex:
+        log(f"could not patch ES launcher: {ex}")
 
 
 def log(msg):
@@ -36,6 +64,7 @@ _outputs = []
 
 def outputs():
     global _outputs
+    find_display()
     try:
         out = subprocess.run(["xrandr", "--listactivemonitors"], capture_output=True, text=True, timeout=5, env=ENV).stdout
         found = [l.split()[-1] for l in out.splitlines()[1:] if l.strip()]
@@ -77,6 +106,7 @@ def guard_loop():
 
 
 def xset(*args):
+    find_display()
     try:
         subprocess.run(["xset", *args], env=ENV, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL, timeout=5)
     except Exception as ex:
@@ -184,6 +214,7 @@ if __name__ == "__main__":
         if pid == 0:
             os.setsid()
             time.sleep(20)                              # let X/EmulationStation come up first
+            ensure_es_fix()
             run(float(setting("displayidle.minutes", "5")) * 60, setting("displayidle.mode", "dpms"))
         open("/var/run/displayidle.pid", "w").write(str(pid))
     elif cmd == "stop":

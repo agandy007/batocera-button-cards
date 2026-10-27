@@ -15,4 +15,8 @@ tail /var/log/displayidle.log
 It puts the monitors into power-save (real sleep). With DPMS off, many monitors look unplugged, and Batocera's hotplug
 handler would restart EmulationStation every minute or so. The handler skips an event while `/tmp/no-hotplug` exists,
 so the service keeps that file in place while the screens sleep and for 20 seconds after they wake, then removes it.
+EmulationStation (through SDL) also tells X "the user is still here" every 30 seconds, which wakes the monitors.
+The service adds `export SDL_VIDEO_ALLOW_SCREENSAVER=1` to `/usr/bin/emulationstation-standalone` (and runs
+`batocera-save-overlay`) so that stops; it takes effect after the next reboot and is re-added if an update removes it.
+
 `batocera-settings-set displayidle.mode black` dims the screens to black instead of sleeping them.
