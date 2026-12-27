@@ -11,7 +11,7 @@ screens sleep and for a while after they wake.
 Why read input devices directly? X's idle timer ignores joysticks, and EmulationStation's screensaver doesn't run
 while a game is open. Reading the encoders/guns/keyboards catches everything, in the menu and in games.
 """
-import os, select, signal, subprocess, sys, time
+import glob, os, select, signal, subprocess, sys, time
 
 IGNORE = ("power button", "sleep button", "video bus", "hdmi", "hda ", "pc speaker", "wmi hotkeys", "lid switch")
 LOG = "/var/log/displayidle.log"
@@ -113,6 +113,95 @@ def xset(*args):
         log(f"xset {' '.join(args)} failed: {ex}")
 
 
+_layout = {}
+
+
+def read_layout():
+    """{output: (mode, pos, primary)} for the outputs X is showing right now."""
+    find_display()
+    lay = {}
+    try:
+        out = subprocess.run(["xrandr"], capture_output=True, text=True, timeout=5, env=ENV).stdout
+    except Exception:
+        return lay
+    for l in out.splitlines():
+        p = l.split()
+        if len(p) > 2 and p[1] == "connected":
+            geo = next((x for x in p[2:4] if "x" in x and "+" in x), None)
+            if geo:
+                size, x, y = geo.split("+")
+                lay[p[0]] = (size, f"{x}x{y}", p[2] == "primary")
+    return lay
+
+
+def overlapping(lay):
+    """Two screens at the same place: the card screen is covering (or covered by) the main one."""
+    places = [pos for _, pos, _ in lay.values()]
+    return len(places) != len(set(places))
+
+
+def remember_layout():
+    """Keep the layout while every connected screen is showing a picture."""
+    global _layout
+    lay = read_layout()
+    if lay and len(lay) >= len(_layout) and not overlapping(lay):
+        _layout = lay
+
+
+def restore_layout():
+    """Waking a monitor can make it drop off and come back; X then leaves it switched off (no mode).
+    Put back any screen that was on before, at its old size and place."""
+    now = read_layout()
+    for o, (size, pos, primary) in _layout.items():
+        if o not in now:
+            args = ["xrandr", "--output", o, "--mode", size, "--pos", pos] + (["--primary"] if primary else [])
+            try:
+                subprocess.run(args, env=ENV, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL, timeout=10)
+                log(f"{o} came back switched off - restored {size} at {pos}")
+            except Exception as ex:
+                log(f"could not restore {o}: {ex}")
+    if overlapping(read_layout()):                      # the viewer places its screen beside the main one when it starts
+        log("screens were on top of each other - restarting the card viewer")
+        subprocess.run("batocera-services stop cardview; sleep 1; batocera-services start cardview", shell=True,
+                       stdin=subprocess.DEVNULL, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+
+
+_menu_restart = -1e9
+
+
+def check_main_screen():
+    """Plugging in or swapping a screen makes Batocera move the menu to it. If global.videooutput names another
+    screen that is on, restart the menu so it goes back there. Never during a game; at most every 10 minutes."""
+    global _menu_restart
+    want = setting("global.videooutput", "")
+    try:
+        current = open("/var/run/switch_screen_current").read().strip()
+    except OSError:
+        return
+    if not want or not current or current == want or want not in read_layout():
+        return
+    if time.monotonic() - _menu_restart < 600:
+        return
+    if subprocess.run(["pgrep", "-f", "emulatorlauncher"], stdout=subprocess.DEVNULL).returncode == 0:
+        return
+    r = subprocess.run(["curl", "-s", "-m", "5", "-o", "/dev/null", "-w", "%{http_code}", "http://127.0.0.1:1234/isIdle"],
+                       capture_output=True, text=True)
+    if r.stdout != "200":                               # menu not up yet, or busy
+        return
+    _menu_restart = time.monotonic()
+    log(f"menu was on {current} instead of {want} - restarting it")
+    subprocess.run(["curl", "-s", "-m", "5", "http://127.0.0.1:1234/quit"], stdout=subprocess.DEVNULL)
+
+
+def restore_later():
+    def go():
+        for delay in (3, 10, 25):
+            time.sleep(delay)
+            restore_layout()
+    import threading
+    threading.Thread(target=go, daemon=True).start()
+
+
 def screens(on, mode):
     global _guard_until
     if mode == "black":
@@ -123,10 +212,23 @@ def screens(on, mode):
         xset("dpms", "force", "on")
         xset("-dpms")
         _guard_until = time.time() + 20                 # monitors re-announce themselves while waking
+        restore_later()
     else:
+        remember_layout()
         xset("dpms", "0", "0", "0")                     # no X timers: X ignores joysticks
         xset("+dpms")
         xset("dpms", "force", "off")
+
+
+def any_screen_on():
+    """True if the kernel shows a connected screen powered on (something other than us woke it)."""
+    for c in glob.glob("/sys/class/drm/card*-*"):
+        try:
+            if open(c + "/status").read().strip() == "connected" and open(c + "/dpms").read().strip() == "On":
+                return True
+        except OSError:
+            pass
+    return False
 
 
 def open_devices(evdev):
@@ -150,6 +252,7 @@ def run(idle_seconds, mode):
     from evdev import ecodes as e
     devs, rescan, last_input, blank = open_devices(evdev), time.time() + 30, time.time(), False
     absinfo = {}
+    recheck = time.time()
     rel_acc, rel_t = 0, time.time()
 
     def restore(*_):
@@ -159,10 +262,13 @@ def run(idle_seconds, mode):
         sys.exit(0)
     signal.signal(signal.SIGTERM, restore)
     signal.signal(signal.SIGINT, restore)
-    log(f"started: {mode} after {idle_seconds:.0f}s, watching {len(devs)} devices")
+    remember_layout()
+    layout_check = time.time() + 60
+    log(f"started: {mode} after {idle_seconds:.0f}s, watching {len(devs)} devices, screens {sorted(_layout)}")
     while True:
         r, _, _ = select.select(list(devs), [], [], 1.0)
         active = False
+        who = None
         for fd in r:
             d = devs.get(fd)
             try:
@@ -189,6 +295,8 @@ def run(idle_seconds, mode):
                         rel_acc += abs(ev.value)
                         if rel_acc > 40:
                             active = True
+                if active and who is None:
+                    who = d.name
             except OSError:                            # device unplugged / recreated
                 devs.pop(fd, None)
         now = time.time()
@@ -196,10 +304,20 @@ def run(idle_seconds, mode):
             last_input = now
             if blank:
                 screens(True, mode); blank = False
-                log("input - displays restored")
+                log(f"input from {who} - displays restored")
         elif not blank and now - last_input >= idle_seconds:
             screens(False, mode); blank = True
             log("idle - displays blanked")
+        if blank and mode != "black" and now >= recheck:   # something else woke a screen: put it back to sleep
+            recheck = now + 5
+            if any_screen_on():
+                screens(False, mode)
+                log("screen was switched on while asleep - back to sleep")
+        if not blank and now >= layout_check:          # awake: a screen that lost its picture gets it back
+            layout_check = now + 60
+            restore_layout()
+            check_main_screen()
+            remember_layout()
         if now >= rescan:                              # pick up re-plugged/recreated devices (e.g. Sinden guns)
             for fd, d in open_devices(evdev).items():
                 if all(x.path != d.path for x in devs.values()):

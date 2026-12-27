@@ -1,5 +1,5 @@
 #!/bin/bash
-# Batocera service: full-screen button-card viewer on the second display (HDMI-2).
+# Batocera service: full-screen button-card viewer on the second display (cardview.output, default HDMI-2).
 # Enable with: batocera-services enable cardview ; start with: batocera-services start cardview
 SOCK=/var/run/cardview.sock
 PIDFILE=/var/run/cardview.pid
@@ -8,19 +8,51 @@ OUTPUT=$(batocera-settings-get cardview.output); [ -z "$OUTPUT" ] && OUTPUT=HDMI
 case "$1" in
   start)
     export DISPLAY=:0.0
+    # X cookie that works whatever the hostname is now (DHCP can rename the box after X started)
+    # Files can hold stale cookies from an earlier X session, so try each cookie and keep the one X accepts.
+    XA=/var/run/cardview.xauth; : > "$XA"
+    for i in $(seq 1 30); do
+      for f in $(ls -t "$XAUTHORITY" /var/lib/.Xauthority /userdata/system/.serverauth.* 2>/dev/null); do
+        for line in $(xauth -f "$f" nlist 2>/dev/null | sed -e 's/^..../ffff/' | tr ' ' '|'); do
+          : > "$XA.try"; echo "$line" | tr '|' ' ' | xauth -f "$XA.try" nmerge - 2>/dev/null
+          XAUTHORITY="$XA.try" xrandr >/dev/null 2>&1 && { mv "$XA.try" "$XA"; break 3; }
+        done
+      done
+      sleep 2
+    done
+    rm -f "$XA.try"
+    [ -s "$XA" ] && export XAUTHORITY="$XA"
     # wait for X and the second screen
     for i in $(seq 1 60); do xrandr 2>/dev/null | grep -q "^${OUTPUT} connected" && break; sleep 2; done
     xrandr 2>/dev/null | grep -q "^${OUTPUT} connected" || exit 0
     PRIMARY=$(xrandr | awk '/ connected primary/{print $1}')
+    [ -z "$PRIMARY" ] && PRIMARY=$(batocera-settings-get global.videooutput)
+    # the main screen must be on before the card screen is placed next to it; if it was left off
+    # (a monitor that dropped off while asleep), switch it back on instead of taking its place
+    if [ -n "$PRIMARY" ] && [ "$PRIMARY" != "$OUTPUT" ] && ! xrandr | grep -E "^${PRIMARY} connected" | grep -qE "[0-9]+x[0-9]+\+"; then
+      xrandr --output "$PRIMARY" --auto --primary --pos 0x0
+      sleep 1
+    fi
     xrandr --output "$OUTPUT" --auto --right-of "$PRIMARY"
-    sleep 1
-    GEOM=$(xrandr | grep "^${OUTPUT} connected" | grep -oE "[0-9]+x[0-9]+\+[0-9]+\+[0-9]+")
+    # wait until the output really has a position; never open the window without one (it would cover the main screen)
+    GEOM=""
+    for i in $(seq 1 20); do
+      GEOM=$(xrandr | grep "^${OUTPUT} connected" | grep -oE "[0-9]+x[0-9]+\+[0-9]+\+[0-9]+")
+      [ -n "$GEOM" ] && break
+      sleep 0.5
+    done
+    [ -z "$GEOM" ] && exit 0
     rm -f "$SOCK"
     mpv --idle=yes --force-window=yes --no-border --geometry="$GEOM" \
         --image-display-duration=inf --keep-open=yes --osd-level=0 \
-        --no-input-default-bindings --input-vo-keyboard=no --no-audio --title=cardview \
+        --no-input-default-bindings --input-vo-keyboard=no --no-audio --title=cardview --stop-screensaver=no \
         --input-ipc-server="$SOCK" "$CARDS/_default.png" >/dev/null 2>&1 &
     echo $! > "$PIDFILE"
+    # mpv grabs input focus when its window appears; give it back to the menu, or ES may ignore the joysticks
+    ( for i in $(seq 1 20); do xdotool search --name "^cardview$" >/dev/null 2>&1 && break; sleep 0.5; done
+      ES_WIN=$(for w in $(xdotool search --pid "$(pidof emulationstation | cut -d" " -f1)" 2>/dev/null); do
+                 [ "$(xdotool getwindowname "$w" 2>/dev/null)" = "EmulationStation" ] && echo "$w"; done | head -1)
+      [ -n "$ES_WIN" ] && xdotool windowactivate "$ES_WIN" 2>/dev/null ) &
     ;;
   stop)
     [ -f "$PIDFILE" ] && kill "$(cat $PIDFILE)" 2>/dev/null; rm -f "$PIDFILE" "$SOCK"
