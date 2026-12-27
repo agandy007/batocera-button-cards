@@ -1,6 +1,11 @@
 {
  "_comment": "Per emulator core: RetroPad button -> the name printed on the original controller/cabinet. Written once per core; reused on every cabinet. Keys are RetroArch RetroPad names (b a y x l r select start).",
  "cores": {
+   "melonds": {"label": "Nintendo DS", "buttons": {"b": "B", "a": "A", "y": "Y", "x": "X", "l": "L", "r": "R", "select": "SELECT", "start": "START"}},
+   "mednafen_supergrafx": {"label": "SuperGrafx", "buttons": {"b": "II", "a": "I", "select": "SELECT", "start": "RUN"}},
+   "stella": {"label": "Atari 2600", "buttons": {"b": "FIRE", "select": "SELECT", "start": "RESET"}},
+   "mednafen_lynx": {"label": "Atari Lynx", "buttons": {"b": "B", "a": "A", "l": "OPTION 1", "r": "OPTION 2", "start": "PAUSE"}, "verify": true},
+   "puae": {"label": "Amiga", "buttons": {"b": "FIRE", "a": "FIRE 2", "y": "GREEN", "x": "YELLOW", "l": "REW", "r": "FF", "start": "PLAY"}, "verify": true},
   "mame078plus": {
    "label": "Arcade",
    "buttons": {
@@ -192,7 +197,12 @@
   "KEY_F9": "Load",
   "KEY_LEFTCTRL+KEY_R": "Restart",
   "KEY_F12": "Screenshot",
-  "KEY_LEFTCTRL+KEY_A": "Restart level"
+  "KEY_LEFTCTRL+KEY_A": "Restart level",
+  "KEY_EXIT": "Exit game",
+  "KEY_MENU": "Pause menu",
+  "KEY_SAVE": "Save",
+  "KEY_SEND": "Load",
+  "KEY_RESTART": "Reset"
  },
  "es_functions": {
   "_comment": "EmulationStation (Batocera v38) game-list functions by ES input name - confirmed on the cabinet help bar.",

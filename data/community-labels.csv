@@ -1,7 +1,278 @@
 system,rom,button,label,source
 c64,fix_it_felix_64,FIRE,Fix (hammer),knowledge
+gamegear,"Ax Battler - A Legend of Golden Axe (USA, Europe, Brazil)",B,Attack,knowledge
+gamegear,"Ax Battler - A Legend of Golden Axe (USA, Europe, Brazil)",C,Jump,knowledge
+gamegear,"Columns (USA, Europe)",B,Shift jewels,knowledge
+gamegear,"Columns (USA, Europe)",C,Shift jewels,knowledge
+gamegear,"Dr. Robotnik's Mean Bean Machine (USA, Europe)",B,Rotate left,knowledge
+gamegear,"Dr. Robotnik's Mean Bean Machine (USA, Europe)",C,Rotate right,knowledge
+gamegear,Fatal Fury Special (Europe),B,Punch,knowledge
+gamegear,Fatal Fury Special (Europe),C,Kick,knowledge
+gamegear,"Land of Illusion Starring Mickey Mouse (USA, Europe)",B,Pick up / Throw,knowledge
+gamegear,"Land of Illusion Starring Mickey Mouse (USA, Europe)",C,Jump,knowledge
+gamegear,Mega Man (USA),B,Fire,knowledge
+gamegear,Mega Man (USA),C,Jump,knowledge
+gamegear,Ristar - The Shooting Star (World),B,Grab,knowledge
+gamegear,Ristar - The Shooting Star (World),C,Jump,knowledge
+gamegear,"Shinobi (USA, Europe)",B,Attack,knowledge
+gamegear,"Shinobi (USA, Europe)",C,Jump,knowledge
+gamegear,Shinobi II - The Silent Fury (World) (Ja),B,Attack,knowledge
+gamegear,Shinobi II - The Silent Fury (World) (Ja),C,Jump,knowledge
+gamegear,"Sonic Chaos (USA, Europe)",B,Jump,knowledge
+gamegear,"Sonic Chaos (USA, Europe)",C,Jump,knowledge
+gamegear,Sonic The Hedgehog (World) (Rev 1),B,Jump,knowledge
+gamegear,Sonic The Hedgehog (World) (Rev 1),C,Jump,knowledge
+gamegear,"Sonic The Hedgehog - Triple Trouble (USA, Europe)",B,Jump,knowledge
+gamegear,"Sonic The Hedgehog - Triple Trouble (USA, Europe)",C,Jump,knowledge
+gamegear,"Tails Adventures (World) (En,Ja)",B,Use item,knowledge
+gamegear,"Tails Adventures (World) (En,Ja)",C,Jump,knowledge
+gamegear,Wonder Boy - The Dragon's Trap (Europe),B,Attack,knowledge
+gamegear,Wonder Boy - The Dragon's Trap (Europe),C,Jump,knowledge
+gb,"Avenging Spirit (USA, Europe)",A,Jump,knowledge
+gb,"Avenging Spirit (USA, Europe)",B,Fire,knowledge
+gb,"Balloon Kid (USA, Europe)",A,Flap,knowledge
+gb,"Balloon Kid (USA, Europe)",B,Release balloons,knowledge
+gb,Batman - The Video Game (World),A,Jump,knowledge
+gb,Batman - The Video Game (World),B,Fire,knowledge
+gb,Bionic Commando (USA),A,Bionic arm,knowledge
+gb,Bionic Commando (USA),B,Fire,knowledge
+gb,"Bomberman GB (USA, Europe)",A,Bomb,knowledge
+gb,"Bomberman GB (USA, Europe)",B,Special,knowledge
+gb,"Castlevania Adventure, The (USA)",A,Jump,knowledge
+gb,"Castlevania Adventure, The (USA)",B,Whip,knowledge
+gb,"Castlevania II - Belmont's Revenge (USA, Europe)",A,Jump,knowledge
+gb,"Castlevania II - Belmont's Revenge (USA, Europe)",B,Whip,knowledge
+gb,"Castlevania Legends (USA, Europe)",A,Jump,knowledge
+gb,"Castlevania Legends (USA, Europe)",B,Whip,knowledge
+gb,Contra - The Alien Wars (USA),A,Jump,knowledge
+gb,Contra - The Alien Wars (USA),B,Fire,knowledge
+gb,Donkey Kong (World) (Rev A),A,Jump,knowledge
+gb,Donkey Kong (World) (Rev A),B,Pick up / Throw,knowledge
+gb,"Donkey Kong Land (USA, Europe)",A,Jump,knowledge
+gb,"Donkey Kong Land (USA, Europe)",B,Roll / Run,knowledge
+gb,"Donkey Kong Land 2 (USA, Europe)",A,Jump,knowledge
+gb,"Donkey Kong Land 2 (USA, Europe)",B,Roll / Run,knowledge
+gb,"Donkey Kong Land III (USA, Europe) (Rev A)",A,Jump,knowledge
+gb,"Donkey Kong Land III (USA, Europe) (Rev A)",B,Roll / Run,knowledge
+gb,Dr. Mario (World) (Rev A),A,Rotate right,knowledge
+gb,Dr. Mario (World) (Rev A),B,Rotate left,knowledge
+gb,DuckTales (USA),A,Jump,knowledge
+gb,DuckTales (USA),B,Cane / Pogo,knowledge
+gb,DuckTales 2 (USA),A,Jump,knowledge
+gb,DuckTales 2 (USA),B,Cane / Pogo,knowledge
+gb,"Elevator Action (USA, Europe)",A,Jump,knowledge
+gb,"Elevator Action (USA, Europe)",B,Fire,knowledge
+gb,Final Fantasy Adventure (USA),A,Attack,knowledge
+gb,Final Fantasy Adventure (USA),B,Item,knowledge
+gb,"Gargoyle's Quest (USA, Europe)",A,Jump / Hover,knowledge
+gb,"Gargoyle's Quest (USA, Europe)",B,Fire,knowledge
+gb,Harvest Moon GB (USA),A,Talk / Pick up,knowledge
+gb,Harvest Moon GB (USA),B,Use tool,knowledge
+gb,"Kid Dracula (USA, Europe)",A,Jump,knowledge
+gb,"Kid Dracula (USA, Europe)",B,Fire,knowledge
+gb,"King of Fighters '95, The (USA)",A,Kick,knowledge
+gb,"King of Fighters '95, The (USA)",B,Punch,knowledge
+gb,"Kirby's Dream Land (USA, Europe)",A,Jump / Float,knowledge
+gb,"Kirby's Dream Land (USA, Europe)",B,Inhale,knowledge
+gb,"Kirby's Dream Land 2 (USA, Europe)",A,Jump / Float,knowledge
+gb,"Kirby's Dream Land 2 (USA, Europe)",B,Inhale,knowledge
+gb,"Kirby's Pinball Land (USA, Europe)",A,Right flipper,knowledge
+gb,"Kirby's Pinball Land (USA, Europe)",B,Left flipper,knowledge
+gb,"Legend of Zelda, The - Link's Awakening (USA, Europe) (Rev B)",A,Item A,knowledge
+gb,"Legend of Zelda, The - Link's Awakening (USA, Europe) (Rev B)",B,Item B,knowledge
+gb,Mega Man - Dr. Wily's Revenge (USA),A,Jump,knowledge
+gb,Mega Man - Dr. Wily's Revenge (USA),B,Fire,knowledge
+gb,Mega Man II (USA),A,Jump,knowledge
+gb,Mega Man II (USA),B,Fire,knowledge
+gb,Mega Man III (USA),A,Jump,knowledge
+gb,Mega Man III (USA),B,Fire,knowledge
+gb,Mega Man IV (USA),A,Jump,knowledge
+gb,Mega Man IV (USA),B,Fire,knowledge
+gb,Mega Man V (USA),A,Jump,knowledge
+gb,Mega Man V (USA),B,Fire,knowledge
+gb,Metroid II - Return of Samus (World),A,Jump,knowledge
+gb,Metroid II - Return of Samus (World),B,Fire,knowledge
+gb,Operation C (USA),A,Jump,knowledge
+gb,Operation C (USA),B,Fire,knowledge
+gb,Parodius (Europe),A,Power up,knowledge
+gb,Parodius (Europe),B,Fire,knowledge
+gb,"Pokemon - Blue Version (USA, Europe)",A,Confirm / Talk,knowledge
+gb,"Pokemon - Blue Version (USA, Europe)",B,Cancel,knowledge
+gb,"Pokemon - Red Version (USA, Europe)",A,Confirm / Talk,knowledge
+gb,"Pokemon - Red Version (USA, Europe)",B,Cancel,knowledge
+gb,"Pokemon - Yellow Version - Special Pikachu Edition (USA, Europe)",A,Confirm / Talk,knowledge
+gb,"Pokemon - Yellow Version - Special Pikachu Edition (USA, Europe)",B,Cancel,knowledge
+gb,Super Mario Land (World) (Rev A),A,Jump,knowledge
+gb,Super Mario Land (World) (Rev A),B,Run / Fire,knowledge
+gb,"Super Mario Land 2 - 6 Golden Coins (USA, Europe) (Rev B)",A,Jump,knowledge
+gb,"Super Mario Land 2 - 6 Golden Coins (USA, Europe) (Rev B)",B,Run / Fire,knowledge
+gb,"Super R.C. Pro-Am (USA, Europe)",A,Accelerate,knowledge
+gb,"Super R.C. Pro-Am (USA, Europe)",B,Fire,knowledge
+gb,Teenage Mutant Ninja Turtles - Fall of the Foot Clan (USA),A,Jump,knowledge
+gb,Teenage Mutant Ninja Turtles - Fall of the Foot Clan (USA),B,Attack,knowledge
+gb,Tetris (World) (Rev A),A,Rotate right,knowledge
+gb,Tetris (World) (Rev A),B,Rotate left,knowledge
+gb,"Tetris 2 (USA, Europe)",A,Rotate right,knowledge
+gb,"Tetris 2 (USA, Europe)",B,Rotate left,knowledge
+gb,"Tetris Attack (USA, Europe) (Rev A)",A,Swap,knowledge
+gb,"Tetris Attack (USA, Europe) (Rev A)",B,Swap,knowledge
+gb,Trip World (Europe),A,Jump,knowledge
+gb,Trip World (Europe),B,Attack,knowledge
+gb,"Turok - Battle of the Bionosaurs (USA, Europe)",A,Jump,knowledge
+gb,"Turok - Battle of the Bionosaurs (USA, Europe)",B,Fire,knowledge
+gb,Wario Land - Super Mario Land 3 (World),A,Jump,knowledge
+gb,Wario Land - Super Mario Land 3 (World),B,Dash attack,knowledge
+gb,"Wario Land II (USA, Europe)",A,Jump,knowledge
+gb,"Wario Land II (USA, Europe)",B,Dash attack,knowledge
+gba,Advance Guardian Heroes (USA),A,Jump,knowledge
+gba,Advance Guardian Heroes (USA),B,Attack,knowledge
+gba,Advance Guardian Heroes (USA),L,Guard,knowledge
+gba,Advance Guardian Heroes (USA),R,Magic,knowledge
+gba,Advance Wars,A,Confirm,knowledge
+gba,Advance Wars,B,Cancel,knowledge
+gba,Advance Wars II,A,Confirm,knowledge
+gba,Advance Wars II,B,Cancel,knowledge
+gba,Alien Hominid,A,Jump,knowledge
+gba,Alien Hominid,B,Fire,knowledge
+gba,Astro Boy - Omega Factor (USA),A,Jump,knowledge
+gba,Astro Boy - Omega Factor (USA),B,Punch,knowledge
+gba,Astro Boy - Omega Factor (USA),L,Laser,knowledge
+gba,Astro Boy - Omega Factor (USA),R,Dash,knowledge
+gba,"Banjo-Kazooie - Grunty's Revenge (USA, Europe)",A,Jump,knowledge
+gba,"Banjo-Kazooie - Grunty's Revenge (USA, Europe)",B,Attack,knowledge
+gba,Castlevania Aria of Sorrow,A,Jump,knowledge
+gba,Castlevania Aria of Sorrow,B,Attack,knowledge
+gba,Castlevania Aria of Sorrow,L,Soul,knowledge
+gba,Castlevania Aria of Sorrow,R,Backdash,knowledge
+gba,Castlevania Circle of the Moon,A,Jump,knowledge
+gba,Castlevania Circle of the Moon,B,Attack,knowledge
+gba,Castlevania Circle of the Moon,L,DSS card,knowledge
+gba,Castlevania Circle of the Moon,R,Dash,knowledge
+gba,Castlevania Harmony of Dissonance,A,Jump,knowledge
+gba,Castlevania Harmony of Dissonance,B,Attack,knowledge
+gba,Castlevania Harmony of Dissonance,L,Backdash,knowledge
+gba,Castlevania Harmony of Dissonance,R,Backdash,knowledge
+gba,Drill Dozer (USA),A,Jump,knowledge
+gba,Drill Dozer (USA),B,Drill,knowledge
+gba,Drill Dozer (USA),L,Drill (counter),knowledge
+gba,Drill Dozer (USA),R,Drill (clockwise),knowledge
+gba,F-Zero - GP Legend (USA),A,Accelerate,knowledge
+gba,F-Zero - GP Legend (USA),B,Brake,knowledge
+gba,F-Zero - GP Legend (USA),R,Boost,knowledge
+gba,"F-Zero - Maximum Velocity (USA, Europe)",A,Accelerate,knowledge
+gba,"F-Zero - Maximum Velocity (USA, Europe)",B,Brake,knowledge
+gba,"F-Zero - Maximum Velocity (USA, Europe)",R,Boost,knowledge
+gba,Gradius Galaxies (USA),A,Power up,knowledge
+gba,Gradius Galaxies (USA),B,Fire,knowledge
+gba,Gunstar Super Heroes (USA),A,Jump,knowledge
+gba,Gunstar Super Heroes (USA),B,Fire,knowledge
+gba,Gunstar Super Heroes (USA),L,Weapon swap,knowledge
+gba,Gunstar Super Heroes (USA),R,Special,knowledge
+gba,Iridion II (USA),A,Change weapon,knowledge
+gba,Iridion II (USA),B,Fire,knowledge
+gba,Kirby & the Amazing Mirror,A,Jump,knowledge
+gba,Kirby & the Amazing Mirror,B,Inhale / Power,knowledge
+gba,Kirby & the Amazing Mirror,R,Call helpers,knowledge
+gba,Kirby - Nightmare in Dream Land,A,Jump,knowledge
+gba,Kirby - Nightmare in Dream Land,B,Inhale / Power,knowledge
+gba,Legend of Zelda The Minish Cap,A,Item,knowledge
+gba,Legend of Zelda The Minish Cap,B,Sword,knowledge
+gba,Legend of Zelda The Minish Cap,L,Kinstone,knowledge
+gba,Legend of Zelda The Minish Cap,R,Action / Roll,knowledge
+gba,Mario & Luigi - Superstar Saga (USA),A,Mario action,knowledge
+gba,Mario & Luigi - Superstar Saga (USA),B,Luigi action,knowledge
+gba,Mario Kart - Super Circuit,A,Accelerate,knowledge
+gba,Mario Kart - Super Circuit,B,Brake,knowledge
+gba,Mario Kart - Super Circuit,L,Item,knowledge
+gba,Mario Kart - Super Circuit,R,Hop / Drift,knowledge
+gba,"Mario Pinball Land (USA, Australia)",L,Left flipper,knowledge
+gba,"Mario Pinball Land (USA, Australia)",R,Right flipper,knowledge
+gba,Mario vs. Donkey Kong (USA),A,Jump,knowledge
+gba,Mario vs. Donkey Kong (USA),B,Pick up / Throw,knowledge
+gba,Mega Man Zero (USA),A,Jump,knowledge
+gba,Mega Man Zero (USA),B,Main weapon,knowledge
+gba,Mega Man Zero (USA),L,Sub weapon,knowledge
+gba,Mega Man Zero (USA),R,Dash,knowledge
+gba,Mega Man Zero 2 (USA),A,Jump,knowledge
+gba,Mega Man Zero 2 (USA),B,Main weapon,knowledge
+gba,Mega Man Zero 2 (USA),L,Sub weapon,knowledge
+gba,Mega Man Zero 2 (USA),R,Dash,knowledge
+gba,Mega Man Zero 3 (USA),A,Jump,knowledge
+gba,Mega Man Zero 3 (USA),B,Main weapon,knowledge
+gba,Mega Man Zero 3 (USA),L,Sub weapon,knowledge
+gba,Mega Man Zero 3 (USA),R,Dash,knowledge
+gba,Mega Man Zero 4 (USA),A,Jump,knowledge
+gba,Mega Man Zero 4 (USA),B,Main weapon,knowledge
+gba,Mega Man Zero 4 (USA),L,Sub weapon,knowledge
+gba,Mega Man Zero 4 (USA),R,Dash,knowledge
+gba,Metroid Fusion,A,Jump,knowledge
+gba,Metroid Fusion,B,Fire,knowledge
+gba,Metroid Fusion,L,Aim diagonal,knowledge
+gba,Metroid Fusion,R,Missile,knowledge
+gba,Metroid Zero Mission,A,Jump,knowledge
+gba,Metroid Zero Mission,B,Fire,knowledge
+gba,Metroid Zero Mission,L,Aim diagonal,knowledge
+gba,Metroid Zero Mission,R,Missile,knowledge
+gba,Pokemon - Emerald Version,A,Confirm / Talk,knowledge
+gba,Pokemon - Emerald Version,B,Cancel / Run,knowledge
+gba,Pokemon - Fire Red Version,A,Confirm / Talk,knowledge
+gba,Pokemon - Fire Red Version,B,Cancel / Run,knowledge
+gba,Pokemon - Leaf Green Version,A,Confirm / Talk,knowledge
+gba,Pokemon - Leaf Green Version,B,Cancel / Run,knowledge
+gba,Pokemon - Ruby Version,A,Confirm / Talk,knowledge
+gba,Pokemon - Ruby Version,B,Cancel / Run,knowledge
+gba,Pokemon - Sapphire Version,A,Confirm / Talk,knowledge
+gba,Pokemon - Sapphire Version,B,Cancel / Run,knowledge
+gba,Pokemon Pinball - Ruby & Sapphire,L,Left flipper,knowledge
+gba,Pokemon Pinball - Ruby & Sapphire,R,Right flipper,knowledge
+gba,River City Ransom EX (USA),A,Kick,knowledge
+gba,River City Ransom EX (USA),B,Punch,knowledge
+gba,"Sonic Advance (USA) (En,Ja)",A,Jump,knowledge
+gba,"Sonic Advance (USA) (En,Ja)",B,Jump / Spin,knowledge
+gba,"Sonic Advance 2 (USA) (En,Ja,Fr,De,Es,It)",A,Jump,knowledge
+gba,"Sonic Advance 2 (USA) (En,Ja,Fr,De,Es,It)",B,Attack,knowledge
+gba,"Sonic Advance 2 (USA) (En,Ja,Fr,De,Es,It)",R,Trick,knowledge
+gba,Sonic Advance 3 (USA),A,Jump,knowledge
+gba,Sonic Advance 3 (USA),B,Attack,knowledge
+gba,Sonic Advance 3 (USA),R,Tag action,knowledge
+gba,Sonic Pinball Party,L,Left flipper,knowledge
+gba,Sonic Pinball Party,R,Right flipper,knowledge
 gba,SpaceTwins,A,Jump,knowledge
 gba,SpaceTwins,B,Switch twin,knowledge
+gba,"Super Mario Advance (USA, Europe)",A,Jump,knowledge
+gba,"Super Mario Advance (USA, Europe)",B,Pick up / Throw,knowledge
+gba,Super Mario Advance 2 - Super Mario World (USA),A,Jump,knowledge
+gba,Super Mario Advance 2 - Super Mario World (USA),B,Run / Fire,knowledge
+gba,Super Mario Advance 2 - Super Mario World (USA),R,Spin jump,knowledge
+gba,Super Mario Advance 3 - Yoshi's Island (USA),A,Jump,knowledge
+gba,Super Mario Advance 3 - Yoshi's Island (USA),B,Eat,knowledge
+gba,Super Mario Advance 3 - Yoshi's Island (USA),R,Throw egg,knowledge
+gba,Super Mario Advance 4 - Super Mario Bros. 3 (USA),A,Jump,knowledge
+gba,Super Mario Advance 4 - Super Mario Bros. 3 (USA),B,Run / Attack,knowledge
+gba,Wario Land 4,A,Jump,knowledge
+gba,Wario Land 4,B,Dash attack,knowledge
+gbc,Bionic Commando - Elite Forces (USA),A,Bionic arm,knowledge
+gbc,Bionic Commando - Elite Forces (USA),B,Fire,knowledge
+gbc,"Conker's Pocket Tales (USA, Europe)",A,Jump,knowledge
+gbc,"Conker's Pocket Tales (USA, Europe)",B,Attack,knowledge
+gbc,"Donkey Kong Country (USA, Europe)",A,Jump,knowledge
+gbc,"Donkey Kong Country (USA, Europe)",B,Roll / Run,knowledge
+gbc,"Legend of Zelda, The - Link's Awakening DX (USA, Europe) (Rev B)",A,Item A,knowledge
+gbc,"Legend of Zelda, The - Link's Awakening DX (USA, Europe) (Rev B)",B,Item B,knowledge
+gbc,Metal Gear Solid (USA),A,Use weapon,knowledge
+gbc,Metal Gear Solid (USA),B,Attack,knowledge
+gbc,Shantae (USA),A,Jump,knowledge
+gbc,Shantae (USA),B,Hair whip,knowledge
+gbc,Street Fighter Alpha - Warriors' Dreams (USA),A,Kick,knowledge
+gbc,Street Fighter Alpha - Warriors' Dreams (USA),B,Punch,knowledge
+gbc,"Super Mario Bros. Deluxe (USA, Europe) (Rev B)",A,Jump,knowledge
+gbc,"Super Mario Bros. Deluxe (USA, Europe) (Rev B)",B,Run / Fire,knowledge
+gbc,Wario Land 3 (World),A,Jump,knowledge
+gbc,Wario Land 3 (World),B,Dash attack,knowledge
+gbc,X-Men - Wolverine's Rage (USA),A,Jump,knowledge
+gbc,X-Men - Wolverine's Rage (USA),B,Attack,knowledge
+mame,1941,1,Fire,knowledge
+mame,1941,2,Bomb,knowledge
 mame,1942,1,Fire,knowledge
 mame,1942,2,Loop,knowledge
 mame,1942,stick,8-way joystick,mame2003-plus-listxml
@@ -11,24 +282,67 @@ mame,1943,stick,8-way joystick,mame2003-plus-listxml
 mame,1943kai,1,Fire,knowledge
 mame,1943kai,2,Loop,knowledge
 mame,1943kai,stick,8-way joystick,mame2003-plus-listxml
+mame,1944,1,Fire,knowledge
+mame,1944,2,Bomb,knowledge
+mame,1945kiii,1,Fire,knowledge
+mame,1945kiii,2,Bomb,knowledge
+mame,19xx,1,Fire (hold = charge),knowledge
+mame,19xx,2,Bomb,knowledge
+mame,2020bb,1,Swing / Throw,knowledge
+mame,2020bb,2,Jump / Dive,knowledge
+mame,3countb,1,Punch,knowledge
+mame,3countb,2,Kick,knowledge
+mame,3countb,3,Grapple,knowledge
+mame,3countb,4,Taunt,knowledge
+mame,3wonders,1,Attack,knowledge
+mame,3wonders,2,Jump,knowledge
+mame,64street,1,Attack,knowledge
+mame,64street,2,Jump,knowledge
 mame,720,1,Kick,knowledge
 mame,720,2,Jump,knowledge
 mame,720,stick,rotary stick,mame2003-plus-listxml
+mame,88games,1,Run,knowledge
+mame,88games,2,Jump,knowledge
+mame,88games,3,Action,knowledge
+mame,abcop,1,Turbo,knowledge
+mame,abcop,2,Gun,knowledge
 mame,aburner,1,Gun,knowledge
 mame,aburner,2,Missile,knowledge
 mame,aburner,stick,flight stick,mame2003-plus-listxml
 mame,aburner2,1,Gun,knowledge
 mame,aburner2,2,Missile,knowledge
 mame,aburner2,stick,flight stick,mame2003-plus-listxml
+mame,acrobatm,1,Fire,knowledge
+mame,acrobatm,2,Bomb,knowledge
 mame,actfancr,1,Fire,knowledge
 mame,actfancr,2,Jump,knowledge
 mame,actfancr,stick,8-way joystick,mame2003-plus-listxml
 mame,aerofgt,1,Fire,knowledge
 mame,aerofgt,2,Bomb,knowledge
 mame,aerofgt,stick,8-way joystick,mame2003-plus-listxml
+mame,aerofgts,1,Fire,knowledge
+mame,aerofgts,2,Bomb,knowledge
+mame,afighter,1,Fire,knowledge
+mame,afighter,2,Transform,knowledge
+mame,afighter,3,Weapon,knowledge
+mame,agallet,1,Fire,knowledge
+mame,agallet,2,Bomb,knowledge
+mame,airbustr,1,Fire (hold = charge),knowledge
+mame,airbustr,2,Bomb,knowledge
+mame,airduel,1,Fire,knowledge
+mame,airduel,2,Bomb,knowledge
 mame,airwolf,1,Fire,knowledge
 mame,airwolf,2,Missile,knowledge
 mame,airwolf,stick,8-way joystick,mame2003-plus-listxml
+mame,ajax,1,Air shot,knowledge
+mame,ajax,2,Ground shot,knowledge
+mame,ajax,3,Special,knowledge
+mame,alexkidd,1,Attack,knowledge
+mame,alexkidd,2,Jump,knowledge
+mame,alien3,1,trigger,mame2003-plus-source
+mame,alien3,2,button,mame2003-plus-source
+mame,aliens,1,Fire,knowledge
+mame,aliens,2,Jump,knowledge
 mame,aliensu,1,Fire,knowledge
 mame,aliensu,2,Jump,knowledge
 mame,aliensu,stick,8-way joystick,mame2003-plus-listxml
@@ -36,24 +350,87 @@ mame,aliensyn,1,Fire,knowledge
 mame,aliensyn,2,Button 2,knowledge
 mame,aliensyn,3,Button 3,knowledge
 mame,aliensyn,stick,8-way joystick,mame2003-plus-listxml
+mame,aligator,1,Fire,knowledge
+mame,aligator,2,Jump,knowledge
+mame,aligator,3,Grenade,knowledge
 mame,aligatun,1,Fire,knowledge
 mame,aligatun,2,Jump,knowledge
 mame,aligatun,stick,8-way joystick,mame2003-plus-listxml
+mame,alpham2,1,Fire,knowledge
+mame,alpham2,2,Ground bomb,knowledge
+mame,alpham2,3,Armor,knowledge
+mame,alpine,1,Push,knowledge
 mame,altbeast,1,Punch,knowledge
 mame,altbeast,2,Kick,knowledge
 mame,altbeast,3,Jump,knowledge
 mame,altbeast,stick,8-way joystick,mame2003-plus-listxml
+mame,amazon,1,Fire,knowledge
+mame,amazon,2,Jump,knowledge
+mame,ambush,1,Fire,knowledge
 mame,amidar,1,Jump,knowledge
 mame,amidar,stick,4-way joystick,mame2003-plus-listxml
+mame,androdun,1,Fire,knowledge
+mame,androdun,2,Change weapon,knowledge
+mame,androdun,3,Bomb,knowledge
+mame,aodk,1,Punch,knowledge
+mame,aodk,2,Kick,knowledge
+mame,aodk,3,Jump,knowledge
+mame,aodk,4,Pick up / Throw,knowledge
+mame,aof,1,Punch,knowledge
+mame,aof,2,Kick,knowledge
+mame,aof,3,Throw / Power,knowledge
+mame,aof,4,Taunt,knowledge
+mame,aof2,1,Punch,knowledge
+mame,aof2,2,Kick,knowledge
+mame,aof2,3,Strong,knowledge
+mame,aof2,4,Taunt,knowledge
+mame,aof3,1,Punch,knowledge
+mame,aof3,2,Kick,knowledge
+mame,aof3,3,Strong,knowledge
+mame,aof3,4,Taunt,knowledge
+mame,apb,1,Gas,knowledge
+mame,apb,2,Siren,knowledge
+mame,apb,3,Fire,knowledge
 mame,aquajack,1,Fire,knowledge
 mame,aquajack,2,Missile,knowledge
 mame,aquajack,3,Jump,knowledge
 mame,aquajack,4,Button 4,knowledge
 mame,aquajack,stick,8-way joystick,mame2003-plus-listxml
+mame,arabfgt,1,Attack,knowledge
+mame,arabfgt,2,Jump,knowledge
+mame,arabian,1,Kick,knowledge
+mame,arabianm,1,Attack,knowledge
+mame,arabianm,2,Jump,knowledge
+mame,arabianm,3,Magic,knowledge
+mame,archrivl,1,Shoot / Block,knowledge
+mame,archrivl,2,Pass / Punch,knowledge
+mame,area51,1,Trigger,knowledge
+mame,argus,1,Air shot,knowledge
+mame,argus,2,Ground bomb,knowledge
+mame,arkanoid,1,Fire,knowledge
 mame,arknoid2,1,Fire,knowledge
 mame,arknoid2,stick,spinner,mame2003-plus-listxml
 mame,arknoidu,1,Fire,knowledge
 mame,arknoidu,stick,spinner,mame2003-plus-listxml
+mame,armedf,1,Fire,knowledge
+mame,armedf,2,Change armor,knowledge
+mame,armedf,3,Bomb,knowledge
+mame,armora,1,Fire,knowledge
+mame,armora,2,Thrust,knowledge
+mame,armwar,1,Attack,knowledge
+mame,armwar,2,Jump,knowledge
+mame,armwar,3,Weapon,knowledge
+mame,armwrest,1,Pull,knowledge
+mame,ashura,1,Attack,knowledge
+mame,ashura,2,Jump,knowledge
+mame,aso,1,Air shot,knowledge
+mame,aso,2,Ground bomb,knowledge
+mame,aso,3,Armor,knowledge
+mame,assault,1,Fire,knowledge
+mame,assault,2,Bomb,knowledge
+mame,astdelux,1,Fire,knowledge
+mame,astdelux,2,Thrust,knowledge
+mame,astdelux,3,Shields,knowledge
 mame,asterix,1,Attack,knowledge
 mame,asterix,2,Jump,knowledge
 mame,asterix,stick,8-way joystick,mame2003-plus-listxml
@@ -63,38 +440,149 @@ mame,asteroid,3,Fire,knowledge
 mame,asteroid,4,Thrust,knowledge
 mame,asteroid,5,Hyperspace,knowledge
 mame,asteroid,stick,buttons only,mame2003-plus-listxml
+mame,astorm,1,Attack,knowledge
+mame,astorm,2,Jump,knowledge
+mame,astorm,3,Magic,knowledge
 mame,astormbl,1,Attack,knowledge
 mame,astormbl,2,Jump,knowledge
 mame,astormbl,3,Special,knowledge
 mame,astormbl,stick,8-way joystick,mame2003-plus-listxml
+mame,astrob,1,Fire,knowledge
+mame,astrob,2,Warp,knowledge
+mame,astrof,1,Fire,knowledge
+mame,astyanax,1,Attack,knowledge
+mame,astyanax,2,Jump,knowledge
+mame,astyanax,3,Magic,knowledge
+mame,asurabld,1,Weak attack,knowledge
+mame,asurabld,2,Strong attack,knowledge
+mame,asurabld,3,Special,knowledge
+mame,asurabus,1,Weak attack,knowledge
+mame,asurabus,2,Strong attack,knowledge
+mame,asurabus,3,Special,knowledge
+mame,atetris,1,Rotate,knowledge
+mame,athena,1,Attack,knowledge
+mame,athena,2,Jump,knowledge
+mame,aurail,1,Fire,knowledge
+mame,aurail,2,Bomb,knowledge
+mame,avengers,1,Punch,knowledge
+mame,avengers,2,Jump,knowledge
+mame,avsp,1,Attack,knowledge
+mame,avsp,2,Jump,knowledge
+mame,avsp,3,Fire,knowledge
 mame,avspirit,1,Attack,knowledge
 mame,avspirit,2,Jump,knowledge
 mame,avspirit,stick,8-way joystick,mame2003-plus-listxml
 mame,baddudes,1,Attack,knowledge
 mame,baddudes,2,Jump,knowledge
 mame,baddudes,stick,8-way joystick,mame2003-plus-listxml
+mame,bagman,1,Use item,knowledge
+mame,bakutotu,1,Fire,knowledge
+mame,bakutotu,2,Jump,knowledge
+mame,bangbead,1,Pass / Shoot,knowledge
+mame,bangbead,2,Smash,knowledge
 mame,bankp,1,Shoot Left,arcade-history-confirmed
 mame,bankp,2,Shoot Middle,arcade-history-confirmed
 mame,bankp,3,Shoot Right,arcade-history-confirmed
 mame,bankp,stick,2-way joystick (left/right),mame2003-plus-listxml
+mame,baraduke,1,Fire,knowledge
+mame,batcir,1,Attack,knowledge
+mame,batcir,2,Jump,knowledge
 mame,batman,1,Attack,knowledge
 mame,batman,2,Jump,knowledge
 mame,batman,stick,8-way joystick,mame2003-plus-listxml
+mame,batmanfr,1,Punch,knowledge
+mame,batmanfr,2,Kick,knowledge
+mame,batmanfr,3,Jump,knowledge
+mame,batmanfr,4,Gadget,knowledge
 mame,batrider,1,Shot,knowledge
 mame,batrider,2,Bomb,knowledge
 mame,batrider,3,Options,knowledge
 mame,batrider,stick,8-way joystick,mame2003-plus-listxml
+mame,batsugunsp,1,Fire,knowledge
+mame,batsugunsp,2,Bomb,knowledge
+mame,battlane,1,Attack,knowledge
+mame,battlane,2,Jump,knowledge
+mame,battlera,1,Fire,knowledge
+mame,battlera,2,Bomb,knowledge
+mame,bbakraid,1,Fire,knowledge
+mame,bbakraid,2,Bomb,knowledge
+mame,bbmanw,1,Bomb,knowledge
+mame,bbmanw,2,Detonate,knowledge
 mame,bbros,1,Fire,knowledge
 mame,bbros,2,Button 2,knowledge
 mame,bbros,stick,4-way joystick,mame2003-plus-listxml
+mame,bbusters,1,Fire,mame-source
+mame,bbusters,2,Grenade,mame-source
+mame,bchopper,1,Fire,knowledge
+mame,bchopper,2,Bomb,knowledge
+mame,bchopper,3,Turn,knowledge
+mame,berzerk,1,Fire,knowledge
 mame,berzerk1,1,Fire,knowledge
 mame,berzerk1,stick,8-way joystick,mame2003-plus-listxml
+mame,bigkarnk,1,Attack,knowledge
+mame,bigkarnk,2,Jump,knowledge
+mame,bigrun,1,Accelerate,knowledge
+mame,bigrun,2,Brake,knowledge
+mame,bigrun,3,Shift,knowledge
+mame,bioatack,1,Fire,knowledge
+mame,biomtoy,1,Fire,knowledge
+mame,biomtoy,2,Jump,knowledge
 mame,bionicc,1,Fire,knowledge
 mame,bionicc,2,Bionic Arm,knowledge
 mame,bionicc,stick,8-way joystick,mame2003-plus-listxml
+mame,bioship,1,Fire,knowledge
+mame,bioship,2,Bomb,knowledge
+mame,bjourney,1,Attack,knowledge
+mame,bjourney,2,Jump,knowledge
+mame,bjtwin,1,Fire,knowledge
+mame,bjtwin,2,Bomb,knowledge
+mame,bladestl,1,Shoot / Check,knowledge
+mame,bladestl,2,Pass / Fight,knowledge
+mame,blandia,1,Attack,knowledge
+mame,blandia,2,Jump,knowledge
+mame,blandia,3,Special,knowledge
+mame,blazeon,1,Fire,knowledge
+mame,blazeon,2,Capture,knowledge
+mame,blazer,1,Fire,knowledge
+mame,blazer,2,Bomb,knowledge
+mame,blazstar,1,Fire (hold = charge),knowledge
+mame,blazstar,2,Bomb,knowledge
+mame,blazstar,3,Rapid fire,knowledge
+mame,bldyror2,1,Punch,knowledge
+mame,bldyror2,2,Kick,knowledge
+mame,bldyror2,3,Beast,knowledge
+mame,bldyror2,4,Block,knowledge
+mame,blitz,1,Turbo,knowledge
+mame,blitz,2,Jump / Dive,knowledge
+mame,blitz,3,Pass / Tackle,knowledge
+mame,blitz2k,1,Turbo,knowledge
+mame,blitz2k,2,Jump / Dive,knowledge
+mame,blitz2k,3,Pass / Tackle,knowledge
+mame,blitz99,1,Turbo,knowledge
+mame,blitz99,2,Jump / Dive,knowledge
+mame,blitz99,3,Pass / Tackle,knowledge
+mame,blkheart,1,Fire,knowledge
+mame,blkheart,2,Bomb,knowledge
 mame,blktiger,1,Attack,knowledge
 mame,blktiger,2,Jump,knowledge
 mame,blktiger,stick,8-way joystick,mame2003-plus-listxml
+mame,blockhl,1,Fire,knowledge
+mame,blockhl,2,Jump,knowledge
+mame,blockout,1,Rotate X,knowledge
+mame,blockout,2,Rotate Y,knowledge
+mame,blockout,3,Rotate Z,knowledge
+mame,blockout,4,Drop,knowledge
+mame,bloodbro,1,"""Fire""",mame2003-plus-source
+mame,bloodbro,2,"""Roll""",mame2003-plus-source
+mame,bloodbro,3,"""Dynamite""",mame2003-plus-source
+mame,bloodstm,1,High punch,knowledge
+mame,bloodstm,2,High kick,knowledge
+mame,bloodstm,3,Low punch,knowledge
+mame,bloodstm,4,Low kick,knowledge
+mame,bloodstm,5,Block,knowledge
+mame,bloodwar,1,Punch,knowledge
+mame,bloodwar,2,Kick,knowledge
+mame,bloodwar,3,Special,knowledge
 mame,blstroid,1,Fire,knowledge
 mame,blstroid,2,Thrust,knowledge
 mame,blstroid,3,Shield,knowledge
@@ -103,45 +591,120 @@ mame,blstroid,stick,spinner,mame2003-plus-listxml
 mame,blswhstl,1,Shot,knowledge
 mame,blswhstl,2,Bomb,knowledge
 mame,blswhstl,stick,8-way joystick,mame2003-plus-listxml
+mame,blzntrnd,1,Punch,knowledge
+mame,blzntrnd,2,Kick,knowledge
+mame,blzntrnd,3,Jump,knowledge
+mame,blzntrnd,4,Tag,knowledge
+mame,bmaster,1,Attack,knowledge
+mame,bmaster,2,Jump,knowledge
 mame,bnj,1,Jump,knowledge
 mame,bnj,stick,8-way joystick,mame2003-plus-listxml
+mame,bnzabros,1,Shoot,knowledge
+mame,bnzabros,2,Jump,knowledge
 mame,bogeyman,1,Fire,knowledge
 mame,bogeyman,2,Jump,knowledge
 mame,bogeyman,stick,8-way joystick,mame2003-plus-listxml
 mame,bombjack,1,Jump,arcade-history-confirmed
 mame,bombjack,stick,8-way joystick,mame2003-plus-listxml
+mame,bonkadv,1,Head attack,knowledge
+mame,bonkadv,2,Jump,knowledge
+mame,bonzeadv,1,Fire,knowledge
+mame,bonzeadv,2,Jump,knowledge
+mame,boogwing,1,Fire,knowledge
+mame,boogwing,2,Bomb,knowledge
+mame,boogwing,3,Grab,knowledge
+mame,boothill,1,Fire,knowledge
+mame,bosco,1,Fire,knowledge
+mame,bouldash,1,Dig / Grab,knowledge
+mame,boxyboy,1,Push,knowledge
+mame,brain,1,Fire,knowledge
+mame,brain,2,Bomb,knowledge
+mame,brapboys,1,Attack,knowledge
+mame,brapboys,2,Jump,knowledge
+mame,breakrev,1,Weak punch,knowledge
+mame,breakrev,2,Weak kick,knowledge
+mame,breakrev,3,Strong punch,knowledge
+mame,breakrev,4,Strong kick,knowledge
+mame,brival,1,Light punch,knowledge
+mame,brival,2,Medium punch,knowledge
+mame,brival,3,Heavy punch,knowledge
+mame,brival,4,Light kick,knowledge
+mame,brival,5,Medium kick,knowledge
+mame,brival,6,Heavy kick,knowledge
+mame,brkthru,1,Fire,knowledge
+mame,brkthru,2,Jump,knowledge
+mame,brutforc,1,Attack,knowledge
+mame,brutforc,2,Jump,knowledge
+mame,brvblade,1,Fire,knowledge
+mame,brvblade,2,Bomb,knowledge
+mame,bssoccer,1,Pass,knowledge
+mame,bssoccer,2,Shoot,knowledge
+mame,bssoccer,3,Special,knowledge
+mame,bstars2,1,Swing / Throw,knowledge
+mame,bstars2,2,Run / Dive,knowledge
 mame,btime,1,Pepper,arcade-history-confirmed
 mame,btime,stick,4-way joystick,mame2003-plus-listxml
 mame,btoads,1,Attack,knowledge
 mame,btoads,2,Jump,knowledge
 mame,btoads,stick,8-way joystick,mame2003-plus-listxml
+mame,bubblem,1,Bubble,knowledge
+mame,bubblem,2,Jump,knowledge
 mame,bubbles,note,Joystick only - no buttons needed,knowledge
 mame,bubbles,stick,8-way joystick,mame2003-plus-listxml
 mame,bubbobr1,1,Bubble / Fire,knowledge
 mame,bubbobr1,2,Jump,knowledge
 mame,bubbobr1,stick,8-way joystick,mame2003-plus-listxml
+mame,bublbob2,1,Bubble,knowledge
+mame,bublbob2,2,Jump,knowledge
+mame,bublcave,1,Bubble,knowledge
+mame,bublcave,2,Jump,knowledge
+mame,buccanrs,1,Attack,knowledge
+mame,buccanrs,2,Jump,knowledge
 mame,buckrog,1,Fire,knowledge
 mame,buckrog,2,Button 2,knowledge
 mame,buckrog,3,Button 3,knowledge
 mame,buckrog,note,Pedal = speed,knowledge
 mame,buckrog,stick,8-way joystick,mame2003-plus-listxml
+mame,bucky,1,Fire,knowledge
+mame,bucky,2,Jump,knowledge
 mame,buckyua,1,Fire,knowledge
 mame,buckyua,2,Jump,knowledge
 mame,buckyua,stick,8-way joystick,mame2003-plus-listxml
+mame,buggyboyjr,1,Shift,knowledge
+mame,burnforc,1,Fire,knowledge
+mame,burnforc,2,Jump,knowledge
+mame,burningf,1,Punch,knowledge
+mame,burningf,2,Jump,knowledge
 mame,bzone,1,Fire,knowledge
 mame,bzone,stick,dual tank sticks,mame2003-plus-listxml
 mame,cabal,1,Fire,knowledge
 mame,cabal,2,Grenade,knowledge
 mame,cabal,3,Roll,knowledge
 mame,cabal,stick,8-way joystick,mame2003-plus-listxml
+mame,cadash,1,Attack,knowledge
+mame,cadash,2,Jump,knowledge
+mame,cairblad,1,Fire,knowledge
+mame,cairblad,2,Bomb,knowledge
+mame,calibr50,1,Fire,knowledge
+mame,calibr50,2,Grenade,knowledge
+mame,cameltry,1,Jump,knowledge
 mame,candance,1,Shot,knowledge
 mame,candance,2,Jump,knowledge
 mame,candance,3,Slide,knowledge
 mame,candance,stick,8-way joystick,mame2003-plus-listxml
+mame,captaven,1,Attack,knowledge
+mame,captaven,2,Jump,knowledge
 mame,captavnu,1,Attack,knowledge
 mame,captavnu,2,Jump,knowledge
 mame,captavnu,3,Button 3,knowledge
 mame,captavnu,stick,8-way joystick,mame2003-plus-listxml
+mame,captcomm,1,Attack,knowledge
+mame,captcomm,2,Jump,knowledge
+mame,carnevil,1,Trigger,mame-source
+mame,carnevil,2,Pump,mame-source
+mame,carnival,1,Fire,knowledge
+mame,cawing,1,Fire,knowledge
+mame,cawing,2,Bomb,knowledge
 mame,cbuster,1,Attack,knowledge
 mame,cbuster,2,Jump,knowledge
 mame,cbuster,3,Button 3,knowledge
@@ -152,25 +715,57 @@ mame,ccastles,3,Jump,knowledge
 mame,ccastles,stick,trackball,mame2003-plus-listxml
 mame,cclimber,note,Climb with both sticks,knowledge
 mame,cclimber,stick,dual joysticks,mame2003-plus-listxml
+mame,centiped,1,Fire,knowledge
 mame,centtime,1,Fire,knowledge
 mame,centtime,stick,trackball,mame2003-plus-listxml
+mame,champwr,1,Attack,knowledge
+mame,champwr,2,Grapple,knowledge
+mame,charlien,1,Attack,knowledge
+mame,charlien,2,Jump,knowledge
 mame,chasehq,1,Gas Switch,mame-source
 mame,chasehq,2,Brake Switch,mame-source
 mame,chasehq,3,Turbo,mame-source
 mame,chasehq,4,Shifter,mame-source
 mame,chasehq,stick,wheel,mame2003-plus-listxml
+mame,chelnov,1,Fire,knowledge
+mame,chelnov,2,Jump,knowledge
+mame,chelnov,3,Turn,knowledge
+mame,cheyenne,1,Trigger,knowledge
+mame,chiller,1,Trigger,knowledge
+mame,chimerab,1,Fire,knowledge
+mame,chimerab,2,Special,knowledge
 mame,chinagat,1,Attack,knowledge
 mame,chinagat,2,Jump,knowledge
 mame,chinagat,3,Special,knowledge
 mame,chinagat,stick,8-way joystick,mame2003-plus-listxml
+mame,chinhero,1,Attack,knowledge
+mame,chinhero,2,Jump,knowledge
+mame,chopliftbl,1,Fire,knowledge
+mame,chopliftbl,2,Turn,knowledge
+mame,chopper,1,Air shot,knowledge
+mame,chopper,2,Ground bomb,knowledge
 mame,chplftb,1,Fire,knowledge
 mame,chplftb,2,Bomb,knowledge
 mame,chplftb,stick,8-way joystick,mame2003-plus-listxml
+mame,chqflag,1,Accelerate,knowledge
+mame,chqflag,2,Brake,knowledge
+mame,chqflag,3,Shift,knowledge
+mame,chukatai,1,Fire,knowledge
+mame,chukatai,2,Jump,knowledge
 mame,circusc,1,Jump,arcade-history-confirmed
 mame,circusc,stick,2-way joystick (left/right),mame2003-plus-listxml
+mame,cischeat,1,Accelerate,knowledge
+mame,cischeat,2,Brake,knowledge
+mame,cischeat,3,Shift,knowledge
+mame,citybomb,1,Accelerate,knowledge
+mame,citybomb,2,Fire,knowledge
 mame,citycon,1,Jump,knowledge
 mame,citycon,2,Oil Can,knowledge
 mame,citycon,stick,8-way joystick,mame2003-plus-listxml
+mame,cninja,1,Attack,knowledge
+mame,cninja,2,Jump,knowledge
+mame,cobracom,1,Fire,knowledge
+mame,cobracom,2,Bomb,knowledge
 mame,columns,1,Rotate,arcade-history-confirmed
 mame,columns,stick,8-way joystick,mame2003-plus-listxml
 mame,commandu,1,Fire,knowledge
@@ -178,25 +773,125 @@ mame,commandu,2,Grenade,knowledge
 mame,commandu,stick,8-way joystick,mame2003-plus-listxml
 mame,congo,1,Jump,knowledge
 mame,congo,stick,8-way joystick,mame2003-plus-listxml
+mame,contcirc,1,main accel key,mame2003-plus-source
+mame,contcirc,2,main brake key,mame2003-plus-source
+mame,contcirc,4,Shifter,mame-source
+mame,contcirc,6,3 for accel [7 levels],mame2003-plus-source
+mame,contcirc,8,3 for brake [7 levels],mame2003-plus-source
 mame,contra,1,Fire,arcade-history-confirmed
 mame,contra,2,Jump,arcade-history-confirmed
 mame,contra,stick,8-way joystick,mame2003-plus-listxml
+mame,cop01,1,Fire,knowledge
+mame,cop01,2,Jump,knowledge
+mame,cosmccop,1,Fire,knowledge
+mame,cosmccop,2,Bomb,knowledge
+mame,cosmica,1,Fire,knowledge
+mame,cosmicg,1,Fire,knowledge
+mame,cotton,1,Fire,knowledge
+mame,cotton,2,Magic,knowledge
+mame,cotton2,1,Fire,knowledge
+mame,cotton2,2,Magic,knowledge
+mame,cotton2,3,Grab / Throw,knowledge
+mame,cottonbm,1,Fire,knowledge
+mame,cottonbm,2,Magic,knowledge
+mame,cottonbm,3,Grab / Throw,knowledge
+mame,crimec,1,Fire,knowledge
+mame,crimec,2,Jump,knowledge
+mame,crimfght,1,Punch,knowledge
+mame,crimfght,2,Kick,knowledge
 mame,crimfgt2,1,Punch,knowledge
 mame,crimfgt2,2,Kick,knowledge
 mame,crimfgt2,stick,8-way joystick,mame2003-plus-listxml
+mame,crkdown,1,Fire,knowledge
+mame,crkdown,2,Bomb,knowledge
+mame,crkdown,3,Special,knowledge
+mame,crossbow,1,Trigger,knowledge
+mame,crshrace,1,"""Accel""",mame2003-plus-source
+mame,crshrace,2,"""Brake""",mame2003-plus-source
+mame,crswd2bl,1,High attack,knowledge
+mame,crswd2bl,2,Low attack,knowledge
+mame,crswd2bl,3,Guard,knowledge
+mame,crswd2bl,4,Magic,knowledge
+mame,crsword,1,High attack,knowledge
+mame,crsword,2,Low attack,knowledge
+mame,crsword,3,Guard,knowledge
+mame,crsword,4,Magic,knowledge
+mame,crusnusa,1,View 1,knowledge
+mame,crusnusa,2,View 2,knowledge
+mame,crusnusa,3,View 3,knowledge
+mame,crusnusa,4,Radio,knowledge
+mame,crusnwld,1,View 1,knowledge
+mame,crusnwld,2,View 2,knowledge
+mame,crusnwld,3,View 3,knowledge
+mame,crusnwld,4,Radio,knowledge
+mame,csilver,1,Attack,knowledge
+mame,csilver,2,Jump,knowledge
 mame,ctribe,1,Attack,knowledge
 mame,ctribe,2,Jump,knowledge
 mame,ctribe,3,Special,knowledge
 mame,ctribe,stick,8-way joystick,mame2003-plus-listxml
+mame,cutefght,1,Weak attack,knowledge
+mame,cutefght,2,Strong attack,knowledge
+mame,cutefght,3,Special,knowledge
+mame,cybattlr,1,Attack,knowledge
+mame,cybattlr,2,Jump,knowledge
+mame,cyberlip,1,Fire,knowledge
+mame,cyberlip,2,Jump,knowledge
+mame,cyberlip,3,Change weapon,knowledge
+mame,cybots,1,Weak attack,knowledge
+mame,cybots,2,Strong attack,knowledge
+mame,cybots,3,Boost,knowledge
+mame,cybots,4,Weapon,knowledge
+mame,cybrcomm,1,Fire,knowledge
+mame,cybrcomm,2,Missile,knowledge
+mame,cybsled,1,Fire,knowledge
+mame,cybsled,2,Missile,knowledge
 mame,cyvern,1,Shot,knowledge
 mame,cyvern,2,Dragon Breath,knowledge
 mame,cyvern,stick,8-way joystick,mame2003-plus-listxml
+mame,daioh,1,Fire,knowledge
+mame,daioh,2,Bomb,knowledge
+mame,daioh,3,Special,knowledge
+mame,dangar,1,Fire,knowledge
+mame,dangar,2,Bomb,knowledge
+mame,dangseed,1,Fire,knowledge
+mame,dangseed,2,Bomb,knowledge
+mame,daraku,1,Weak punch,knowledge
+mame,daraku,2,Weak kick,knowledge
+mame,daraku,3,Strong punch,knowledge
+mame,daraku,4,Strong kick,knowledge
+mame,darius,1,Fire,knowledge
+mame,darius,2,Bomb,knowledge
+mame,dariusg,1,Fire / Bomb,knowledge
+mame,dariusg,2,Black hole bomb,knowledge
+mame,darkedge,1,Punch,knowledge
+mame,darkedge,2,Kick,knowledge
+mame,darkedge,3,Jump,knowledge
+mame,darkedge,4,Dash,knowledge
+mame,darkmist,1,Attack,knowledge
+mame,darkmist,2,Magic,knowledge
 mame,darkseal,1,Attack,knowledge
 mame,darkseal,2,Magic,knowledge
 mame,darkseal,stick,8-way joystick,mame2003-plus-listxml
+mame,darwin,1,Fire,knowledge
+mame,darwin,2,Bomb,knowledge
 mame,dassault,1,Fire,knowledge
 mame,dassault,2,Bomb,knowledge
 mame,dassault,stick,8-way joystick,mame2003-plus-listxml
+mame,daytona,1,shift up,mame2003-plus-source
+mame,daytona,2,shift down,mame2003-plus-source
+mame,daytona,3,VR1 (Red),mame-source
+mame,daytona,4,VR2 (Blue),mame-source
+mame,daytona,5,VR3 (Yellow),mame-source
+mame,daytona,6,VR4 (Green),mame-source
+mame,dblaxle,1,Gas Switch,mame-source
+mame,dblaxle,2,Brake Switch,mame-source
+mame,dblaxle,3,Nitro,mame-source
+mame,dblaxle,4,Shifter,mame-source
+mame,dblaxle,5,Reverse,mame-source
+mame,dblaxle,6,"""center""",mame2003-plus-source
+mame,dblewing,1,Fire,knowledge
+mame,dblewing,2,Bomb,knowledge
 mame,dbreed,1,Fire,knowledge
 mame,dbreed,2,Dismount,knowledge
 mame,dbreed,3,Button 3,knowledge
@@ -206,17 +901,50 @@ mame,ddcrew,1,Attack,knowledge
 mame,ddcrew,2,Jump,knowledge
 mame,ddcrew,3,Special,knowledge
 mame,ddcrew,stick,8-way joystick,mame2003-plus-listxml
+mame,ddonpach,1,Fire (hold = laser),knowledge
+mame,ddonpach,2,Bomb,knowledge
+mame,ddp2,1,Fire (hold = laser),knowledge
+mame,ddp2,2,Bomb,knowledge
+mame,ddpdfk,1,Fire (hold = laser),knowledge
+mame,ddpdfk,2,Bomb,knowledge
+mame,ddpdfk,3,Boost,knowledge
 mame,ddragn2u,1,Attack Left,knowledge
 mame,ddragn2u,2,Jump,knowledge
 mame,ddragn2u,3,Attack Right,knowledge
 mame,ddragn2u,stick,8-way joystick,mame2003-plus-listxml
+mame,ddragon,1,Punch,knowledge
+mame,ddragon,2,Kick,knowledge
+mame,ddragon,3,Jump,knowledge
+mame,ddragon2,1,Attack left,knowledge
+mame,ddragon2,2,Jump,knowledge
+mame,ddragon2,3,Attack right,knowledge
+mame,ddragon3,1,Punch,knowledge
+mame,ddragon3,2,Kick,knowledge
+mame,ddragon3,3,Jump,knowledge
 mame,ddragonu,1,Punch,knowledge
 mame,ddragonu,2,Kick,knowledge
 mame,ddragonu,3,Jump,knowledge
 mame,ddragonu,stick,8-way joystick,mame2003-plus-listxml
+mame,ddribble,1,Shoot / Steal,knowledge
+mame,ddribble,2,Pass,knowledge
+mame,ddsom,1,Attack,knowledge
+mame,ddsom,2,Jump,knowledge
+mame,ddsom,3,Select item,knowledge
+mame,ddsom,4,Use item,knowledge
+mame,ddtod,1,Attack,knowledge
+mame,ddtod,2,Jump,knowledge
+mame,ddtod,3,Select item,knowledge
+mame,ddtod,4,Use item,knowledge
+mame,deadang,1,Fire,knowledge
+mame,deadang,2,Aim,knowledge
 mame,deadconx,1,Shot,knowledge
 mame,deadconx,2,Jump,knowledge
 mame,deadconx,stick,8-way joystick,mame2003-plus-listxml
+mame,defender,1,Fire,knowledge
+mame,defender,2,Thrust,knowledge
+mame,defender,3,Smart bomb,knowledge
+mame,defender,4,Hyperspace,knowledge
+mame,defender,5,Reverse,knowledge
 mame,defendg,1,Fire,knowledge
 mame,defendg,2,Thrust,knowledge
 mame,defendg,3,Smart Bomb,knowledge
@@ -224,17 +952,52 @@ mame,defendg,4,Reverse,knowledge
 mame,defendg,5,Hyperspace,knowledge
 mame,defendg,note,Original had 5 buttons,knowledge
 mame,defendg,stick,8-way joystick,mame2003-plus-listxml
+mame,demonwld,1,Fire,knowledge
+mame,demonwld,2,Special,knowledge
+mame,denjinmk,1,Attack,knowledge
+mame,denjinmk,2,Jump,knowledge
+mame,denjinmk,3,Special,knowledge
+mame,depthch,1,Drop left,knowledge
+mame,depthch,2,Drop right,knowledge
+mame,desertbr,1,Attack,knowledge
+mame,desertbr,2,Jump,knowledge
+mame,desertbr,3,Magic,knowledge
+mame,devilw,1,Fire,knowledge
+mame,devilw,2,Bible,knowledge
+mame,devstors,1,Fire,knowledge
+mame,devstors,2,Grenade,knowledge
+mame,diehard,1,Punch,knowledge
+mame,diehard,2,Kick,knowledge
+mame,diehard,3,Jump,knowledge
 mame,digdug,1,Pump,arcade-history-confirmed
 mame,digdug,stick,4-way joystick,mame2003-plus-listxml
 mame,digdug2,1,Pump,arcade-history-confirmed
 mame,digdug2,2,Drill,arcade-history-confirmed
 mame,digdug2,stick,4-way joystick,mame2003-plus-listxml
+mame,dimahoo,1,Fire,knowledge
+mame,dimahoo,2,Bomb,knowledge
+mame,dimahoo,3,Change,knowledge
+mame,dino,1,Attack,knowledge
+mame,dino,2,Jump,knowledge
+mame,dinorex,1,Bite / Grab,knowledge
+mame,dinorex,2,Kick / Tail,knowledge
+mame,dinorex,3,Special,knowledge
+mame,dirtdash,1,Shift up,knowledge
+mame,dirtdash,2,Shift down,knowledge
+mame,djboy,1,Punch,knowledge
+mame,djboy,2,Kick,knowledge
+mame,djboy,3,Jump,knowledge
+mame,dkong,1,Jump,knowledge
 mame,dkong3,1,Spray,knowledge
 mame,dkong3,stick,4-way joystick,mame2003-plus-listxml
 mame,dkongjr,1,Jump,knowledge
 mame,dkongjr,stick,4-way joystick,mame2003-plus-listxml
 mame,dkongo,1,Jump,knowledge
 mame,dkongo,stick,4-way joystick,mame2003-plus-listxml
+mame,dkongx,1,Jump,knowledge
+mame,dmnfrnt,1,Fire,knowledge
+mame,dmnfrnt,2,Jump,knowledge
+mame,dmnfrnt,3,Pet,knowledge
 mame,docastle,1,Hammer,knowledge
 mame,docastle,2,Button 2,knowledge
 mame,docastle,stick,4-way joystick,mame2003-plus-listxml
@@ -242,6 +1005,7 @@ mame,dogyuun,1,Shot,knowledge
 mame,dogyuun,2,Bomb,knowledge
 mame,dogyuun,3,Button 3,knowledge
 mame,dogyuun,stick,8-way joystick,mame2003-plus-listxml
+mame,domino,1,Place domino,knowledge
 mame,dondokod,1,Hammer,knowledge
 mame,dondokod,2,Jump,knowledge
 mame,dondokod,stick,8-way joystick,mame2003-plus-listxml
@@ -249,6 +1013,31 @@ mame,donpachi,1,Shot / Laser (hold),knowledge
 mame,donpachi,2,Bomb,knowledge
 mame,donpachi,3,Button 3,knowledge
 mame,donpachi,stick,8-way joystick,mame2003-plus-listxml
+mame,dorunrun,1,Push,knowledge
+mame,dorunrun,2,Smash,knowledge
+mame,dotron,1,Throw disc,knowledge
+mame,dotron,2,Deflect,knowledge
+mame,doubledr,1,Punch,knowledge
+mame,doubledr,2,Kick,knowledge
+mame,doubledr,3,Strong punch,knowledge
+mame,doubledr,4,Strong kick,knowledge
+mame,dowild,1,Speed up,knowledge
+mame,dragnblz,1,Fire,knowledge
+mame,dragnblz,2,Bomb,knowledge
+mame,dragnblz,3,Fire + attack,knowledge
+mame,dragngun,1,Trigger,knowledge
+mame,dragngun,2,Bomb,knowledge
+mame,dragoona,1,Punch,knowledge
+mame,dragoona,2,Kick,knowledge
+mame,dragoona,3,Guard,knowledge
+mame,drgnbstr,1,Attack,knowledge
+mame,drgnbstr,2,Jump,knowledge
+mame,drgnunit,1,Attack,knowledge
+mame,drgnunit,2,Jump,knowledge
+mame,drgnunit,3,Magic,knowledge
+mame,driftout,1,Accelerate,knowledge
+mame,driftout,2,Brake,knowledge
+mame,drmicro,1,Fire,knowledge
 mame,drtoppel,1,Fire,knowledge
 mame,drtoppel,2,Jump,knowledge
 mame,drtoppel,stick,8-way joystick,mame2003-plus-listxml
@@ -256,20 +1045,93 @@ mame,dsaber,1,Fire,knowledge
 mame,dsaber,2,Bomb,knowledge
 mame,dsaber,3,Button 3,knowledge
 mame,dsaber,stick,8-way joystick,mame2003-plus-listxml
+mame,dspirit,1,Air shot,knowledge
+mame,dspirit,2,Ground bomb,knowledge
+mame,dstlk,1,Light punch,knowledge
+mame,dstlk,2,Medium punch,knowledge
+mame,dstlk,3,Heavy punch,knowledge
+mame,dstlk,4,Light kick,knowledge
+mame,dstlk,5,Medium kick,knowledge
+mame,dstlk,6,Heavy kick,knowledge
+mame,dunkshot,1,Shoot,knowledge
+mame,dunkshot,2,Pass,knowledge
+mame,dyger,1,Fire,knowledge
+mame,dyger,2,Bomb,knowledge
+mame,dynagear,1,Fire,knowledge
+mame,dynagear,2,Bomb,knowledge
+mame,dynduke,1,Fire,knowledge
+mame,dynduke,2,Punch,knowledge
+mame,dynduke,3,Jump,knowledge
+mame,earthjkr,1,Fire,knowledge
+mame,earthjkr,2,Bomb,knowledge
+mame,ecofghtr,1,Rotate gun left,knowledge
+mame,ecofghtr,2,Fire,knowledge
+mame,ecofghtr,3,Rotate gun right,knowledge
+mame,edf,1,Fire,knowledge
+mame,edf,2,Formation,knowledge
 mame,edrandy,1,Whip,knowledge
 mame,edrandy,2,Jump,knowledge
 mame,edrandy,stick,8-way joystick,mame2003-plus-listxml
+mame,eightfrc,1,Fire,knowledge
+mame,eightfrc,2,Bomb,knowledge
+mame,eightman,1,Punch,knowledge
+mame,eightman,2,Jump,knowledge
+mame,eightman,3,Special,knowledge
 mame,elevator,1,Fire,arcade-history-confirmed
 mame,elevator,2,Jump,arcade-history-confirmed
 mame,elevator,stick,8-way joystick,mame2003-plus-listxml
+mame,elim2,1,Fire,knowledge
+mame,elim2,2,Thrust,knowledge
 mame,elvactr,1,Shot,knowledge
 mame,elvactr,2,Jump,knowledge
 mame,elvactr,3,Bomb,knowledge
 mame,elvactr,stick,8-way joystick,mame2003-plus-listxml
+mame,empcity,1,Fire,knowledge
 mame,endurobl,stick,handlebars,mame2003-plus-listxml
+mame,enforce,1,Laser,mame-source
+mame,enforce,2,Gatling Gun,mame-source
+mame,eprom,1,Fire,knowledge
+mame,eprom,2,Bomb,knowledge
+mame,equites,1,Fire,knowledge
+mame,equites,2,Bomb,knowledge
+mame,esb,1,Fire,knowledge
+mame,esckids,1,Attack,knowledge
+mame,esckids,2,Jump,knowledge
+mame,espgal,1,Shot,knowledge
+mame,espgal,2,Bomb,knowledge
+mame,espgal,3,Kakusei (awaken),knowledge
+mame,espgal2,1,Shot,knowledge
+mame,espgal2,2,Bomb,knowledge
+mame,espgal2,3,Kakusei (awaken),knowledge
+mame,esprade,1,Shot,knowledge
+mame,esprade,2,Bomb,knowledge
+mame,esprade,3,Guard barrier,knowledge
+mame,eswat,1,Fire,knowledge
+mame,eswat,2,Jump,knowledge
+mame,eswat,3,Special,knowledge
+mame,evilston,1,Attack,knowledge
+mame,evilston,2,Jump,knowledge
+mame,excthour,1,Punch / Kick,knowledge
+mame,excthour,2,Grapple,knowledge
 mame,exedexes,1,Fire,knowledge
 mame,exedexes,2,Pow,knowledge
 mame,exedexes,stick,8-way joystick,mame2003-plus-listxml
+mame,exerion,1,Single shot,knowledge
+mame,exerion,2,Rapid fire,knowledge
+mame,exprraid,1,Punch,knowledge
+mame,exprraid,2,Jump,knowledge
+mame,exterm,1,Punch,knowledge
+mame,exterm,2,Spray,knowledge
+mame,extrmatn,1,Fire,knowledge
+mame,extrmatn,2,Bomb,knowledge
+mame,exvania,1,Attack,knowledge
+mame,exvania,2,Jump,knowledge
+mame,eyes,1,Fire,knowledge
+mame,f1gpstar,1,Accelerate,knowledge
+mame,f1gpstar,2,Brake,knowledge
+mame,f1gpstar,3,Shift,knowledge
+mame,fantjour,1,Fire,knowledge
+mame,fantjour,2,Bomb,knowledge
 mame,fantzn2,1,Shot,knowledge
 mame,fantzn2,2,Bomb,knowledge
 mame,fantzn2,stick,8-way joystick,mame2003-plus-listxml
@@ -277,12 +1139,74 @@ mame,fantzone,1,Shot,knowledge
 mame,fantzone,2,Bomb,knowledge
 mame,fantzone,3,Button 3,knowledge
 mame,fantzone,stick,8-way joystick,mame2003-plus-listxml
+mame,fastlane,1,Fire,knowledge
+mame,fastlane,2,Bomb,knowledge
+mame,fatfursp,1,Punch,knowledge
+mame,fatfursp,2,Kick,knowledge
+mame,fatfursp,3,Strong punch,knowledge
+mame,fatfursp,4,Strong kick,knowledge
+mame,fatfury1,1,Punch,knowledge
+mame,fatfury1,2,Kick,knowledge
+mame,fatfury1,3,Throw,knowledge
+mame,fatfury1,4,Plane shift,knowledge
+mame,fatfury2,1,Light punch,knowledge
+mame,fatfury2,2,Light kick,knowledge
+mame,fatfury2,3,Heavy punch,knowledge
+mame,fatfury2,4,Heavy kick,knowledge
+mame,fatfury3,1,Light punch,knowledge
+mame,fatfury3,2,Light kick,knowledge
+mame,fatfury3,3,Heavy punch,knowledge
+mame,fatfury3,4,Heavy kick,knowledge
+mame,fbfrenzy,1,Pass / Tackle,knowledge
+mame,fbfrenzy,2,Run,knowledge
+mame,fbfrenzy,3,Kick,knowledge
+mame,feversos,1,Fire,knowledge
+mame,feversos,2,Bomb,knowledge
+mame,ffight,1,Attack,knowledge
+mame,ffight,2,Jump,knowledge
+mame,ffreveng,1,Light punch,knowledge
+mame,ffreveng,2,Strong punch,knowledge
+mame,ffreveng,3,Guard,knowledge
+mame,ffreveng,4,Light kick,knowledge
+mame,ffreveng,5,Strong kick,knowledge
+mame,fghthist,1,Light punch,knowledge
+mame,fghthist,2,Medium punch,knowledge
+mame,fghthist,3,Heavy punch,knowledge
+mame,fghthist,4,Light kick,knowledge
+mame,fghthist,5,Medium kick,knowledge
+mame,fghthist,6,Heavy kick,knowledge
+mame,fhawk,1,Fire,knowledge
+mame,fhawk,2,Bomb,knowledge
+mame,finalb,1,Punch,knowledge
+mame,finalb,2,Grapple,knowledge
+mame,fireshrk,1,Fire,knowledge
+mame,fireshrk,2,Bomb,knowledge
+mame,firetrap,1,Fire,knowledge
+mame,fixeight,1,Fire,knowledge
+mame,fixeight,2,Bomb,knowledge
 mame,flicky,1,Throw,knowledge
 mame,flicky,stick,2-way joystick (left/right),mame2003-plus-listxml
+mame,flipshot,1,Flip,knowledge
 mame,foodf,1,Throw,arcade-history-confirmed
 mame,foodf,stick,analog stick,mame2003-plus-listxml
+mame,foodf2,1,Throw,knowledge
+mame,footchmp,1,Pass / Tackle,knowledge
+mame,footchmp,2,Shoot / Slide,knowledge
+mame,forgottn,1,Fire,knowledge
+mame,formatz,1,Fire,knowledge
+mame,formatz,2,Transform,knowledge
+mame,frenzy,1,Fire,knowledge
 mame,frogger,note,Joystick only - no buttons needed,knowledge
 mame,frogger,stick,4-way joystick,mame2003-plus-listxml
+mame,frogs,1,Jump,knowledge
+mame,frontlin,1,Fire,knowledge
+mame,frontlin,2,Grenade,knowledge
+mame,fround,1,Punch,knowledge
+mame,fround,2,Defend,knowledge
+mame,fshark,1,Fire,knowledge
+mame,fshark,2,Bomb,knowledge
+mame,fstarfrc,1,Fire,knowledge
+mame,fstarfrc,2,Bomb,knowledge
 mame,funkyjet,1,Attack,knowledge
 mame,funkyjet,2,Jump,knowledge
 mame,funkyjet,3,Button 3,knowledge
@@ -291,6 +1215,14 @@ mame,ga2,1,Attack,knowledge
 mame,ga2,2,Jump,knowledge
 mame,ga2,3,Magic,knowledge
 mame,ga2,stick,8-way joystick,mame2003-plus-listxml
+mame,gaia,1,Attack,knowledge
+mame,gaia,2,Jump,knowledge
+mame,gaia,3,Magic,knowledge
+mame,gaialast,1,Fire,knowledge
+mame,gaialast,2,Bomb,knowledge
+mame,gaiapols,1,Attack,knowledge
+mame,gaiapols,2,Jump,knowledge
+mame,gaiapols,3,Magic,knowledge
 mame,gaiden,1,Attack,knowledge
 mame,gaiden,2,Jump,knowledge
 mame,gaiden,3,Button 3,knowledge
@@ -301,8 +1233,15 @@ mame,galaga88,1,Fire,knowledge
 mame,galaga88,2,Button 2,knowledge
 mame,galaga88,3,Button 3,knowledge
 mame,galaga88,stick,8-way joystick,mame2003-plus-listxml
+mame,galastrm,3,Freeze input,mame2003-plus-source
 mame,galaxian,1,Fire,arcade-history-confirmed
 mame,galaxian,stick,2-way joystick (left/right),mame2003-plus-listxml
+mame,galaxyfg,1,Punch,knowledge
+mame,galaxyfg,2,Kick,knowledge
+mame,galaxyfg,3,Strong punch,knowledge
+mame,galaxyfg,4,Strong kick,knowledge
+mame,galivan,1,Fire,knowledge
+mame,galivan,2,Jump,knowledge
 mame,galmedes,1,Shot,knowledge
 mame,galmedes,2,Bomb,knowledge
 mame,galmedes,stick,8-way joystick,mame2003-plus-listxml
@@ -310,25 +1249,70 @@ mame,gangwars,1,Punch,knowledge
 mame,gangwars,2,Kick,knowledge
 mame,gangwars,3,Jump,knowledge
 mame,gangwars,stick,8-way joystick,mame2003-plus-listxml
+mame,ganryu,1,Attack,knowledge
+mame,ganryu,2,Jump,knowledge
+mame,ganryu,3,Special,knowledge
 mame,gaplus,1,Fire,arcade-history-confirmed
 mame,gaplus,stick,8-way joystick,mame2003-plus-listxml
+mame,gaunt2,1,Fire,knowledge
+mame,gaunt2,2,Magic,knowledge
 mame,gaunt22p,1,Fire,knowledge
 mame,gaunt22p,2,Magic,knowledge
 mame,gaunt22p,stick,8-way joystick,mame2003-plus-listxml
 mame,gaunt2p,1,Fire,knowledge
 mame,gaunt2p,2,Magic,knowledge
 mame,gaunt2p,stick,8-way joystick,mame2003-plus-listxml
+mame,gaxeduel,1,Light attack,knowledge
+mame,gaxeduel,2,Heavy attack,knowledge
+mame,gaxeduel,3,Kick,knowledge
+mame,gaxeduel,4,Magic,knowledge
+mame,gberet,1,Knife,knowledge
+mame,gberet,2,Weapon,knowledge
+mame,gbusters,1,Fire,knowledge
+mame,gbusters,2,Bomb,knowledge
+mame,gdarius,1,Fire / Bomb,knowledge
+mame,gdarius,2,Capture ball,knowledge
+mame,gdarius,3,Alpha beam,knowledge
+mame,gdarius2,1,Fire / Bomb,knowledge
+mame,gdarius2,2,Capture ball,knowledge
+mame,gdarius2,3,Alpha beam,knowledge
+mame,gemini,1,Fire,knowledge
+mame,gemini,2,Gunball,knowledge
+mame,genix,1,Attack,knowledge
+mame,genix,2,Jump,knowledge
+mame,gforce2,1,Fire,knowledge
+mame,gforce2,2,Missile,knowledge
+mame,gground,1,Fire,knowledge
+mame,gground,2,Special fire,knowledge
+mame,gground,3,Select,knowledge
 mame,ghostb,1,Fire,knowledge
 mame,ghostb,2,Capture,knowledge
 mame,ghostb,stick,8-way joystick,mame2003-plus-listxml
+mame,ghoulsu,1,Fire,knowledge
+mame,ghoulsu,2,Jump,knowledge
+mame,gigandes,1,Fire,knowledge
+mame,gigandes,2,Bomb,knowledge
+mame,gigawing,1,Fire,knowledge
+mame,gigawing,2,Reflect / Bomb,knowledge
+mame,gijoe,1,Fire,knowledge
+mame,gijoe,2,Jump,knowledge
+mame,gijoe,3,Special,knowledge
 mame,gijoeu,1,Shot,knowledge
 mame,gijoeu,2,Jump,knowledge
 mame,gijoeu,3,Special,knowledge
 mame,gijoeu,stick,8-way joystick,mame2003-plus-listxml
+mame,gladiatr,1,Upper attack,knowledge
+mame,gladiatr,2,Lower attack,knowledge
+mame,gladiatr,3,Shield,knowledge
+mame,gloc,1,Gun,knowledge
+mame,gloc,2,Missile,knowledge
+mame,gloc,3,Throttle,knowledge
 mame,gnbarich,1,Flipper,knowledge
 mame,gnbarich,2,Button 2,knowledge
 mame,gnbarich,3,Button 3,knowledge
 mame,gnbarich,stick,8-way joystick,mame2003-plus-listxml
+mame,gng,1,Fire,knowledge
+mame,gng,2,Jump,knowledge
 mame,gngt,1,Fire,knowledge
 mame,gngt,2,Jump,knowledge
 mame,gngt,stick,8-way joystick,mame2003-plus-listxml
@@ -336,12 +1320,21 @@ mame,godzilla,1,Attack,knowledge
 mame,godzilla,2,Jump,knowledge
 mame,godzilla,3,Special,knowledge
 mame,godzilla,stick,8-way joystick,mame2003-plus-listxml
+mame,gogomile,1,Jump,knowledge
 mame,goldnaxe,1,Magic,arcade-history-confirmed
 mame,goldnaxe,2,Attack,arcade-history-confirmed
 mame,goldnaxe,3,Jump,arcade-history-confirmed
 mame,goldnaxe,stick,8-way joystick,mame2003-plus-listxml
+mame,gondo,1,Fire,knowledge
+mame,gondo,2,Bomb,knowledge
 mame,gorf,1,Fire,knowledge
 mame,gorf,stick,8-way joystick,mame2003-plus-listxml
+mame,gowcaizr,1,Punch,knowledge
+mame,gowcaizr,2,Kick,knowledge
+mame,gowcaizr,3,Strong punch,knowledge
+mame,gowcaizr,4,Strong kick,knowledge
+mame,gpilots,1,Fire,knowledge
+mame,gpilots,2,Bomb,knowledge
 mame,gradius,1,Shot,knowledge
 mame,gradius,2,Missile,knowledge
 mame,gradius,3,Power Up,knowledge
@@ -350,6 +1343,17 @@ mame,gradius2,1,Shot,knowledge
 mame,gradius2,2,Missile,knowledge
 mame,gradius2,3,Power Up,knowledge
 mame,gradius2,stick,8-way joystick,mame2003-plus-listxml
+mame,gradius3,1,Fire,knowledge
+mame,gradius3,2,Missile,knowledge
+mame,gradius3,3,Power up,knowledge
+mame,gratia,1,Fire,knowledge
+mame,gratia,2,Bomb,knowledge
+mame,gravitar,1,Fire,knowledge
+mame,gravitar,2,Thrust,knowledge
+mame,gravitar,3,Shields / Tractor,knowledge
+mame,grdforce,1,Fire,knowledge
+mame,grdforce,2,Turret,knowledge
+mame,grdforce,3,Bomb,knowledge
 mame,grdians,1,Attack,knowledge
 mame,grdians,2,Jump,knowledge
 mame,grdians,3,Special,knowledge
@@ -358,22 +1362,45 @@ mame,grdius3e,1,Shot,knowledge
 mame,grdius3e,2,Missile,knowledge
 mame,grdius3e,3,Power Up,knowledge
 mame,grdius3e,stick,8-way joystick,mame2003-plus-listxml
+mame,gridlee,1,Fire,knowledge
+mame,grindstm,1,Fire,knowledge
+mame,grindstm,2,Bomb,knowledge
+mame,groundfx,1,Accelerate,knowledge
+mame,groundfx,2,Brake,knowledge
+mame,growl,1,Attack,knowledge
+mame,growl,2,Jump,knowledge
 mame,growlu,1,Attack,knowledge
 mame,growlu,2,Jump,knowledge
 mame,growlu,3,Special,knowledge
 mame,growlu,stick,8-way joystick,mame2003-plus-listxml
+mame,gt2k,1,Swing,knowledge
+mame,gt99,1,Swing,knowledge
+mame,gtg,1,Swing,knowledge
 mame,gtmr2,1,Accelerate,knowledge
 mame,gtmr2,2,Brake,knowledge
 mame,gtmr2,3,Gear Up,knowledge
 mame,gtmr2,4,Gear Down,knowledge
 mame,gtmr2,stick,8-way joystick,mame2003-plus-listxml
+mame,gtmrusa,1,button1 is usually accel.,mame2003-plus-source
+mame,gtmrusa,2,swapped for consistency:,mame2003-plus-source
+mame,guardian,1,Punch,knowledge
+mame,guardian,2,Kick,knowledge
+mame,guardian,3,Jump,knowledge
+mame,gulfstrm,1,Fire,knowledge
+mame,gulfstrm,2,Bomb,knowledge
+mame,gunbird,1,Fire,knowledge
+mame,gunbird,2,Bomb,knowledge
 mame,gunbird2,1,Shot,knowledge
 mame,gunbird2,2,Bomb,knowledge
 mame,gunbird2,3,Melee,knowledge
 mame,gunbird2,stick,8-way joystick,mame2003-plus-listxml
+mame,gundhara,1,Fire,knowledge
+mame,gundhara,2,Bomb,knowledge
 mame,gunforc2,1,Fire,knowledge
 mame,gunforc2,2,Jump,knowledge
 mame,gunforc2,stick,8-way joystick,mame2003-plus-listxml
+mame,gunforce,1,Fire,knowledge
+mame,gunforce,2,Jump,knowledge
 mame,gunlock,1,Fire,knowledge
 mame,gunlock,2,Lock-on,knowledge
 mame,gunlock,3,Button 3,knowledge
@@ -382,6 +1409,9 @@ mame,gunlock,stick,8-way joystick,mame2003-plus-listxml
 mame,gunnail,1,Shot,knowledge
 mame,gunnail,2,Bomb,knowledge
 mame,gunnail,stick,8-way joystick,mame2003-plus-listxml
+mame,gunsmoke,1,Fire left,knowledge
+mame,gunsmoke,2,Fire center,knowledge
+mame,gunsmoke,3,Fire right,knowledge
 mame,gunsmoku,1,Shoot Left,knowledge
 mame,gunsmoku,2,Shoot Up,knowledge
 mame,gunsmoku,3,Shoot Right,knowledge
@@ -390,29 +1420,87 @@ mame,guwange,1,Shot / Shikigami (hold),knowledge
 mame,guwange,2,Bomb,knowledge
 mame,guwange,3,Button 3,knowledge
 mame,guwange,stick,8-way joystick,mame2003-plus-listxml
+mame,gwarb,1,Fire,knowledge
+mame,gwarb,2,Grenade,knowledge
 mame,gyruss,1,Fire,knowledge
 mame,gyruss,stick,2-way joystick (left/right),mame2003-plus-listxml
+mame,halleys,1,Fire,knowledge
+mame,halleys,2,Bomb,knowledge
 mame,hangon,stick,handlebars,mame2003-plus-listxml
+mame,harddunk,1,Shoot / Block,knowledge
+mame,harddunk,2,Pass / Steal,knowledge
+mame,harddunk,3,Turbo,knowledge
 mame,hattrick,1,Shoot,knowledge
 mame,hattrick,stick,8-way joystick,mame2003-plus-listxml
+mame,hbarrel,1,Fire,knowledge
+mame,hbarrel,2,Grenade,knowledge
+mame,hcastle,1,Attack,knowledge
+mame,hcastle,2,Jump,knowledge
+mame,heatbrl,1,Fire,knowledge
+mame,heatbrl,2,Jump,knowledge
 mame,heatbrlu,1,Fire,knowledge
 mame,heatbrlu,2,Jump,knowledge
 mame,heatbrlu,stick,8-way joystick,mame2003-plus-listxml
+mame,hellfire,1,Fire,knowledge
+mame,hellfire,2,Change direction,knowledge
+mame,hharry,1,Hammer,knowledge
+mame,hharry,2,Jump,knowledge
 mame,hharryu,1,Hammer,knowledge
 mame,hharryu,2,Jump,knowledge
 mame,hharryu,3,Button 3,knowledge
 mame,hharryu,4,Button 4,knowledge
 mame,hharryu,stick,8-way joystick,mame2003-plus-listxml
+mame,higemaru,1,Throw barrel,knowledge
+mame,hippodrm,1,Attack,knowledge
+mame,hippodrm,2,Jump,knowledge
+mame,hitice,1,Shoot / Check,knowledge
+mame,hitice,2,Pass,knowledge
+mame,hitice,3,Fight,knowledge
+mame,holo,1,Punch,knowledge
+mame,holo,2,Kick,knowledge
 mame,hooku,1,Attack,knowledge
 mame,hooku,2,Jump,knowledge
 mame,hooku,stick,8-way joystick,mame2003-plus-listxml
+mame,hoops96,1,Shoot,knowledge
+mame,hoops96,2,Pass,knowledge
+mame,hoops96,3,Turbo,knowledge
 mame,horizon,1,Fire,knowledge
 mame,horizon,2,Bomb,knowledge
 mame,horizon,stick,8-way joystick,mame2003-plus-listxml
+mame,hotchase,1,Accelerate,knowledge
+mame,hotchase,2,Brake,knowledge
+mame,hotdogst,1,Fire,knowledge
+mame,hotdogst,2,Bomb,knowledge
+mame,hsf2,1,Light punch,knowledge
+mame,hsf2,2,Medium punch,knowledge
+mame,hsf2,3,Heavy punch,knowledge
+mame,hsf2,4,Light kick,knowledge
+mame,hsf2,5,Medium kick,knowledge
+mame,hsf2,6,Heavy kick,knowledge
+mame,hvymetal,1,Fire,knowledge
+mame,hvymetal,2,Bomb,knowledge
 mame,hvysmsh,1,Shoot / Pass,knowledge
 mame,hvysmsh,2,Jump,knowledge
 mame,hvysmsh,3,Block,knowledge
 mame,hvysmsh,stick,8-way joystick,mame2003-plus-listxml
+mame,hvyunit,1,Fire,knowledge
+mame,hvyunit,2,Transform,knowledge
+mame,hyperpac,1,jump,mame2003-plus-source
+mame,hyperpac,2,fire,mame2003-plus-source
+mame,hyperspt,1,Run,knowledge
+mame,hyperspt,2,Action,knowledge
+mame,hyperspt,3,Run,knowledge
+mame,hyprduel,1,Fire,knowledge
+mame,hyprduel,2,Transform,knowledge
+mame,hyprduel,3,Bomb,knowledge
+mame,ibarablk,1,Fire,knowledge
+mame,ibarablk,2,Bomb,knowledge
+mame,ibarablk,3,Rapid fire,knowledge
+mame,ikari,1,Fire,knowledge
+mame,ikari,2,Grenade,knowledge
+mame,ikari3,1,Punch / Fire,knowledge
+mame,ikari3,2,Kick,knowledge
+mame,ikari3,3,Jump,knowledge
 mame,ikari3nr,1,Punch / Fire,knowledge
 mame,ikari3nr,2,Kick,knowledge
 mame,ikari3nr,3,Grenade,knowledge
@@ -420,43 +1508,195 @@ mame,ikari3nr,stick,8-way joystick,mame2003-plus-listxml
 mame,ikarijpb,1,Fire,knowledge
 mame,ikarijpb,2,Grenade,knowledge
 mame,ikarijpb,stick,8-way joystick,mame2003-plus-listxml
+mame,imgfight,1,Fire,knowledge
+mame,imgfight,2,Speed,knowledge
+mame,indytemp,1,Whip,knowledge
+mame,insectx,1,Fire,knowledge
+mame,insectx,2,Bomb,knowledge
 mame,inthunt,1,Fire,knowledge
 mame,inthunt,2,Bomb,knowledge
 mame,inthunt,stick,8-way joystick,mame2003-plus-listxml
 mame,invaders,1,Fire,knowledge
 mame,invaders,stick,2-way joystick (left/right),mame2003-plus-listxml
+mame,invadpt2,1,Fire,knowledge
+mame,invinco,1,Fire,knowledge
 mame,irobot,1,Fire,knowledge
 mame,irobot,2,Start / Jump,knowledge
 mame,irobot,stick,flight stick,mame2003-plus-listxml
+mame,ironclad,1,Fire,knowledge
+mame,ironclad,2,Bomb,knowledge
+mame,ironhors,1,Fire,knowledge
+mame,ironhors,2,Jump,knowledge
+mame,ironhors,3,Duck,knowledge
+mame,jackal,1,Machine gun,knowledge
+mame,jackal,2,Grenade / Missile,knowledge
 mame,jailbrek,1,Fire,knowledge
 mame,jailbrek,2,Weapon,knowledge
 mame,jailbrek,stick,8-way joystick,mame2003-plus-listxml
+mame,jdreddp,1,Kick,mame-source
+mame,jdreddp,2,Jump,mame-source
+mame,jdreddp,3,Punch,mame-source
+mame,jdreddp,4,Crouch,mame-source
+mame,jedi,1,Fire,knowledge
+mame,jjsquawk,1,Fire,knowledge
+mame,jjsquawk,2,Jump,knowledge
+mame,joemacr,1,Attack,knowledge
+mame,joemacr,2,Jump,knowledge
+mame,jojon,1,Light attack,knowledge
+mame,jojon,2,Medium attack,knowledge
+mame,jojon,3,Heavy attack,knowledge
+mame,jojon,4,Stand,knowledge
 mame,journey,1,Fire,knowledge
 mame,journey,stick,4-way joystick,mame2003-plus-listxml
 mame,joust,1,Flap,arcade-history-confirmed
 mame,joust,stick,2-way joystick (left/right),mame2003-plus-listxml
+mame,joust2,2,Start/Transform,mame-source
+mame,jpark,1,Trigger,knowledge
+mame,jumpbug,1,Fire,knowledge
 mame,jungleh,1,Jump / Knife,knowledge
 mame,jungleh,stick,8-way joystick,mame2003-plus-listxml
+mame,junglek,1,Jump / Action,knowledge
 mame,junofrst,1,Fire,knowledge
 mame,junofrst,2,Warp,knowledge
 mame,junofrst,3,Button 3,knowledge
 mame,junofrst,stick,8-way joystick,mame2003-plus-listxml
+mame,kabukikl,1,Light slash,knowledge
+mame,kabukikl,2,Kick,knowledge
+mame,kabukikl,3,Heavy slash,knowledge
+mame,kabukikl,4,Special,knowledge
+mame,kabukiz,1,Attack,knowledge
+mame,kabukiz,2,Jump,knowledge
+mame,kageki,1,Punch,knowledge
+mame,kageki,2,Kick,knowledge
+mame,kangaroo,1,Punch,knowledge
+mame,karatblz,1,Punch,knowledge
+mame,karatblz,2,Kick,knowledge
+mame,karatblz,3,Jump,knowledge
+mame,karatour,1,Punch,knowledge
+mame,karatour,2,Kick,knowledge
 mame,karnov,1,Fire,knowledge
 mame,karnov,2,Jump,knowledge
 mame,karnov,3,Item,knowledge
 mame,karnov,stick,8-way joystick,mame2003-plus-listxml
+mame,karnovr,1,Light punch,knowledge
+mame,karnovr,2,Light kick,knowledge
+mame,karnovr,3,Heavy punch,knowledge
+mame,karnovr,4,Heavy kick,knowledge
+mame,kazan,1,Attack,knowledge
+mame,kazan,2,Jump,knowledge
+mame,kbash,1,Punch,knowledge
+mame,kbash,2,Jump,knowledge
+mame,kbash,3,Special,knowledge
+mame,kbash2,1,Punch,knowledge
+mame,kbash2,2,Jump,knowledge
+mame,kbash2,3,Special,knowledge
 mame,kchamp,note,"Two joysticks, no buttons",knowledge
 mame,kchamp,stick,dual joysticks,mame2003-plus-listxml
+mame,ket,1,Shot (tap) / Laser (hold),knowledge
+mame,ket,2,Laser,knowledge
+mame,ket,3,Bomb,knowledge
 mame,kick,1,Kick,knowledge
 mame,kick,stick,spinner,mame2003-plus-listxml
+mame,kicker,1,Kick,knowledge
+mame,kicker,2,Jump,knowledge
+mame,kicknrun,1,Kick / Shoot,knowledge
+mame,kicknrun,2,Pass,knowledge
+mame,kidniki,1,Attack,knowledge
+mame,kidniki,2,Jump,knowledge
+mame,kikcubic,1,Push,knowledge
+mame,kikikai,1,Throw card,knowledge
+mame,kikikai,2,Swing wand,knowledge
+mame,kingdmgp,1,Fire,knowledge
+mame,kingdmgp,2,Bomb,knowledge
+mame,kingofb,1,Punch,knowledge
+mame,kingofb,2,Block,knowledge
+mame,kingofb,3,Special,knowledge
+mame,kinst,1,High Attack - Quick,mame-source
+mame,kinst,2,High Attack - Medium,mame-source
+mame,kinst,3,High Attack - Fierce,mame-source
+mame,kinst,4,Low Attack - Quick,mame-source
+mame,kinst,5,Low Attack - Medium,mame-source
+mame,kinst,6,Low Attack - Fierce,mame-source
+mame,kinst2,1,High Attack - Quick,mame-source
+mame,kinst2,2,High Attack - Medium,mame-source
+mame,kinst2,3,High Attack - Fierce,mame-source
+mame,kinst2,4,Low Attack - Quick,mame-source
+mame,kinst2,5,Low Attack - Medium,mame-source
+mame,kinst2,6,Low Attack - Fierce,mame-source
+mame,kizuna,1,Light punch,knowledge
+mame,kizuna,2,Light kick,knowledge
+mame,kizuna,3,Heavy punch,knowledge
+mame,kizuna,4,Tag,knowledge
 mame,klax,1,Flip,knowledge
 mame,klax,stick,4-way joystick,mame2003-plus-listxml
+mame,kncljoe,1,Punch,knowledge
+mame,kncljoe,2,Kick,knowledge
+mame,knights,1,Attack,knowledge
+mame,knights,2,Jump,knowledge
+mame,kod,1,Attack,knowledge
+mame,kod,2,Jump,knowledge
+mame,kof94,1,Light punch,knowledge
+mame,kof94,2,Light kick,knowledge
+mame,kof94,3,Heavy punch,knowledge
+mame,kof94,4,Heavy kick,knowledge
+mame,kof95,1,Light punch,knowledge
+mame,kof95,2,Light kick,knowledge
+mame,kof95,3,Heavy punch,knowledge
+mame,kof95,4,Heavy kick,knowledge
+mame,kof96,1,Light punch,knowledge
+mame,kof96,2,Light kick,knowledge
+mame,kof96,3,Heavy punch,knowledge
+mame,kof96,4,Heavy kick,knowledge
+mame,kof97,1,Light punch,knowledge
+mame,kof97,2,Light kick,knowledge
+mame,kof97,3,Heavy punch,knowledge
+mame,kof97,4,Heavy kick,knowledge
+mame,kof98,1,Light punch,knowledge
+mame,kof98,2,Light kick,knowledge
+mame,kof98,3,Heavy punch,knowledge
+mame,kof98,4,Heavy kick,knowledge
+mame,kotm,1,Punch,knowledge
+mame,kotm,2,Kick,knowledge
+mame,kotm,3,Grab,knowledge
+mame,kotm2,1,Punch,knowledge
+mame,kotm2,2,Kick,knowledge
+mame,kotm2,3,Grab,knowledge
+mame,kov,1,Attack,knowledge
+mame,kov,2,Jump,knowledge
+mame,kov,3,Special,knowledge
+mame,kov,4,Item,knowledge
+mame,kov2,1,Attack,knowledge
+mame,kov2,2,Jump,knowledge
+mame,kov2,3,Special,knowledge
+mame,kov2,4,Item,knowledge
 mame,kungfum,1,Kick,knowledge
 mame,kungfum,2,Punch,knowledge
 mame,kungfum,stick,8-way joystick,mame2003-plus-listxml
+mame,kurikint,1,Attack,knowledge
+mame,kurikint,2,Jump,knowledge
+mame,kyros,1,Attack,knowledge
+mame,kyros,2,Jump,knowledge
+mame,ladybug,1,Fire,knowledge
+mame,landmakr,1,Drop / Rotate,knowledge
 mame,landmkrp,1,Rotate,knowledge
 mame,landmkrp,2,Button 2,knowledge
 mame,landmkrp,stick,8-way joystick,mame2003-plus-listxml
+mame,lastblad,1,Weak slash,knowledge
+mame,lastblad,2,Strong slash,knowledge
+mame,lastblad,3,Kick,knowledge
+mame,lastblad,4,Deflect,knowledge
+mame,lastbld2,1,Weak slash,knowledge
+mame,lastbld2,2,Strong slash,knowledge
+mame,lastbld2,3,Kick,knowledge
+mame,lastbld2,4,Deflect,knowledge
+mame,lastduel,1,Fire,knowledge
+mame,lastduel,2,Jump,knowledge
+mame,lasthope,1,Fire,knowledge
+mame,lasthope,2,Rotate pod,knowledge
+mame,lasthope,3,Bomb,knowledge
+mame,lastmisn,1,Fire,knowledge
+mame,lastmisn,2,Bomb,knowledge
+mame,lbowling,1,Bowl,knowledge
 mame,ldrun,1,Dig Left,arcade-history-confirmed
 mame,ldrun,2,Dig Right,arcade-history-confirmed
 mame,ldrun,stick,8-way joystick,mame2003-plus-listxml
@@ -466,12 +1706,26 @@ mame,ldrun2,stick,8-way joystick,mame2003-plus-listxml
 mame,ldrun4,1,Dig Left,arcade-history-confirmed
 mame,ldrun4,2,Dig Right,arcade-history-confirmed
 mame,ldrun4,stick,8-way joystick,mame2003-plus-listxml
+mame,legion,1,Fire,knowledge
+mame,legion,2,Bomb,knowledge
+mame,legionna,1,Punch,knowledge
+mame,legionna,2,Jump,knowledge
+mame,lemmings,1,Select / Assign,knowledge
+mame,lemmings,2,Skill menu,knowledge
+mame,lethalen,1,Trigger,knowledge
 mame,lethalth,1,Fire,knowledge
 mame,lethalth,2,Special,knowledge
 mame,lethalth,stick,8-way joystick,mame2003-plus-listxml
+mame,lghost,1,Trigger,knowledge
+mame,lgtnfght,1,Fire,knowledge
+mame,lgtnfght,2,Bomb,knowledge
+mame,lgtnfght,3,Speed,knowledge
 mame,lifefrce,1,Shot,knowledge
 mame,lifefrce,2,Missile,knowledge
 mame,lifefrce,stick,8-way joystick,mame2003-plus-listxml
+mame,lightbr,1,Attack,knowledge
+mame,lightbr,2,Jump,knowledge
+mame,lightbr,3,Magic,knowledge
 mame,liquidk,1,Water Bomb,knowledge
 mame,liquidk,2,Jump,knowledge
 mame,liquidk,stick,8-way joystick,mame2003-plus-listxml
@@ -482,6 +1736,9 @@ mame,llander,1,Abort,knowledge
 mame,llander,2,Rotate Left,knowledge
 mame,llander,3,Rotate Right,knowledge
 mame,llander,stick,thrust lever,mame2003-plus-listxml
+mame,loderndf,3,Can be used as Retry button,mame2003-plus-source
+mame,loffire,1,Trigger,knowledge
+mame,loffire,2,Missile,knowledge
 mame,loht,1,Fire,knowledge
 mame,loht,2,Jump,knowledge
 mame,loht,3,Button 3,knowledge
@@ -490,9 +1747,21 @@ mame,loht,stick,8-way joystick,mame2003-plus-listxml
 mame,looping,1,Fire,knowledge
 mame,looping,2,Accelerate,knowledge
 mame,looping,stick,2-way joystick (up/down),mame2003-plus-listxml
+mame,lrescue,1,Fire / Thrust,knowledge
+mame,lresort,1,Fire,knowledge
+mame,lresort,2,Lock pod,knowledge
+mame,lsasquad,1,Fire,knowledge
+mame,lsasquad,2,Bomb,knowledge
+mame,luckywld,1,Fire,knowledge
 mame,lwings,1,Fire,knowledge
 mame,lwings,2,Bomb,knowledge
 mame,lwings,stick,8-way joystick,mame2003-plus-listxml
+mame,mace,1,Quick,mame-source
+mame,mace,2,Strong,mame-source
+mame,mace,3,Evade,mame-source
+mame,mace,4,Kick,mame-source
+mame,mach3,1,Laser,knowledge
+mame,mach3,2,Bomb,knowledge
 mame,macross,1,Fire,knowledge
 mame,macross,2,Bomb,knowledge
 mame,macross,stick,8-way joystick,mame2003-plus-listxml
@@ -504,33 +1773,71 @@ mame,macrossp,2,Bomb,knowledge
 mame,macrossp,3,Change,knowledge
 mame,macrossp,4,Button 4,knowledge
 mame,macrossp,stick,8-way joystick,mame2003-plus-listxml
+mame,madgear,1,Accelerate,knowledge
+mame,madgear,2,Brake,knowledge
+mame,madgear,3,Jump,knowledge
+mame,magdrop3,1,Grab / Throw,knowledge
+mame,maglord,1,Fire,knowledge
+mame,maglord,2,Jump,knowledge
+mame,magmax,1,Fire,knowledge
+mame,magmax,2,Bomb,knowledge
 mame,mainev2p,1,Punch,knowledge
 mame,mainev2p,2,Grab,knowledge
 mame,mainev2p,stick,8-way joystick,mame2003-plus-listxml
+mame,mainevt,1,Punch,knowledge
+mame,mainevt,2,Kick,knowledge
+mame,majtitl2,1,Swing,knowledge
 mame,mappy,1,Door,knowledge
 mame,mappy,stick,2-way joystick (left/right),mame2003-plus-listxml
 mame,marble,stick,trackball,mame2003-plus-listxml
+mame,marblmd2,1,Jump,knowledge
 mame,mario,1,Jump,knowledge
 mame,mario,stick,2-way joystick (left/right),mame2003-plus-listxml
+mame,martmast,1,Weak attack,knowledge
+mame,martmast,2,Strong attack,knowledge
+mame,martmast,3,Kick,knowledge
+mame,martmast,4,Special,knowledge
 mame,mazinger,1,Attack,knowledge
 mame,mazinger,2,Jump,knowledge
 mame,mazinger,3,Bomb,knowledge
 mame,mazinger,stick,8-way joystick,mame2003-plus-listxml
+mame,mbombrd,1,Punch,knowledge
+mame,mbombrd,2,Jump,knowledge
+mame,mbombrd,3,Pin,knowledge
+mame,mechatt,1,Fire,mame-source
+mame,mechatt,2,Grenade,mame-source
+mame,megaman2,1,Fire,knowledge
+mame,megaman2,2,Jump,knowledge
+mame,megaman2,3,Special weapon,knowledge
+mame,megazone,1,Fire,knowledge
+mame,megazone,2,Bomb,knowledge
+mame,mercs,1,Fire,knowledge
+mame,mercs,2,Bomb,knowledge
 mame,metamrph,1,Attack,knowledge
 mame,metamrph,2,Jump,knowledge
 mame,metamrph,3,Metamorph,knowledge
 mame,metamrph,stick,8-way joystick,mame2003-plus-listxml
+mame,metlhawk,1,Fire,knowledge
+mame,metlhawk,2,Missile,knowledge
 mame,metmqstr,1,Attack,knowledge
 mame,metmqstr,2,Jump,knowledge
 mame,metmqstr,3,Button 3,knowledge
 mame,metmqstr,4,Button 4,knowledge
 mame,metmqstr,stick,8-way joystick,mame2003-plus-listxml
+mame,metrocrs,1,Jump,knowledge
 mame,mgcrystl,1,Attack,knowledge
 mame,mgcrystl,2,Jump,knowledge
 mame,mgcrystl,stick,8-way joystick,mame2003-plus-listxml
 mame,mhavoc,1,Fire,knowledge
 mame,mhavoc,2,Shield,knowledge
 mame,mhavoc,stick,spinner,mame2003-plus-listxml
+mame,mia,1,Knife,knowledge
+mame,mia,2,Jump,knowledge
+mame,mia,3,Weapon,knowledge
+mame,midres,1,Fire,knowledge
+mame,midres,2,Jump,knowledge
+mame,mikie,1,Hip bash,knowledge
+mame,mikie,2,Throw,knowledge
 mame,milliped,1,Fire,knowledge
 mame,milliped,stick,trackball,mame2003-plus-listxml
 mame,missile,1,Left Base,knowledge
@@ -559,29 +1866,119 @@ mame,mk3,4,High Kick,mame-source
 mame,mk3,5,Block,mame-source
 mame,mk3,6,Run,mame-source
 mame,mk3,stick,8-way joystick,mame2003-plus-listxml
+mame,mmatrix,1,Fire (hold = Mosquito),knowledge
+mame,mmaulers,1,Attack,knowledge
+mame,mmaulers,2,Jump,knowledge
+mame,mmaulers,3,Special,knowledge
+mame,mmaze,1,Bubble,knowledge
+mame,mmaze,2,Jump,knowledge
+mame,mofflott,1,Push,knowledge
 mame,monsterb,1,Fire,arcade-history-confirmed
 mame,monsterb,stick,4-way joystick,mame2003-plus-listxml
+mame,mooncrst,1,Fire,knowledge
 mame,moonwlkb,1,Dance Attack,knowledge
 mame,moonwlkb,2,Button 2,knowledge
 mame,moonwlkb,stick,8-way joystick,mame2003-plus-listxml
 mame,mooua,1,Attack,knowledge
 mame,mooua,2,Jump,knowledge
 mame,mooua,stick,8-way joystick,mame2003-plus-listxml
+mame,mpang,1,Harpoon,knowledge
 mame,mpatrol,1,Fire,arcade-history-confirmed
 mame,mpatrol,2,Jump,arcade-history-confirmed
 mame,mpatrol,stick,2-way joystick (left/right),mame2003-plus-listxml
+mame,mplanets,1,Fire,knowledge
+mame,mplanets,2,Smart bomb,knowledge
 mame,mrdo,1,Throw Ball,knowledge
 mame,mrdo,stick,4-way joystick,mame2003-plus-listxml
+mame,mrdrillr,1,Drill,knowledge
+mame,msh,1,Light punch,knowledge
+mame,msh,2,Medium punch,knowledge
+mame,msh,3,Heavy punch,knowledge
+mame,msh,4,Light kick,knowledge
+mame,msh,5,Medium kick,knowledge
+mame,msh,6,Heavy kick,knowledge
+mame,mshvsf,1,Light punch,knowledge
+mame,mshvsf,2,Medium punch,knowledge
+mame,mshvsf,3,Heavy punch,knowledge
+mame,mshvsf,4,Light kick,knowledge
+mame,mshvsf,5,Medium kick,knowledge
+mame,mshvsf,6,Heavy kick,knowledge
+mame,mshvsfa,1,Light punch,knowledge
+mame,mshvsfa,2,Medium punch,knowledge
+mame,mshvsfa,3,Heavy punch,knowledge
+mame,mshvsfa,4,Light kick,knowledge
+mame,mshvsfa,5,Medium kick,knowledge
+mame,mshvsfa,6,Heavy kick,knowledge
+mame,mslug,1,Fire,knowledge
+mame,mslug,2,Jump,knowledge
+mame,mslug,3,Grenade,knowledge
+mame,mslug2t,1,Fire,knowledge
+mame,mslug2t,2,Jump,knowledge
+mame,mslug2t,3,Grenade,knowledge
+mame,mslugx,1,Fire,knowledge
+mame,mslugx,2,Jump,knowledge
+mame,mslugx,3,Grenade,knowledge
 mame,mspacman,note,Joystick only - no buttons needed,knowledge
 mame,mspacman,stick,4-way joystick,mame2003-plus-listxml
+mame,msword,1,Attack,knowledge
+mame,msword,2,Jump,knowledge
+mame,mtwins,1,Attack,knowledge
+mame,mtwins,2,Jump,knowledge
+mame,mtwins,3,Magic bomb,knowledge
+mame,mushisam,1,Fire,knowledge
+mame,mushisam,2,Bomb,knowledge
+mame,mushisam,3,Rapid fire,knowledge
+mame,mustache,1,Fire,knowledge
+mame,mustache,2,Bomb,knowledge
+mame,mustang,1,Fire,knowledge
+mame,mustang,2,Bomb,knowledge
+mame,mutantf,1,Attack,knowledge
+mame,mutantf,2,Jump,knowledge
+mame,mutnat,1,Attack,knowledge
+mame,mutnat,2,Jump,knowledge
+mame,mutnat,3,Special,knowledge
+mame,mvsc,1,Light punch,knowledge
+mame,mvsc,2,Medium punch,knowledge
+mame,mvsc,3,Heavy punch,knowledge
+mame,mvsc,4,Light kick,knowledge
+mame,mvsc,5,Medium kick,knowledge
+mame,mvsc,6,Heavy kick,knowledge
+mame,mvscb,1,Light punch,knowledge
+mame,mvscb,2,Medium punch,knowledge
+mame,mvscb,3,Heavy punch,knowledge
+mame,mvscb,4,Light kick,knowledge
+mame,mvscb,5,Medium kick,knowledge
+mame,mvscb,6,Heavy kick,knowledge
+mame,mwalk,1,Attack,knowledge
+mame,mwalk,2,Magic,knowledge
+mame,mwalk,3,Dance,knowledge
+mame,myhero,1,Punch,knowledge
+mame,myhero,2,Jump,knowledge
+mame,mysticri,1,Fire,knowledge
+mame,mysticri,2,Bomb,knowledge
+mame,mystston,1,Fire,knowledge
+mame,mystston,2,Jump,knowledge
+mame,mystwarr,1,Attack,knowledge
+mame,mystwarr,2,Jump,knowledge
+mame,mystwarr,3,Special,knowledge
 mame,mystwaru,1,Attack,knowledge
 mame,mystwaru,2,Jump,knowledge
 mame,mystwaru,stick,8-way joystick,mame2003-plus-listxml
+mame,nam1975,1,Fire,knowledge
+mame,nam1975,2,Roll,knowledge
+mame,nam1975,3,Grenade,knowledge
 mame,narc,1,Fire,mame-source
 mame,narc,2,Jump,mame-source
 mame,narc,3,Rocket Bomb,mame-source
 mame,narc,4,Crouch,mame-source
 mame,narc,stick,8-way joystick,mame2003-plus-listxml
+mame,nastar,1,Attack,knowledge
+mame,nastar,2,Jump,knowledge
+mame,natodef,1,Fire,knowledge
+mame,naughtyb,1,Throw,knowledge
+mame,nbahangt,1,Turbo,mame-source
+mame,nbahangt,2,Shoot / Block,mame-source
+mame,nbahangt,3,Pass / Steal,mame-source
 mame,nbajam,1,Turbo,play-tested
 mame,nbajam,2,Shoot / Block,play-tested
 mame,nbajam,3,Pass / Steal,play-tested
@@ -590,41 +1987,122 @@ mame,nbajamte,1,Turbo,play-tested
 mame,nbajamte,2,Shoot / Block,play-tested
 mame,nbajamte,3,Pass / Steal,play-tested
 mame,nbajamte,stick,8-way joystick,mame2003-plus-listxml
+mame,nbamht,1,Turbo,mame-source
+mame,nbamht,2,Shoot / Block,mame-source
+mame,nbamht,3,Pass / Steal,mame-source
 mame,nbbatman,1,Attack,knowledge
 mame,nbbatman,2,Jump,knowledge
 mame,nbbatman,stick,8-way joystick,mame2003-plus-listxml
+mame,ncombat,1,Attack,knowledge
+mame,ncombat,2,Jump,knowledge
+mame,ncombat,3,Special,knowledge
+mame,ncommand,1,Fire,knowledge
+mame,ncommand,2,Change weapon,knowledge
+mame,ncommand,3,Special,knowledge
+mame,nebulray,1,Fire,knowledge
+mame,nebulray,2,Bomb,knowledge
+mame,nemo,1,Attack,knowledge
+mame,nemo,2,Jump,knowledge
+mame,neobombe,1,Bomb,knowledge
+mame,neobombe,2,Detonate,knowledge
+mame,neodrift,1,Accelerate,knowledge
+mame,neodrift,2,Brake,knowledge
 mame,nibbler,note,Joystick only - no buttons needed,knowledge
 mame,nibbler,stick,4-way joystick,mame2003-plus-listxml
+mame,nightstr,1,Fire,knowledge
+mame,nightstr,2,Bomb,knowledge
+mame,ninclown,1,Attack,knowledge
+mame,ninclown,2,Jump,knowledge
 mame,ninjak,1,Attack,knowledge
 mame,ninjak,2,Jump,knowledge
 mame,ninjak,stick,8-way joystick,mame2003-plus-listxml
 mame,ninjakd2,1,Attack,knowledge
 mame,ninjakd2,2,Jump,knowledge
 mame,ninjakd2,stick,8-way joystick,mame2003-plus-listxml
+mame,ninjamas,1,Weak attack,knowledge
+mame,ninjamas,2,Kick,knowledge
+mame,ninjamas,3,Strong attack,knowledge
+mame,ninjamas,4,Weapon swap,knowledge
+mame,ninjaw,1,Attack,knowledge
+mame,ninjaw,2,Jump,knowledge
+mame,ninjaw,3,Defend,knowledge
+mame,ninjemak,1,Attack,knowledge
+mame,ninjemak,2,Jump,knowledge
+mame,nitd,1,Attack,knowledge
+mame,nitd,2,Jump,knowledge
+mame,nitd,3,Special,knowledge
 mame,nitrobal,1,Fire,knowledge
 mame,nitrobal,2,Jump,knowledge
 mame,nitrobal,stick,8-way joystick,mame2003-plus-listxml
 mame,noboranb,1,Button 1,knowledge
 mame,noboranb,2,Button 2,knowledge
 mame,noboranb,stick,8-way joystick,mame2003-plus-listxml
+mame,nost,1,Fire,knowledge
 mame,nrallyx,1,Smoke Screen,arcade-history-confirmed
 mame,nrallyx,stick,4-way joystick,mame2003-plus-listxml
 mame,nslasher,1,Attack,knowledge
 mame,nslasher,2,Jump,knowledge
 mame,nslasher,3,Special,knowledge
 mame,nslasher,stick,8-way joystick,mame2003-plus-listxml
+mame,nslashers,1,Attack,knowledge
+mame,nslashers,2,Jump,knowledge
+mame,nslashers,3,Special,knowledge
+mame,nspirit,1,Attack,knowledge
+mame,nspirit,2,Jump,knowledge
+mame,nwarr,1,Light punch,knowledge
+mame,nwarr,2,Medium punch,knowledge
+mame,nwarr,3,Heavy punch,knowledge
+mame,nwarr,4,Light kick,knowledge
+mame,nwarr,5,Medium kick,knowledge
+mame,nwarr,6,Heavy kick,knowledge
+mame,nzeroteam,1,Punch,knowledge
+mame,nzeroteam,2,Jump,knowledge
+mame,nzeroteam,3,Special,knowledge
 mame,offroad,1,Nitro,knowledge
 mame,offroad,stick,wheel,mame2003-plus-listxml
+mame,offroadt,1,Nitro,knowledge
+mame,omegrace,1,Fire,knowledge
+mame,omegrace,2,Thrust,knowledge
+mame,openice,1,Turbo,mame-source
+mame,openice,2,Shoot / Block,mame-source
+mame,openice,3,Pass / Steal,mame-source
+mame,opwolf,1,Trigger,knowledge
+mame,opwolf,2,Grenade,knowledge
+mame,opwolf3,1,Trigger,knowledge
+mame,opwolf3,2,Grenade,knowledge
+mame,ordyne,1,Fire,knowledge
+mame,ordyne,2,Bomb,knowledge
+mame,orlegend,1,Attack,knowledge
+mame,orlegend,2,Jump,knowledge
+mame,orlegend,3,Special,knowledge
+mame,orlegend,4,Item,knowledge
+mame,orunners,1,Shift,knowledge
+mame,orunners,2,Music,knowledge
+mame,oscar,1,Fire,knowledge
+mame,oscar,2,Jump,knowledge
+mame,osman,1,Attack,knowledge
+mame,osman,2,Jump,knowledge
+mame,othunder,1,Trigger,knowledge
+mame,othunder,2,Grenade,knowledge
 mame,outfxies,1,Attack,knowledge
 mame,outfxies,2,Jump,knowledge
 mame,outfxies,3,Pick up,knowledge
 mame,outfxies,stick,8-way joystick,mame2003-plus-listxml
+mame,outrun,1,Accelerate,knowledge
+mame,outrun,2,Brake,knowledge
+mame,outrun,3,Gear shift,knowledge
 mame,outrunb,1,Gear,knowledge
 mame,outrunb,stick,wheel,mame2003-plus-listxml
 mame,outzone,1,Fire,knowledge
 mame,outzone,2,Bomb,knowledge
 mame,outzone,3,Change Weapon,knowledge
 mame,outzone,stick,8-way joystick,mame2003-plus-listxml
+mame,overtop,1,Accelerate,knowledge
+mame,overtop,2,Brake,knowledge
+mame,p47,1,Fire,knowledge
+mame,p47,2,Bomb,knowledge
+mame,p47aces,1,Fire,knowledge
+mame,p47aces,2,Bomb,knowledge
 mame,pacland,1,Jump,knowledge
 mame,pacland,2,Left,knowledge
 mame,pacland,3,Right,knowledge
@@ -632,6 +2110,10 @@ mame,pacland,note,Run with the side buttons,knowledge
 mame,pacland,stick,buttons only,mame2003-plus-listxml
 mame,pacman,note,Joystick only - no buttons needed,knowledge
 mame,pacman,stick,4-way joystick,mame2003-plus-listxml
+mame,pacmania,1,Jump,knowledge
+mame,pacnpal,1,Fire,knowledge
+mame,panic,1,Dig,knowledge
+mame,panic,2,Fill,knowledge
 mame,paperboy,1,Throw,knowledge
 mame,paperboy,2,Throw,knowledge
 mame,paperboy,stick,handlebars,mame2003-plus-listxml
@@ -639,38 +2121,94 @@ mame,parodius,1,Shot,knowledge
 mame,parodius,2,Missile,knowledge
 mame,parodius,3,Power Up,knowledge
 mame,parodius,stick,8-way joystick,mame2003-plus-listxml
+mame,pbaction,1,Left flipper,knowledge
+mame,pbaction,2,Right flipper,knowledge
+mame,pbobble,1,Shoot bubble,knowledge
+mame,pbobble2,1,Shoot bubble,knowledge
+mame,pbobble3,1,Shoot bubble,knowledge
+mame,pbobble4,1,Shoot bubble,knowledge
+mame,pdrift,1,Gear shift,knowledge
 mame,pengo,1,Push,arcade-history-confirmed
 mame,pengo,stick,4-way joystick,mame2003-plus-listxml
 mame,peterpak,1,Throw,knowledge
 mame,peterpak,2,Jump,knowledge
 mame,peterpak,stick,8-way joystick,mame2003-plus-listxml
+mame,phelios,1,Fire,knowledge
+mame,phelios,2,Bomb,knowledge
 mame,phoenix,1,Fire,arcade-history-confirmed
 mame,phoenix,2,Shield,arcade-history-confirmed
 mame,phoenix,stick,2-way joystick (left/right),mame2003-plus-listxml
+mame,pinkswts,1,Fire,knowledge
+mame,pinkswts,2,Bomb,knowledge
 mame,pipedrm,1,Place Pipe,knowledge
 mame,pipedrm,2,Button 2,knowledge
 mame,pipedrm,stick,8-way joystick,mame2003-plus-listxml
+mame,pipibibs,1,Fire,knowledge
+mame,pipibibs,2,Bomb,knowledge
+mame,pirates,1,Fire,knowledge
+mame,pirates,2,Bomb,knowledge
+mame,pitfall2,1,Jump,knowledge
 mame,pitfight,1,Punch,mame-source
 mame,pitfight,2,Kick,mame-source
 mame,pitfight,3,Jump/Start,mame-source
 mame,pitfight,stick,8-way joystick,mame2003-plus-listxml
+mame,plegends,1,Light punch,knowledge
+mame,plegends,2,Heavy punch,knowledge
+mame,plegends,3,Light kick,knowledge
+mame,plegends,4,Heavy kick,knowledge
+mame,pleiads,1,Fire,knowledge
+mame,pleiads,2,Warp,knowledge
+mame,plsmaswd,1,Weak attack,knowledge
+mame,plsmaswd,2,Strong attack,knowledge
+mame,plsmaswd,3,Kick,knowledge
+mame,plsmaswd,4,Plasma,knowledge
+mame,plusalph,1,Fire,knowledge
+mame,plusalph,2,Bomb,knowledge
+mame,pnickj,1,Rotate,knowledge
+mame,pocketrc,2,toggle view,mame2003-plus-source
 mame,polepos,1,Gear,knowledge
 mame,polepos,stick,wheel,mame2003-plus-listxml
 mame,polepos2,1,Gear,knowledge
 mame,polepos2,stick,wheel,mame2003-plus-listxml
 mame,pooyan,1,Shoot,arcade-history-confirmed
 mame,pooyan,stick,2-way joystick (up/down),mame2003-plus-listxml
+mame,popeye,1,Punch,knowledge
 mame,popeyef,1,Punch,arcade-history-confirmed
 mame,popeyef,stick,4-way joystick,mame2003-plus-listxml
+mame,poundfor,1,Punch,knowledge
 mame,pow,1,Punch,knowledge
 mame,pow,2,Jump,knowledge
 mame,pow,3,Kick,knowledge
 mame,pow,stick,8-way joystick,mame2003-plus-listxml
+mame,prehisle,1,Fire,knowledge
+mame,prehisle,2,Bomb,knowledge
+mame,prikura,1,Attack,knowledge
+mame,prikura,2,Jump,knowledge
+mame,prikura,3,Magic,knowledge
+mame,primrage,1,Fast bite,knowledge
+mame,primrage,2,Strong bite,knowledge
+mame,primrage,3,Fast swipe,knowledge
+mame,progear,1,Fire (hold = special),knowledge
+mame,progear,2,Bomb,knowledge
+mame,psychic5,1,Hammer,knowledge
+mame,psychic5,2,Jump,knowledge
+mame,psychos,1,Fire,knowledge
+mame,psychos,2,Jump,knowledge
+mame,ptblank,1,Trigger,knowledge
+mame,pulirula,1,Attack,knowledge
+mame,pulirula,2,Magic,knowledge
+mame,pulsar,1,Fire,knowledge
+mame,pulstar,1,Fire (hold = charge),knowledge
+mame,pulstar,2,Fire,knowledge
 mame,punchout,1,Left Punch,play-tested
 mame,punchout,2,Right Punch,play-tested
 mame,punchout,3,Power Punch,play-tested
 mame,punchout,note,Up + punch = head punch,play-tested
 mame,punchout,stick,4-way joystick,mame2003-plus-listxml
+mame,punisher,1,Attack,knowledge
+mame,punisher,2,Jump,knowledge
+mame,punkshot,1,Shoot / Punch,knowledge
+mame,punkshot,2,Pass / Jump,knowledge
 mame,punksht2,1,Throw,knowledge
 mame,punksht2,2,Jump,knowledge
 mame,punksht2,stick,8-way joystick,mame2003-plus-listxml
@@ -683,45 +2221,172 @@ mame,puyopuya,stick,8-way joystick,mame2003-plus-listxml
 mame,puzloopu,1,Shoot,knowledge
 mame,puzloopu,2,Button 2,knowledge
 mame,puzloopu,stick,8-way joystick,mame2003-plus-listxml
+mame,puzzli2,1,Rotate,knowledge
+mame,pzlbowl,1,Rotate,knowledge
 mame,qbert,note,Joystick only - no buttons needed,knowledge
 mame,qbert,stick,4-way joystick,mame2003-plus-listxml
 mame,qix,1,Fast Draw,knowledge
 mame,qix,2,Slow Draw,knowledge
 mame,qix,stick,4-way joystick,mame2003-plus-listxml
+mame,quartet2,1,Fire,knowledge
+mame,quartet2,2,Jump,knowledge
+mame,rabbit,1,Punch,knowledge
+mame,rabbit,2,Kick,knowledge
+mame,rabbit,3,Jump,knowledge
+mame,rackemup,1,Shoot,knowledge
+mame,radarscp,1,Fire,knowledge
+mame,radm,1,Accelerate,knowledge
+mame,radm,2,Brake,knowledge
+mame,radm,3,Shift,knowledge
+mame,radr,1,Accelerate,knowledge
+mame,radr,2,Brake,knowledge
+mame,raiden,1,Fire,knowledge
+mame,raiden,2,Bomb,knowledge
+mame,raiden2,1,Fire,knowledge
+mame,raiden2,2,Bomb,knowledge
+mame,raidendx,1,Fire,knowledge
+mame,raidendx,2,Bomb,knowledge
+mame,rallybik,1,Accelerate,knowledge
 mame,rallyx,1,Smoke Screen,arcade-history-confirmed
 mame,rallyx,stick,4-way joystick,mame2003-plus-listxml
+mame,rambo3,1,Fire,knowledge
+mame,rambo3,2,Bomb,knowledge
 mame,rampage,1,Punch,knowledge
 mame,rampage,2,Jump,knowledge
 mame,rampage,stick,8-way joystick,mame2003-plus-listxml
 mame,ramprt2p,1,Punch,knowledge
 mame,ramprt2p,2,Jump,knowledge
 mame,ramprt2p,stick,8-way joystick,mame2003-plus-listxml
+mame,raphero,1,Fire,knowledge
+mame,raphero,2,Bomb,knowledge
 mame,rastanu,1,Attack,knowledge
 mame,rastanu,2,Jump,knowledge
 mame,rastanu,stick,8-way joystick,mame2003-plus-listxml
+mame,rastsaga,1,Attack,knowledge
+mame,rastsaga,2,Jump,knowledge
+mame,raycris,1,Fire,knowledge
+mame,raycris,2,Lock-on laser,knowledge
+mame,raycris,3,Special attack,knowledge
+mame,raystorm,1,Fire,knowledge
+mame,raystorm,2,Lock-on laser,knowledge
+mame,rbff1,1,Punch,knowledge
+mame,rbff1,2,Kick,knowledge
+mame,rbff1,3,Strong attack,knowledge
+mame,rbff1,4,Line move,knowledge
+mame,rbff2,1,Punch,knowledge
+mame,rbff2,2,Kick,knowledge
+mame,rbff2,3,Strong attack,knowledge
+mame,rbff2,4,Line move,knowledge
+mame,rbffspec,1,Punch,knowledge
+mame,rbffspec,2,Kick,knowledge
+mame,rbffspec,3,Strong attack,knowledge
+mame,rbffspec,4,Line move,knowledge
+mame,rbisland,1,Rainbow,knowledge
+mame,rbisland,2,Jump,knowledge
+mame,rbislande,1,Rainbow,knowledge
+mame,rbislande,2,Jump,knowledge
+mame,rchase,1,Trigger,knowledge
+mame,rdft,1,Fire,knowledge
+mame,rdft,2,Bomb,knowledge
+mame,rdft2,1,Fire,knowledge
+mame,rdft2,2,Bomb,knowledge
+mame,reactor,1,Energy,knowledge
+mame,reactor,2,Decoy,knowledge
+mame,redearth,1,Light punch,knowledge
+mame,redearth,2,Medium punch,knowledge
+mame,redearth,3,Heavy punch,knowledge
+mame,redearth,4,Light kick,knowledge
+mame,redearth,5,Medium kick,knowledge
+mame,redearth,6,Heavy kick,knowledge
 mame,renegade,1,Attack Left,knowledge
 mame,renegade,2,Jump,knowledge
 mame,renegade,3,Attack Right,knowledge
 mame,renegade,stick,8-way joystick,mame2003-plus-listxml
+mame,repulse,1,Fire,knowledge
+mame,repulse,2,Bomb,knowledge
+mame,revx,1,Trigger,knowledge
+mame,revx,2,CD bomb,knowledge
+mame,rezon,1,Fire,knowledge
+mame,rezon,2,Bomb,knowledge
+mame,rfjet,1,Fire,knowledge
+mame,rfjet,2,Bomb,knowledge
+mame,ridgera2,1,Shift up,knowledge
+mame,ridgera2,2,Shift down,knowledge
+mame,ridgera2,3,View,knowledge
+mame,ridgerac,1,Shift up,knowledge
+mame,ridgerac,2,Shift down,knowledge
+mame,ridgerac,3,View,knowledge
+mame,ridhero,1,Accelerate,knowledge
+mame,ridhero,2,Brake,knowledge
+mame,ridhero,3,Turbo,knowledge
+mame,ridingf,1,Attack,knowledge
+mame,ridingf,2,Jump,knowledge
+mame,ringdest,1,Punch,knowledge
+mame,ringdest,2,Kick,knowledge
+mame,ringdest,3,Jump,knowledge
+mame,ringdest,4,Strong punch,knowledge
+mame,ringdest,5,Strong kick,knowledge
+mame,ringdest,6,Pin,knowledge
 mame,ringking,1,Punch,knowledge
 mame,ringking,2,Guard,knowledge
 mame,ringking,3,Button 3,knowledge
 mame,ringking,stick,8-way joystick,mame2003-plus-listxml
+mame,riot,1,Fire,knowledge
+mame,riot,2,Bomb,knowledge
+mame,riot,3,Jump,knowledge
+mame,riotcity,1,Attack,knowledge
+mame,riotcity,2,Jump,knowledge
+mame,ripoff,1,Fire,knowledge
+mame,ripoff,2,Thrust,knowledge
+mame,rjammer,1,Punch,knowledge
+mame,rjammer,2,Jump,knowledge
+mame,rjammer,3,Speed,knowledge
+mame,rmpgwt,1,Jump,mame-source
+mame,rmpgwt,2,Punch,mame-source
+mame,rmpgwt,3,Kick,mame-source
+mame,roadblst,1,Fire,knowledge
+mame,roadblst,2,Special weapon,knowledge
+mame,roadf,1,Low gear,knowledge
+mame,roadf,2,High gear,knowledge
+mame,roadrunn,1,Jump,knowledge
+mame,roboarmy,1,Attack,knowledge
+mame,roboarmy,2,Jump,knowledge
+mame,roboarmy,3,Special,knowledge
 mame,robocop,1,Fire,knowledge
 mame,robocop,2,Jump,knowledge
 mame,robocop,stick,8-way joystick,mame2003-plus-listxml
+mame,robocop2,1,Fire,knowledge
+mame,robocop2,2,Jump,knowledge
+mame,robocop2,3,Special,knowledge
 mame,robocp2u,1,Fire,knowledge
 mame,robocp2u,2,Jump,knowledge
 mame,robocp2u,stick,8-way joystick,mame2003-plus-listxml
+mame,robokid,1,Fire,knowledge
+mame,robokid,2,Change weapon,knowledge
 mame,robotron,note,"Left stick moves, right stick fires",knowledge
 mame,robotron,stick,dual joysticks,mame2003-plus-listxml
+mame,rockrage,1,Punch / Kick,knowledge
+mame,rockrage,2,Jump,knowledge
 mame,rocnrope,1,Rope / Flash,knowledge
 mame,rocnrope,2,Button 2,knowledge
 mame,rocnrope,stick,4-way joystick,mame2003-plus-listxml
+mame,rohga,1,Fire,knowledge
+mame,rohga,2,Jump,knowledge
+mame,rohga,3,Weapon,knowledge
 mame,rohgau,1,Shot,knowledge
 mame,rohgau,2,Jump / Change,knowledge
 mame,rohgau,3,Bomb,knowledge
 mame,rohgau,stick,8-way joystick,mame2003-plus-listxml
+mame,rollerg,1,Punch / Kick,knowledge
+mame,rollerg,2,Jump,knowledge
+mame,rpunch,1,Fire,knowledge
+mame,rpunch,2,Bomb,knowledge
+mame,rsgun,1,Vulcan (A),knowledge
+mame,rsgun,2,Homing (B),knowledge
+mame,rsgun,3,Spread (C),knowledge
+mame,rsgun,4,Sword (A+B),knowledge
+mame,rsgun,5,Homing spread (B+C),knowledge
+mame,rsgun,6,Back wide (A+C),knowledge
 mame,rthun2,1,Fire,knowledge
 mame,rthun2,2,Jump,knowledge
 mame,rthun2,3,Button 3,knowledge
@@ -729,6 +2394,8 @@ mame,rthun2,stick,8-way joystick,mame2003-plus-listxml
 mame,rthunder,1,Fire,knowledge
 mame,rthunder,2,Jump,knowledge
 mame,rthunder,stick,4-way joystick,mame2003-plus-listxml
+mame,rtype,1,Fire (hold = charge),knowledge
+mame,rtype,2,Force,knowledge
 mame,rtype2,1,Fire (hold = beam),knowledge
 mame,rtype2,2,Force,knowledge
 mame,rtype2,3,Button 3,knowledge
@@ -742,12 +2409,22 @@ mame,rtypeu,2,Force,knowledge
 mame,rtypeu,3,Button 3,knowledge
 mame,rtypeu,4,Button 4,knowledge
 mame,rtypeu,stick,8-way joystick,mame2003-plus-listxml
+mame,rungun,1,Shoot / Block,knowledge
+mame,rungun,2,Pass / Steal,knowledge
+mame,rungun2,1,Shoot / Block,knowledge
+mame,rungun2,2,Pass / Steal,knowledge
 mame,rushatck,1,Knife,knowledge
 mame,rushatck,2,Weapon,knowledge
 mame,rushatck,stick,8-way joystick,mame2003-plus-listxml
+mame,rvschool,1,Light punch,knowledge
+mame,rvschool,2,Heavy punch,knowledge
+mame,rvschool,3,Light kick,knowledge
+mame,rvschool,4,Heavy kick,knowledge
 mame,rygar,1,Attack,knowledge
 mame,rygar,2,Jump,knowledge
 mame,rygar,stick,8-way joystick,mame2003-plus-listxml
+mame,ryujin,1,Fire,knowledge
+mame,ryujin,2,Bomb,knowledge
 mame,s1945,1,Shot,knowledge
 mame,s1945,2,Bomb,knowledge
 mame,s1945,3,Button 3,knowledge
@@ -759,18 +2436,94 @@ mame,s1945iii,1,Shot,knowledge
 mame,s1945iii,2,Bomb,knowledge
 mame,s1945iii,3,Button 3,knowledge
 mame,s1945iii,stick,8-way joystick,mame2003-plus-listxml
+mame,safarir,1,Fire,knowledge
+mame,sailormn,1,Attack,knowledge
+mame,sailormn,2,Jump,knowledge
+mame,sailormn,3,Magic,knowledge
+mame,salamand,1,Fire,knowledge
+mame,salamand,2,Missile,knowledge
+mame,salmndr2,1,Fire,knowledge
+mame,salmndr2,2,Missile,knowledge
+mame,salmndr2,3,Option shot,knowledge
+mame,samsho,1,Weak slash,knowledge
+mame,samsho,2,Medium slash,knowledge
+mame,samsho,3,Kick,knowledge
+mame,samsho,4,Strong slash,knowledge
+mame,samsho2,1,Weak slash,knowledge
+mame,samsho2,2,Medium slash,knowledge
+mame,samsho2,3,Kick,knowledge
+mame,samsho2,4,Strong slash,knowledge
+mame,samsho3,1,Weak slash,knowledge
+mame,samsho3,2,Medium slash,knowledge
+mame,samsho3,3,Kick,knowledge
+mame,samsho3,4,Strong slash / Dodge,knowledge
+mame,samsho4,1,Weak slash,knowledge
+mame,samsho4,2,Medium slash,knowledge
+mame,samsho4,3,Kick,knowledge
+mame,samsho4,4,Dodge,knowledge
 mame,samuraia,1,Shot,knowledge
 mame,samuraia,2,Bomb,knowledge
 mame,samuraia,3,Button 3,knowledge
 mame,samuraia,stick,8-way joystick,mame2003-plus-listxml
+mame,sandscrp,1,Fire,knowledge
+mame,sandscrp,2,Bomb,knowledge
+mame,sasuke,1,Fire,knowledge
+mame,savagere,1,Punch,knowledge
+mame,savagere,2,Kick,knowledge
+mame,savagere,3,Weapon,knowledge
+mame,savagere,4,Line jump,knowledge
+mame,sbagman,1,Use item,knowledge
+mame,sci,1,Gas Switch,mame-source
+mame,sci,2,Brake Switch,mame-source
+mame,sci,3,Gun Trigger,mame-source
+mame,sci,4,Shifter,mame-source
+mame,sci,5,Turbo,mame-source
+mame,sci,6,"""center""",mame2003-plus-source
+mame,scobra,1,Fire,knowledge
+mame,scobra,2,Bomb,knowledge
 mame,scontra,1,Fire,knowledge
 mame,scontra,2,Jump,knowledge
 mame,scontra,stick,8-way joystick,mame2003-plus-listxml
+mame,scramble,1,Fire,knowledge
+mame,scramble,2,Bomb,knowledge
+mame,scross,1,Accelerate,knowledge
+mame,scross,2,Turbo,knowledge
+mame,sdgndmps,1,Fire,knowledge
+mame,sdgndmps,2,Bomb,knowledge
+mame,sdi,1,Fire,knowledge
+mame,sdodgeb,1,Throw,knowledge
+mame,sdodgeb,2,Jump,knowledge
+mame,sdodgeb,3,Pass,knowledge
+mame,searchar,1,Fire,knowledge
+mame,searchar,2,Grenade,knowledge
 mame,seawolf,1,Fire,knowledge
 mame,seawolf,stick,periscope,mame2003-plus-listxml
+mame,sectionz,1,Fire,knowledge
+mame,sectionz,2,Turn,knowledge
+mame,seganinj,1,Throw,knowledge
+mame,seganinj,2,Jump,knowledge
 mame,seganinu,1,Shuriken,knowledge
 mame,seganinu,2,Jump,knowledge
 mame,seganinu,stick,8-way joystick,mame2003-plus-listxml
+mame,selfeena,1,Fire,knowledge
+mame,selfeena,2,Bomb,knowledge
+mame,sengekis,1,Fire,knowledge
+mame,sengekis,2,Bomb,knowledge
+mame,sengoku,1,Attack,knowledge
+mame,sengoku,2,Jump,knowledge
+mame,sengoku,3,Transform,knowledge
+mame,sengoku2,1,Weak attack,knowledge
+mame,sengoku2,2,Strong attack,knowledge
+mame,sengoku2,3,Jump,knowledge
+mame,sengoku2,4,Transform,knowledge
+mame,sengoku3,1,Weak attack,knowledge
+mame,sengoku3,2,Strong attack,knowledge
+mame,sengoku3,3,Jump,knowledge
+mame,sengoku3,4,Special,knowledge
+mame,senjyo,1,Fire,knowledge
+mame,sexyparo,1,Fire,knowledge
+mame,sexyparo,2,Missile,knowledge
+mame,sexyparo,3,Power up,knowledge
 mame,sf1us,1,Light Punch,knowledge
 mame,sf1us,2,Medium Punch,knowledge
 mame,sf1us,3,Heavy Punch,knowledge
@@ -778,6 +2531,91 @@ mame,sf1us,4,Light Kick,knowledge
 mame,sf1us,5,Medium Kick,knowledge
 mame,sf1us,6,Heavy Kick,knowledge
 mame,sf1us,stick,8-way joystick,mame2003-plus-listxml
+mame,sf2,1,Jab punch,knowledge
+mame,sf2,2,Strong punch,knowledge
+mame,sf2,3,Fierce punch,knowledge
+mame,sf2,4,Short kick,knowledge
+mame,sf2,5,Forward kick,knowledge
+mame,sf2,6,Roundhouse kick,knowledge
+mame,sf2ce,1,Jab punch,knowledge
+mame,sf2ce,2,Strong punch,knowledge
+mame,sf2ce,3,Fierce punch,knowledge
+mame,sf2ce,4,Short kick,knowledge
+mame,sf2ce,5,Forward kick,knowledge
+mame,sf2ce,6,Roundhouse kick,knowledge
+mame,sfa,1,Light punch,knowledge
+mame,sfa,2,Medium punch,knowledge
+mame,sfa,3,Heavy punch,knowledge
+mame,sfa,4,Light kick,knowledge
+mame,sfa,5,Medium kick,knowledge
+mame,sfa,6,Heavy kick,knowledge
+mame,sfa2,1,Light punch,knowledge
+mame,sfa2,2,Medium punch,knowledge
+mame,sfa2,3,Heavy punch,knowledge
+mame,sfa2,4,Light kick,knowledge
+mame,sfa2,5,Medium kick,knowledge
+mame,sfa2,6,Heavy kick,knowledge
+mame,sfa3,1,Light punch,knowledge
+mame,sfa3,2,Medium punch,knowledge
+mame,sfa3,3,Heavy punch,knowledge
+mame,sfa3,4,Light kick,knowledge
+mame,sfa3,5,Medium kick,knowledge
+mame,sfa3,6,Heavy kick,knowledge
+mame,sfa3b,1,Light punch,knowledge
+mame,sfa3b,2,Medium punch,knowledge
+mame,sfa3b,3,Heavy punch,knowledge
+mame,sfa3b,4,Light kick,knowledge
+mame,sfa3b,5,Medium kick,knowledge
+mame,sfa3b,6,Heavy kick,knowledge
+mame,sfex,1,Light punch,knowledge
+mame,sfex,2,Medium punch,knowledge
+mame,sfex,3,Heavy punch,knowledge
+mame,sfex,4,Light kick,knowledge
+mame,sfex,5,Medium kick,knowledge
+mame,sfex,6,Heavy kick,knowledge
+mame,sfex2,1,Light punch,knowledge
+mame,sfex2,2,Medium punch,knowledge
+mame,sfex2,3,Heavy punch,knowledge
+mame,sfex2,4,Light kick,knowledge
+mame,sfex2,5,Medium kick,knowledge
+mame,sfex2,6,Heavy kick,knowledge
+mame,sfiii2n,1,Light punch,knowledge
+mame,sfiii2n,2,Medium punch,knowledge
+mame,sfiii2n,3,Heavy punch,knowledge
+mame,sfiii2n,4,Light kick,knowledge
+mame,sfiii2n,5,Medium kick,knowledge
+mame,sfiii2n,6,Heavy kick,knowledge
+mame,sfiiin,1,Light punch,knowledge
+mame,sfiiin,2,Medium punch,knowledge
+mame,sfiiin,3,Heavy punch,knowledge
+mame,sfiiin,4,Light kick,knowledge
+mame,sfiiin,5,Medium kick,knowledge
+mame,sfiiin,6,Heavy kick,knowledge
+mame,sfposeid,1,Fire,knowledge
+mame,sfposeid,2,Bomb,knowledge
+mame,sfrush,1,1st gear,mame2003-plus-source
+mame,sfrush,2,2nd gear,mame2003-plus-source
+mame,sfrush,3,3rd gear,mame2003-plus-source
+mame,sfrush,4,4th gear,mame2003-plus-source
+mame,sfrush,7,View 1,mame-source
+mame,sfrush,8,View 2,mame-source
+mame,sfrush,9,View 3,mame-source
+mame,sfrush,10,Reverse,mame-source
+mame,sftm,1,weak kick,mame2003-plus-source
+mame,sftm,2,weak punch,mame2003-plus-source
+mame,sftm,3,medium punch,mame2003-plus-source
+mame,sftm,4,medium kick,mame2003-plus-source
+mame,sftm,5,fierce punch,mame2003-plus-source
+mame,sftm,6,fierce kick,mame2003-plus-source
+mame,sgemf,1,Punch,knowledge
+mame,sgemf,2,Kick,knowledge
+mame,sgemf,3,Special,knowledge
+mame,sgunner,1,Trigger,knowledge
+mame,sgunner,2,Missile,knowledge
+mame,sgunner2,1,Trigger,knowledge
+mame,sgunner2,2,Missile,knowledge
+mame,shackled,1,Attack,knowledge
+mame,shackled,2,Use item,knowledge
 mame,shadfrce,1,Attack,knowledge
 mame,shadfrce,2,Jump,knowledge
 mame,shadfrce,3,Button 3,knowledge
@@ -785,20 +2623,34 @@ mame,shadfrce,4,Button 4,knowledge
 mame,shadfrce,5,Button 5,knowledge
 mame,shadfrce,6,Button 6,knowledge
 mame,shadfrce,stick,8-way joystick,mame2003-plus-listxml
+mame,shadowld,1,Attack,knowledge
+mame,shadowld,2,Jump,knowledge
+mame,shangon,1,Turbo,knowledge
 mame,shangonb,1,Accelerate,knowledge
 mame,shangonb,2,Brake,knowledge
 mame,shangonb,stick,handlebars,mame2003-plus-listxml
 mame,shaolins,1,Attack,knowledge
 mame,shaolins,2,Jump,knowledge
 mame,shaolins,stick,4-way joystick,mame2003-plus-listxml
+mame,sharkatt,1,Bite,knowledge
+mame,sharrier,1,Fire,knowledge
 mame,shdancer,1,Attack,arcade-history-confirmed
 mame,shdancer,2,Jump,arcade-history-confirmed
 mame,shdancer,3,Ninja Magic,arcade-history-confirmed
 mame,shdancer,stick,8-way joystick,mame2003-plus-listxml
+mame,shienryu,1,Fire,knowledge
+mame,shienryu,2,Bomb,knowledge
+mame,shimpact,1,Action,mame-source
 mame,shinobi,1,Attack,knowledge
 mame,shinobi,2,Jump,knowledge
 mame,shinobi,3,Ninja Magic,knowledge
 mame,shinobi,stick,8-way joystick,mame2003-plus-listxml
+mame,shocktr2,1,Fire,knowledge
+mame,shocktr2,2,Jump / Roll,knowledge
+mame,shocktr2,3,Bomb,knowledge
+mame,shocktro,1,Fire,knowledge
+mame,shocktro,2,Jump / Roll,knowledge
+mame,shocktro,3,Bomb,knowledge
 mame,shollow,1,Fire,knowledge
 mame,shollow,2,Shield,knowledge
 mame,shollow,stick,2-way joystick (left/right),mame2003-plus-listxml
@@ -806,27 +2658,114 @@ mame,sidearmr,1,Fire Left,knowledge
 mame,sidearmr,2,Fire Right,knowledge
 mame,sidearmr,3,Weapon,knowledge
 mame,sidearmr,stick,8-way joystick,mame2003-plus-listxml
+mame,sidearms,1,Fire left,knowledge
+mame,sidearms,2,Fire right,knowledge
+mame,sidearms,3,Change weapon,knowledge
+mame,sidepckt,1,Shoot,knowledge
+mame,sidepckt,2,English,knowledge
+mame,silentd,1,Attack,knowledge
+mame,silentd,2,Jump,knowledge
+mame,silentd,3,Special,knowledge
+mame,silkroad,1,Attack,knowledge
+mame,silkroad,2,Jump,knowledge
+mame,silkroad,3,Magic,knowledge
 mame,simpsn2p,1,Attack,knowledge
 mame,simpsn2p,2,Jump,knowledge
 mame,simpsn2p,stick,8-way joystick,mame2003-plus-listxml
+mame,simpsons,1,Attack,knowledge
+mame,simpsons,2,Jump,knowledge
+mame,sindbadm,1,Fire,knowledge
 mame,sinistar,1,Fire,arcade-history-confirmed
 mame,sinistar,2,Sinibomb,arcade-history-confirmed
 mame,sinistar,stick,49-way stick,mame2003-plus-listxml
+mame,skullxbo,1,Attack,knowledge
+mame,skullxbo,2,Magic,knowledge
+mame,skyadvnt,1,Fire,knowledge
+mame,skyadvnt,2,Bomb,knowledge
+mame,skykiddx,1,Fire,knowledge
+mame,skykiddx,2,Loop,knowledge
+mame,skylancr,1,Fire,knowledge
+mame,skyskipr,1,Bomb,knowledge
+mame,skyskipr,2,Fire,knowledge
+mame,slammast,1,Attack,knowledge
+mame,slammast,2,Jump,knowledge
+mame,slammast,3,Pin,knowledge
+mame,slapfigh,1,Fire,knowledge
+mame,slapfigh,2,Power up,knowledge
+mame,slipstrm,1,Accelerate,knowledge
 mame,slyspy,1,Fire,knowledge
 mame,slyspy,2,Jump,knowledge
 mame,slyspy,stick,8-way joystick,mame2003-plus-listxml
 mame,smashtv,note,"Left stick moves, right stick fires",knowledge
 mame,smashtv,stick,dual joysticks,mame2003-plus-listxml
+mame,smgp,1,Shift,knowledge
+mame,snowbro2,1,Snow,knowledge
+mame,snowbro2,2,Jump,knowledge
 mame,snowbrob,1,Snow,knowledge
 mame,snowbrob,2,Jump,knowledge
 mame,snowbrob,stick,8-way joystick,mame2003-plus-listxml
+mame,snowbros,1,Snow,knowledge
+mame,snowbros,2,Jump,knowledge
+mame,socbrawl,1,Shoot,knowledge
+mame,socbrawl,2,Pass,knowledge
+mame,socbrawl,3,Special,knowledge
+mame,sokyugrt,1,Fire,knowledge
+mame,sokyugrt,2,Lock-on,knowledge
+mame,sokyugrt,3,Bomb,knowledge
+mame,solarq,1,Fire,knowledge
+mame,solarq,2,Thrust,knowledge
+mame,solarq,3,Hyperspace,knowledge
+mame,solarq,4,Nova,knowledge
+mame,soldivid,1,Attack,knowledge
+mame,soldivid,2,Magic,knowledge
+mame,soldivid,3,Jump,knowledge
+mame,solfigtr,1,Punch,knowledge
+mame,solfigtr,2,Kick,knowledge
+mame,solfigtr,3,Jump,knowledge
+mame,solomon,1,Make / Break block,knowledge
+mame,solomon,2,Fireball,knowledge
 mame,sonic,1,Jump,knowledge
 mame,sonic,stick,trackball,mame2003-plus-listxml
+mame,sonicwi2,1,Fire,knowledge
+mame,sonicwi2,2,Bomb,knowledge
+mame,sonicwi3,1,Fire,knowledge
+mame,sonicwi3,2,Bomb,knowledge
 mame,sonson,1,Fire,knowledge
 mame,sonson,stick,4-way joystick,mame2003-plus-listxml
+mame,soulclbr,1,Horizontal attack,knowledge
+mame,soulclbr,2,Vertical attack,knowledge
+mame,soulclbr,3,Kick,knowledge
+mame,soulclbr,4,Guard,knowledge
+mame,spacedx,1,Fire,knowledge
+mame,spacefb,1,Fire,knowledge
+mame,spacefb,2,Escape,knowledge
+mame,spacegun,1,Trigger,knowledge
+mame,spacegun,2,Freeze,knowledge
+mame,spaceod,1,Fire,knowledge
+mame,spaceod,2,Thrust,knowledge
+mame,spacewar,1,Fire,knowledge
+mame,spacewar,2,Thrust,knowledge
+mame,spacewar,3,Hyperspace,knowledge
+mame,spacfury,1,Fire,knowledge
+mame,spacfury,2,Thrust,knowledge
+mame,spang,1,Harpoon,knowledge
+mame,spcinv95,1,Fire,knowledge
+mame,spdodgeb,1,Throw / Catch,knowledge
+mame,spdodgeb,2,Jump,knowledge
+mame,speedfrk,1,gas,mame2003-plus-source
+mame,spelunk2,1,Fire,knowledge
+mame,spelunk2,2,Jump,knowledge
+mame,spf2t,1,Rotate left,knowledge
+mame,spf2t,2,Rotate right,knowledge
+mame,spiders,1,Fire,knowledge
 mame,spidey,1,Attack,knowledge
 mame,spidey,2,Jump,knowledge
 mame,spidey,stick,8-way joystick,mame2003-plus-listxml
+mame,spinlbrk,1,Attack,knowledge
+mame,spinlbrk,2,Jump,knowledge
+mame,spinlbrk,3,Special,knowledge
+mame,spinmast,1,Attack,knowledge
+mame,spinmast,2,Jump,knowledge
 mame,splatter,1,Attack,knowledge
 mame,splatter,2,Jump,knowledge
 mame,splatter,3,Button 3,knowledge
@@ -836,16 +2775,84 @@ mame,spnchout,2,Right Punch,knowledge
 mame,spnchout,3,KO Punch,knowledge
 mame,spnchout,4,Duck,knowledge
 mame,spnchout,stick,4-way joystick,mame2003-plus-listxml
+mame,sprint2,1,Gas,mame-source
+mame,sprint2,2,Gear 1,mame-source
+mame,sprint2,3,Gear 2,mame-source
+mame,sprint2,4,Gear 3,mame-source
+mame,sprint2,5,Gear 4,mame-source
+mame,spy,1,Fire,knowledge
+mame,spy,2,Jump,knowledge
 mame,spyhunt,1,Machine Gun,knowledge
 mame,spyhunt,2,Missile,knowledge
 mame,spyhunt,3,Oil Slick,knowledge
 mame,spyhunt,4,Smoke Screen,knowledge
 mame,spyhunt,5,Weapons Van,knowledge
 mame,spyhunt,stick,wheel,mame2003-plus-listxml
+mame,srallyc,1,shift up,mame2003-plus-source
+mame,srallyc,2,shift down,mame2003-plus-source
+mame,srallyc,3,VR,mame-source
+mame,sranger,1,Fire,knowledge
+mame,sranger,2,Jump,knowledge
+mame,srumbler,1,Fire,knowledge
+mame,srumbler,2,Jump / Exit car,knowledge
+mame,ssf2,1,Jab punch,knowledge
+mame,ssf2,2,Strong punch,knowledge
+mame,ssf2,3,Fierce punch,knowledge
+mame,ssf2,4,Short kick,knowledge
+mame,ssf2,5,Forward kick,knowledge
+mame,ssf2,6,Roundhouse kick,knowledge
+mame,ssf2t,1,Jab punch,knowledge
+mame,ssf2t,2,Strong punch,knowledge
+mame,ssf2t,3,Fierce punch,knowledge
+mame,ssf2t,4,Short kick,knowledge
+mame,ssf2t,5,Forward kick,knowledge
+mame,ssf2t,6,Roundhouse kick,knowledge
+mame,ssf2xj,1,Jab punch,knowledge
+mame,ssf2xj,2,Strong punch,knowledge
+mame,ssf2xj,3,Fierce punch,knowledge
+mame,ssf2xj,4,Short kick,knowledge
+mame,ssf2xj,5,Forward kick,knowledge
+mame,ssf2xj,6,Roundhouse kick,knowledge
+mame,ssi,1,Fire,knowledge
+mame,ssideki2,1,Pass / Tackle,knowledge
+mame,ssideki2,2,Shoot,knowledge
+mame,ssideki2,3,Lob,knowledge
+mame,ssideki3,1,Pass / Tackle,knowledge
+mame,ssideki3,2,Shoot,knowledge
+mame,ssideki3,3,Lob,knowledge
+mame,ssideki4,1,Pass / Tackle,knowledge
+mame,ssideki4,2,Shoot,knowledge
+mame,ssideki4,3,Lob,knowledge
+mame,ssmissin,1,"""Fire""",mame2003-plus-source
+mame,ssmissin,2,"""Bomb""",mame2003-plus-source
+mame,ssoldier,1,Punch,knowledge
+mame,ssoldier,2,Kick,knowledge
+mame,ssoldier,3,Jump,knowledge
 mame,ssprint,stick,wheel,mame2003-plus-listxml
 mame,ssrdrubc,1,Fire,knowledge
 mame,ssrdrubc,2,Jump,knowledge
 mame,ssrdrubc,stick,8-way joystick,mame2003-plus-listxml
+mame,ssriders,1,Fire,knowledge
+mame,ssriders,2,Jump,knowledge
+mame,sstingry,1,Fire,knowledge
+mame,sstingry,2,Bomb,knowledge
+mame,sstriker,1,Fire,knowledge
+mame,sstriker,2,Bomb,knowledge
+mame,starblad,1,Trigger,knowledge
+mame,starcas,1,Fire,knowledge
+mame,starcas,2,Thrust,knowledge
+mame,starcrus,1,Fire,knowledge
+mame,starcrus,2,Thrust,knowledge
+mame,starforc,1,Fire,knowledge
+mame,starglad,1,Weak attack,knowledge
+mame,starglad,2,Strong attack,knowledge
+mame,starglad,3,Kick,knowledge
+mame,starglad,4,Plasma,knowledge
+mame,starhawk,1,Fire,knowledge
+mame,startrek,1,Fire phasers,knowledge
+mame,startrek,2,Photon torpedo,knowledge
+mame,startrek,3,Impulse,knowledge
+mame,startrek,4,Warp,knowledge
 mame,starwars,1,Fire,knowledge
 mame,starwars,2,Fire,knowledge
 mame,starwars,3,Fire,knowledge
@@ -858,33 +2865,201 @@ mame,stmblade,1,Shot,knowledge
 mame,stmblade,2,Bomb,knowledge
 mame,stmblade,3,Button 3,knowledge
 mame,stmblade,stick,8-way joystick,mame2003-plus-listxml
+mame,strahl,1,Fire,knowledge
+mame,strahl,2,Bomb,knowledge
+mame,stratof,1,Fire,knowledge
+mame,stratof,2,Bomb,knowledge
+mame,streetsm,1,Punch,knowledge
+mame,streetsm,2,Kick,knowledge
+mame,streetsm,3,Jump,knowledge
+mame,strhoop,1,Shoot / Block,knowledge
+mame,strhoop,2,Pass / Steal,knowledge
+mame,strhoop,3,Dash,knowledge
+mame,strider,1,Slash,knowledge
+mame,strider,2,Jump,knowledge
+mame,strider2,1,Slash,knowledge
+mame,strider2,2,Jump,knowledge
+mame,strider2,3,Boost,knowledge
+mame,strkfgtr,1,Gun,knowledge
+mame,strkfgtr,2,Missile,knowledge
+mame,strkforc,1,Weapon Select,mame-source
+mame,strkforc,2,Fire,mame-source
+mame,strkforc,3,Weapon,mame-source
+mame,stunrun,1,Fire,knowledge
+mame,stunrun,2,Shockwave,knowledge
+mame,subroc3d,1,Fire,knowledge
+mame,sundance,1,P1 Pad 1,mame2003-plus-source
+mame,sundance,2,P1 Pad 2,mame2003-plus-source
+mame,sundance,3,P1 Pad 3,mame2003-plus-source
+mame,sundance,4,P1 Pad 4,mame2003-plus-source
+mame,sundance,5,P1 Pad 5,mame2003-plus-source
+mame,sundance,6,P1 Pad 6,mame2003-plus-source
+mame,sundance,7,P1 Pad 7,mame2003-plus-source
+mame,sundance,8,P1 Pad 8,mame2003-plus-source
+mame,sundance,9,P1 Pad 9,mame2003-plus-source
+mame,sundance,10,P1 Shoot,mame2003-plus-source
+mame,superchs,5,seat center (cockpit only),mame2003-plus-source
+mame,superchs,6,Freeze input,mame2003-plus-source
 mame,superman,1,Punch / Super Blast (hold),knowledge
 mame,superman,2,Jump,knowledge
 mame,superman,stick,8-way joystick,mame2003-plus-listxml
 mame,superpac,1,Super Speed,arcade-history-confirmed
 mame,superpac,stick,4-way joystick,mame2003-plus-listxml
+mame,superspy,1,Punch / Fire,knowledge
+mame,superspy,2,Kick,knowledge
+mame,superspy,3,Jump,knowledge
+mame,superx,1,Fire,knowledge
+mame,superx,2,Bomb,knowledge
+mame,suprtrio,1,Attack,knowledge
+mame,suprtrio,2,Jump,knowledge
+mame,survarts,1,Light punch,knowledge
+mame,survarts,2,Medium punch,knowledge
+mame,survarts,3,Heavy punch,knowledge
+mame,survarts,4,Light kick,knowledge
+mame,survarts,5,Medium kick,knowledge
+mame,survarts,6,Heavy kick,knowledge
+mame,svg,1,Attack,knowledge
+mame,svg,2,Jump,knowledge
+mame,svg,3,Special,knowledge
+mame,svg,4,Item,knowledge
+mame,swatpolc,1,Fire,knowledge
+mame,swatpolc,2,Jump,knowledge
+mame,swatpolc,3,Bomb,knowledge
+mame,swimmer,1,Speed up,knowledge
+mame,sxevious,1,Air shot,knowledge
+mame,sxevious,2,Ground bomb,knowledge
+mame,syvalion,1,Fire,knowledge
+mame,szaxxon,1,Fire,knowledge
+mame,tacscan,1,Fire,knowledge
+mame,tacscan,2,Add ship,knowledge
+mame,tailg,1,Fire,knowledge
+mame,tailg,2,Shield,knowledge
+mame,tankbatt,1,Fire,knowledge
+mame,tankfrce,1,Fire,knowledge
 mame,tapper,1,Pour,knowledge
 mame,tapper,stick,4-way joystick,mame2003-plus-listxml
+mame,targ,1,Fire,knowledge
+mame,tattass,1,Light punch,knowledge
+mame,tattass,2,Medium punch,knowledge
+mame,tattass,3,Heavy punch,knowledge
+mame,tattass,4,Light kick,knowledge
+mame,tattass,5,Medium kick,knowledge
+mame,tattass,6,Heavy kick,knowledge
+mame,tbowl,1,Pass / Switch,knowledge
+mame,tbowl,2,Kick / Dive,knowledge
+mame,tbyahhoo,1,Fire,knowledge
+mame,tbyahhoo,2,Bomb,knowledge
+mame,tbyahhoo,3,Punch,knowledge
+mame,tcobra2,1,Fire,knowledge
+mame,tcobra2,2,Bomb,knowledge
+mame,tdragon,1,Fire,knowledge
+mame,tdragon,2,Bomb,knowledge
+mame,tdragon2,1,Fire,knowledge
+mame,tdragon2,2,Bomb,knowledge
+mame,teddybb,1,Fire,knowledge
+mame,teddybb,2,Jump,knowledge
+mame,tehkanwc,1,Kick,knowledge
+mame,tekken,1,Left punch,knowledge
+mame,tekken,2,Right punch,knowledge
+mame,tekken,3,Left kick,knowledge
+mame,tekken,4,Right kick,knowledge
+mame,tekken2,1,Left punch,knowledge
+mame,tekken2,2,Right punch,knowledge
+mame,tekken2,3,Left kick,knowledge
+mame,tekken2,4,Right kick,knowledge
+mame,tekken3,1,Left punch,knowledge
+mame,tekken3,2,Right punch,knowledge
+mame,tekken3,3,Left kick,knowledge
+mame,tekken3,4,Right kick,knowledge
 mame,tempest,1,Fire,knowledge
 mame,tempest,2,Superzapper,knowledge
 mame,tempest,stick,spinner,mame2003-plus-listxml
+mame,tengai,1,Fire,knowledge
+mame,tengai,2,Bomb,knowledge
+mame,term2,1,Trigger,mame-source
+mame,term2,2,Bomb,mame-source
+mame,terracre,1,Fire,knowledge
+mame,terracre,2,Formation,knowledge
+mame,terraf,1,Fire,knowledge
+mame,terraf,2,Bomb,knowledge
+mame,tfrceac,1,Fire,knowledge
+mame,tfrceac,2,Change weapon,knowledge
+mame,tfrceac,3,Claw speed,knowledge
+mame,tgm2p,1,Rotate left,knowledge
+mame,tgm2p,2,Rotate right,knowledge
+mame,tgm2p,3,Rotate left,knowledge
+mame,tharrier,1,Fire,knowledge
+mame,tharrier,2,Bomb,knowledge
+mame,thedeep,1,Fire,knowledge
+mame,thedeep,2,Bomb,knowledge
+mame,theglad,1,Attack,knowledge
+mame,theglad,2,Jump,knowledge
+mame,theglad,3,Special,knowledge
+mame,thehand,1,Rock,mame-source
+mame,thehand,2,Scissors,mame-source
+mame,thehand,3,Paper,mame-source
+mame,theroes,1,Fire,knowledge
+mame,theroes,2,Jump,knowledge
 mame,thndrbdj,1,Fire,knowledge
 mame,thndrbdj,2,Jump,knowledge
 mame,thndrbdj,stick,8-way joystick,mame2003-plus-listxml
+mame,thndrbld,1,Gun,knowledge
+mame,thndrbld,2,Missile,knowledge
+mame,thndrx2,1,Fire,knowledge
+mame,thndrx2,2,Bomb,knowledge
+mame,thoop,1,Shoot,knowledge
+mame,thoop,2,Pass / Jump,knowledge
+mame,thoop2,1,Shoot,knowledge
+mame,thoop2,2,Pass / Jump,knowledge
+mame,thunderj,1,Fire,knowledge
+mame,thunderj,2,Jump,knowledge
+mame,thunderx,1,Fire,knowledge
+mame,thunderx,2,Formation,knowledge
+mame,thundfox,1,Attack,knowledge
+mame,thundfox,2,Jump,knowledge
+mame,thundfox,3,Special,knowledge
+mame,tigerh,1,Fire,knowledge
+mame,tigerh,2,Bomb,knowledge
 mame,tigeroad,1,Attack,knowledge
 mame,tigeroad,2,Jump,knowledge
 mame,tigeroad,stick,8-way joystick,mame2003-plus-listxml
+mame,timber,1,Chop,knowledge
+mame,timber,2,Chop,knowledge
+mame,timecris,1,Trigger,knowledge
+mame,timekill,1,Left arm,knowledge
+mame,timekill,2,Left leg,knowledge
+mame,timekill,3,Head,knowledge
+mame,timekill,4,Right arm,knowledge
+mame,timekill,5,Right leg,knowledge
 mame,timeplt,1,Fire,arcade-history-confirmed
 mame,timeplt,stick,8-way joystick,mame2003-plus-listxml
+mame,timesold,1,Fire,knowledge
+mame,timesold,2,Bomb,knowledge
+mame,tinklpit,1,Fire,knowledge
+mame,tinklpit,2,Jump,knowledge
+mame,tmnt,1,Attack,knowledge
+mame,tmnt,2,Jump,knowledge
+mame,tmnt2,1,Attack,knowledge
+mame,tmnt2,2,Jump,knowledge
 mame,tmnt22p,1,Attack,knowledge
 mame,tmnt22p,2,Jump,knowledge
 mame,tmnt22p,stick,8-way joystick,mame2003-plus-listxml
 mame,tmnt2po,1,Attack,arcade-history-confirmed
 mame,tmnt2po,2,Jump,arcade-history-confirmed
 mame,tmnt2po,stick,8-way joystick,mame2003-plus-listxml
+mame,tndrcade,1,Fire,knowledge
+mame,tndrcade,2,Bomb,knowledge
+mame,tnk3,1,Fire,knowledge
+mame,tnk3,2,Cannon,knowledge
+mame,tnzs,1,Fire,knowledge
+mame,tnzs,2,Jump,knowledge
 mame,tnzsb,1,Bubble / Fire,knowledge
 mame,tnzsb,2,Jump,knowledge
 mame,tnzsb,stick,8-way joystick,mame2003-plus-listxml
+mame,toki,1,Spit,knowledge
+mame,toki,2,Jump,knowledge
+mame,tokio,1,Fire,knowledge
+mame,tokio,2,Bomb,knowledge
 mame,tokiu,1,Fire,knowledge
 mame,tokiu,2,Jump,knowledge
 mame,tokiu,stick,8-way joystick,mame2003-plus-listxml
@@ -894,27 +3069,87 @@ mame,toobin,3,L Paddle Forward,mame-source
 mame,toobin,4,L Paddle Backward,mame-source
 mame,toobin,5,R Paddle Backward,mame-source
 mame,toobin,stick,buttons only,mame2003-plus-listxml
+mame,tophuntr,1,Attack,knowledge
+mame,tophuntr,2,Jump,knowledge
+mame,tophuntr,3,Throw,knowledge
+mame,topspeed,1,main accel key,mame2003-plus-source
+mame,topspeed,2,main brake key,mame2003-plus-source
+mame,topspeed,3,Nitro,mame-source
+mame,topspeed,4,Shifter,mame-source
+mame,topspeed,5,Gas Switch,mame-source
+mame,topspeed,6,Brake Switch,mame-source
+mame,toutrun3,1,Accelerate,knowledge
+mame,toutrun3,2,Brake,knowledge
+mame,toutrun3,3,Turbo,knowledge
+mame,tp84,1,Fire,knowledge
+mame,tp84,2,Missile,knowledge
 mame,trackfld,1,Run,knowledge
 mame,trackfld,2,Jump,knowledge
 mame,trackfld,3,Run,knowledge
 mame,trackfld,note,Mash Run to sprint,knowledge
 mame,trackfld,stick,buttons only,mame2003-plus-listxml
+mame,trally,1,Accelerate,knowledge
+mame,trally,2,Brake,knowledge
+mame,transfrm,1,Fire,knowledge
+mame,transfrm,2,Bomb,knowledge
+mame,travrusa,1,Accelerate,knowledge
+mame,tricktrp,1,Attack,knowledge
+mame,tricktrp,2,Jump,knowledge
+mame,triplhnt,1,Trigger,knowledge
+mame,troangel,1,Accelerate,knowledge
+mame,troangel,2,Jump,knowledge
+mame,trog,1,Punch,mame-source
 mame,trojan,1,Sword,knowledge
 mame,trojan,2,Shield,knowledge
 mame,trojan,stick,8-way joystick,mame2003-plus-listxml
 mame,tron,1,Fire,knowledge
 mame,tron,note,Dial = aim,knowledge
 mame,tron,stick,8-way joystick,mame2003-plus-listxml
+mame,trstar,1,Swing,knowledge
+mame,truxton,1,Fire,knowledge
+mame,truxton,2,Bomb,knowledge
 mame,truxton2,1,Shot,knowledge
 mame,truxton2,2,Bomb,knowledge
 mame,truxton2,3,Button 3,knowledge
 mame,truxton2,stick,8-way joystick,mame2003-plus-listxml
+mame,tshoot,1,Trigger,knowledge
+mame,tshoot,2,Grenade,knowledge
+mame,tshoot,3,Gobble,knowledge
+mame,tturf,1,Punch,knowledge
+mame,tturf,2,Kick,knowledge
+mame,tturf,3,Jump,knowledge
+mame,tubep,1,Fire,knowledge
 mame,tumblep,1,Vacuum,knowledge
 mame,tumblep,2,Jump,knowledge
 mame,tumblep,stick,8-way joystick,mame2003-plus-listxml
+mame,turbo,1,Gear shift,knowledge
+mame,turbofrc,1,Fire,knowledge
+mame,turfmast,1,Swing,knowledge
+mame,turfmast,2,Cancel,knowledge
+mame,turfmast,3,Club select,knowledge
+mame,turtship,1,Fire,knowledge
+mame,turtship,2,Bomb,knowledge
+mame,tutankhm,1,Fire left,knowledge
+mame,tutankhm,2,Fire right,knowledge
+mame,tutankhm,3,Flash bomb,knowledge
+mame,twinbee,1,Air shot,knowledge
+mame,twinbee,2,Ground bomb,knowledge
+mame,twincobr,1,Fire,knowledge
+mame,twincobr,2,Bomb,knowledge
+mame,twineag2,1,Fire,knowledge
+mame,twineag2,2,Bomb,knowledge
+mame,twineagl,1,Fire,knowledge
+mame,twineagl,2,Bomb,knowledge
+mame,twinhawk,1,Fire,knowledge
+mame,twinhawk,2,Bomb,knowledge
+mame,twinspri,1,Fire / Charge,knowledge
+mame,twocrude,1,Attack,knowledge
+mame,twocrude,2,Jump,knowledge
 mame,uccops,1,Attack,arcade-history-confirmed
 mame,uccops,2,Jump,arcade-history-confirmed
 mame,uccops,stick,8-way joystick,mame2003-plus-listxml
+mame,ultrax,1,Fire,knowledge
+mame,ultrax,2,Bomb,knowledge
 mame,umk3,1,Low Punch,mame-source
 mame,umk3,2,Low Kick,mame-source
 mame,umk3,3,High Punch,mame-source
@@ -922,27 +3157,112 @@ mame,umk3,4,High Kick,mame-source
 mame,umk3,5,Block,mame-source
 mame,umk3,6,Run,mame-source
 mame,umk3,stick,8-way joystick,mame2003-plus-listxml
+mame,uniwars,1,Fire,knowledge
+mame,unsquad,1,Fire,knowledge
+mame,unsquad,2,Special weapon,knowledge
 mame,upndown,1,Jump,arcade-history-confirmed
 mame,upndown,stick,8-way joystick,mame2003-plus-listxml
 mame,valkyrie,1,Attack,knowledge
 mame,valkyrie,2,Magic,knowledge
 mame,valkyrie,3,Button 3,knowledge
 mame,valkyrie,stick,8-way joystick,mame2003-plus-listxml
+mame,valtric,1,Fire,knowledge
+mame,valtric,2,Turn,knowledge
+mame,vandyke,1,Attack,knowledge
+mame,vandyke,2,Jump,knowledge
+mame,vangrd2,1,Fire,knowledge
+mame,vangrd2,2,Bomb,knowledge
+mame,vanguard,1,Fire up,knowledge
+mame,vanguard,2,Fire down,knowledge
+mame,vanguard,3,Fire left,knowledge
+mame,vanguard,4,Fire right,knowledge
+mame,varth,1,Fire,knowledge
+mame,varth,2,Bomb,knowledge
+mame,vasara,1,Fire,knowledge
+mame,vasara,2,Sword / Bomb,knowledge
+mame,vasara2,1,Fire,knowledge
+mame,vasara2,2,Sword / Bomb,knowledge
+mame,vastar,1,Fire,knowledge
+mame,vastar,2,Bomb,knowledge
 mame,vball,1,Hit,knowledge
 mame,vball,2,Jump,knowledge
 mame,vball,stick,8-way joystick,mame2003-plus-listxml
 mame,vendet2p,1,Punch,knowledge
 mame,vendet2p,2,Kick,knowledge
 mame,vendet2p,stick,8-way joystick,mame2003-plus-listxml
+mame,vf,1,Guard,knowledge
+mame,vf,2,Punch,knowledge
+mame,vf,3,Kick,knowledge
+mame,vf2,1,Punch,mame-source
+mame,vf2,2,Kick,mame-source
+mame,vf2,3,Guard,mame-source
+mame,victroad,1,Fire,knowledge
+mame,victroad,2,Grenade,knowledge
+mame,viewpoin,1,Fire,knowledge
+mame,viewpoin,2,Bomb,knowledge
 mame,vigilntu,1,Punch,knowledge
 mame,vigilntu,2,Kick,knowledge
 mame,vigilntu,stick,8-way joystick,mame2003-plus-listxml
+mame,vimana,1,Fire,knowledge
+mame,vimana,2,Bomb,knowledge
+mame,vindctr2,1,Left Stick Fire,mame-source
+mame,vindctr2,2,Left Stick Thumb,mame-source
+mame,vindctr2,3,Right Stick Fire,mame-source
+mame,vindctr2,4,Right Stick Thumb,mame-source
+mame,vindictr,1,Left Stick Fire,mame-source
+mame,vindictr,2,Left Stick Thumb,mame-source
+mame,vindictr,3,Right Stick Fire,mame-source
+mame,vindictr,4,Right Stick Thumb,mame-source
+mame,viofight,1,Punch,knowledge
+mame,viofight,2,Kick,knowledge
+mame,viofight,3,Jump,knowledge
 mame,viostorm,1,Punch,knowledge
 mame,viostorm,2,Kick,knowledge
 mame,viostorm,3,Jump,knowledge
 mame,viostorm,stick,8-way joystick,mame2003-plus-listxml
+mame,viprp1,1,Fire,knowledge
+mame,viprp1,2,Bomb,knowledge
 mame,volfied,1,Cut,knowledge
 mame,volfied,stick,4-way joystick,mame2003-plus-listxml
+mame,vr,3,VR1 (red),mame2003-plus-source
+mame,vr,4,VR2 (blue),mame2003-plus-source
+mame,vr,5,VR3 (yellow),mame2003-plus-source
+mame,vr,6,VR4 (green),mame2003-plus-source
+mame,vr,7,shift down,mame2003-plus-source
+mame,vr,8,VR1 (Red),mame-source
+mame,vsav,1,Light punch,knowledge
+mame,vsav,2,Medium punch,knowledge
+mame,vsav,3,Heavy punch,knowledge
+mame,vsav,4,Light kick,knowledge
+mame,vsav,5,Medium kick,knowledge
+mame,vsav,6,Heavy kick,knowledge
+mame,vsav2,1,Light punch,knowledge
+mame,vsav2,2,Medium punch,knowledge
+mame,vsav2,3,Heavy punch,knowledge
+mame,vsav2,4,Light kick,knowledge
+mame,vsav2,5,Medium kick,knowledge
+mame,vsav2,6,Heavy kick,knowledge
+mame,vulgus,1,Fire,knowledge
+mame,vulgus,2,Bomb,knowledge
+mame,wakuwak7,1,Light attack,knowledge
+mame,wakuwak7,2,Heavy attack,knowledge
+mame,wakuwak7,3,Dodge,knowledge
+mame,wakuwak7,4,Harahara attack,knowledge
+mame,wardner,1,Fire,knowledge
+mame,wardner,2,Jump,knowledge
+mame,wargods,1,High punch,knowledge
+mame,wargods,2,Block,knowledge
+mame,wargods,3,High kick,knowledge
+mame,wargods,4,Low punch,knowledge
+mame,wargods,5,3D,knowledge
+mame,wargods,6,Low kick,knowledge
+mame,warlords,1,Fire,knowledge
+mame,warrior,1,Sword,knowledge
+mame,warriorb,1,Attack,knowledge
+mame,warriorb,2,Jump,knowledge
+mame,warriorb,3,Magic,knowledge
+mame,waterski,1,Speed up,knowledge
+mame,waterski,2,Jump,knowledge
 mame,wb3,1,Fire,knowledge
 mame,wb3,2,Jump,knowledge
 mame,wb3,3,Button 3,knowledge
@@ -950,22 +3270,85 @@ mame,wb3,stick,8-way joystick,mame2003-plus-listxml
 mame,wbmlb,1,Attack,arcade-history-confirmed
 mame,wbmlb,2,Jump,arcade-history-confirmed
 mame,wbmlb,stick,8-way joystick,mame2003-plus-listxml
+mame,wboy,1,Throw axe,knowledge
+mame,wboy,2,Jump,knowledge
 mame,wboyu,1,Fire,knowledge
 mame,wboyu,2,Jump,knowledge
 mame,wboyu,stick,2-way joystick (left/right),mame2003-plus-listxml
+mame,wecleman,1,Gear shift,knowledge
+mame,wh1,1,Punch,knowledge
+mame,wh1,2,Kick,knowledge
+mame,wh1,3,Throw,knowledge
+mame,wh2,1,Punch,knowledge
+mame,wh2,2,Kick,knowledge
+mame,wh2,3,Throw,knowledge
+mame,wh2j,1,Punch,knowledge
+mame,wh2j,2,Kick,knowledge
+mame,wh2j,3,Throw,knowledge
+mame,whp,1,Light punch,knowledge
+mame,whp,2,Light kick,knowledge
+mame,whp,3,Heavy punch,knowledge
+mame,whp,4,Heavy kick,knowledge
 mame,wildfang,1,Attack,knowledge
 mame,wildfang,2,Jump,knowledge
 mame,wildfang,3,Button 3,knowledge
 mame,wildfang,stick,8-way joystick,mame2003-plus-listxml
+mame,willow,1,Attack,knowledge
+mame,willow,2,Jump,knowledge
+mame,wingforc,1,Fire,knowledge
+mame,wingforc,2,Bomb,knowledge
+mame,wizdfire,1,Attack,knowledge
+mame,wizdfire,2,Jump,knowledge
+mame,wjammers,1,Throw / Catch,knowledge
+mame,wjammers,2,Lob,knowledge
+mame,wof,1,Attack,knowledge
+mame,wof,2,Jump,knowledge
+mame,worldwar,1,Fire,knowledge
+mame,worldwar,2,Bomb,knowledge
+mame,wotw,1,Fire,knowledge
+mame,wotw,2,Shields,knowledge
 mame,wow,1,Fire,knowledge
 mame,wow,2,Button 2,knowledge
 mame,wow,stick,8-way joystick,mame2003-plus-listxml
+mame,wrally,1,Gear Shift,mame-source
+mame,wrally2,1,Acc.,mame-source
+mame,wrally2,2,Gear,mame-source
+mame,wrestwar,1,Attack,knowledge
+mame,wrestwar,2,Jump,knowledge
+mame,wwestern,1,Fire,knowledge
+mame,wwfmania,1,Punch,mame-source
+mame,wwfmania,2,Defense,mame-source
+mame,wwfmania,3,Power Punch,mame-source
+mame,wwfmania,4,Kick,mame-source
+mame,wwfmania,5,Power Kick,mame-source
+mame,wwfsstar,1,Punch,knowledge
+mame,wwfsstar,2,Kick,knowledge
+mame,wwfwfest,1,Punch,knowledge
+mame,wwfwfest,2,Kick,knowledge
+mame,xenophob,1,Fire,knowledge
+mame,xenophob,2,Jump,knowledge
+mame,xenophob,3,Use,knowledge
+mame,xevi3dg,1,Air shot,knowledge
+mame,xevi3dg,2,Ground bomb,knowledge
 mame,xevious,1,Air Zapper,knowledge
 mame,xevious,2,Blaster Bomb,knowledge
 mame,xevious,stick,8-way joystick,mame2003-plus-listxml
 mame,xexex,1,Shot,knowledge
 mame,xexex,2,Flint,knowledge
 mame,xexex,stick,8-way joystick,mame2003-plus-listxml
+mame,xexexj,1,Fire (hold = charge),knowledge
+mame,xexexj,2,Flint,knowledge
+mame,xiistag,1,Fire,knowledge
+mame,xiistag,2,Bomb,knowledge
+mame,xmcota,1,Light punch,knowledge
+mame,xmcota,2,Medium punch,knowledge
+mame,xmcota,3,Heavy punch,knowledge
+mame,xmcota,4,Light kick,knowledge
+mame,xmcota,5,Medium kick,knowledge
+mame,xmcota,6,Heavy kick,knowledge
+mame,xmen,1,Attack,knowledge
+mame,xmen,2,Jump,knowledge
+mame,xmen,3,Mutant power,knowledge
 mame,xmen2p,1,Attack,knowledge
 mame,xmen2p,2,Jump,knowledge
 mame,xmen2p,stick,8-way joystick,mame2003-plus-listxml
@@ -974,21 +3357,754 @@ mame,xmultipl,2,Button 2,knowledge
 mame,xmultipl,3,Button 3,knowledge
 mame,xmultipl,4,Button 4,knowledge
 mame,xmultipl,stick,8-way joystick,mame2003-plus-listxml
+mame,xmvsf,1,Light punch,knowledge
+mame,xmvsf,2,Medium punch,knowledge
+mame,xmvsf,3,Heavy punch,knowledge
+mame,xmvsf,4,Light kick,knowledge
+mame,xmvsf,5,Medium kick,knowledge
+mame,xmvsf,6,Heavy kick,knowledge
+mame,xsleena,1,Fire,knowledge
+mame,xsleena,2,Jump,knowledge
+mame,xybots,2,Twist Left,mame-source
+mame,xybots,3,Twist Right,mame-source
+mame,yiear,1,Punch,knowledge
+mame,yiear,2,Kick,knowledge
 mame,zaxxon,1,Fire,arcade-history-confirmed
 mame,zaxxon,stick,8-way joystick,mame2003-plus-listxml
+mame,zedblade,1,Fire,knowledge
+mame,zedblade,2,Bomb,knowledge
+mame,zektor,1,Fire,knowledge
+mame,zektor,2,Thrust,knowledge
 mame,zerowing,1,Fire,knowledge
 mame,zerowing,2,Bomb,knowledge
 mame,zerowing,stick,8-way joystick,mame2003-plus-listxml
+mame,zombraid,1,Trigger,mame-source
+mame,zombraid,2,Reload,mame-source
+mame,zookeep,1,Jump,knowledge
+mame,zupapa,1,Attack,knowledge
+mame,zupapa,2,Jump,knowledge
+mame,zwackery,1,Attack,knowledge
+mastersystem,Alex Kidd - The Lost Stars (World),B,Jump,knowledge
+mastersystem,Alex Kidd - The Lost Stars (World),C,Fire,knowledge
+mastersystem,"Alex Kidd in Miracle World (USA, Europe) (v1.1)",B,Punch,knowledge
+mastersystem,"Alex Kidd in Miracle World (USA, Europe) (v1.1)",C,Jump,knowledge
+mastersystem,"Alex Kidd in Shinobi World (USA, Europe)",B,Attack,knowledge
+mastersystem,"Alex Kidd in Shinobi World (USA, Europe)",C,Jump,knowledge
+mastersystem,"Astro Warrior (Japan, USA)",B,Fire,knowledge
+mastersystem,"Astro Warrior (Japan, USA)",C,Fire,knowledge
+mastersystem,"Black Belt (USA, Europe)",B,Punch,knowledge
+mastersystem,"Black Belt (USA, Europe)",C,Kick,knowledge
+mastersystem,Castle of Illusion Starring Mickey Mouse (USA),B,Throw,knowledge
+mastersystem,Castle of Illusion Starring Mickey Mouse (USA),C,Jump,knowledge
+mastersystem,"Castle of Illusion Starring Mickey Mouse (USA, Europe)",B,Throw,knowledge
+mastersystem,"Castle of Illusion Starring Mickey Mouse (USA, Europe)",C,Jump,knowledge
+mastersystem,Fantasy Zone (World) (v1.2),B,Bomb,knowledge
+mastersystem,Fantasy Zone (World) (v1.2),C,Fire,knowledge
+mastersystem,"Fantasy Zone II - The Tears of Opa-Opa (USA, Europe)",B,Bomb,knowledge
+mastersystem,"Fantasy Zone II - The Tears of Opa-Opa (USA, Europe)",C,Fire,knowledge
+mastersystem,"Golden Axe Warrior (USA, Europe)",B,Attack,knowledge
+mastersystem,"Golden Axe Warrior (USA, Europe)",C,Item,knowledge
+mastersystem,Land of Illusion Starring Mickey Mouse (Europe),B,Pick up / Throw,knowledge
+mastersystem,Land of Illusion Starring Mickey Mouse (Europe),C,Jump,knowledge
+mastersystem,Master of Darkness (Europe),B,Attack,knowledge
+mastersystem,Master of Darkness (Europe),C,Jump,knowledge
+mastersystem,"My Hero (USA, Europe)",B,Punch,knowledge
+mastersystem,"My Hero (USA, Europe)",C,Jump,knowledge
+mastersystem,"Ninja, The (USA, Europe)",B,Throw,knowledge
+mastersystem,"Ninja, The (USA, Europe)",C,Special,knowledge
+mastersystem,Out Run (World),B,Brake,knowledge
+mastersystem,Out Run (World),C,Accelerate,knowledge
+mastersystem,"Psycho Fox (USA, Europe)",B,Punch,knowledge
+mastersystem,"Psycho Fox (USA, Europe)",C,Jump,knowledge
+mastersystem,Rainbow Islands - The Story of Bubble Bobble 2 (Europe),B,Rainbow,knowledge
+mastersystem,Rainbow Islands - The Story of Bubble Bobble 2 (Europe),C,Jump,knowledge
+mastersystem,"Shinobi (USA, Europe)",B,Attack,knowledge
+mastersystem,"Shinobi (USA, Europe)",C,Jump,knowledge
+mastersystem,Sonic Chaos (Europe),B,Jump,knowledge
+mastersystem,Sonic Chaos (Europe),C,Jump,knowledge
+mastersystem,"Sonic The Hedgehog (USA, Europe)",B,Jump,knowledge
+mastersystem,"Sonic The Hedgehog (USA, Europe)",C,Jump,knowledge
+mastersystem,Sonic The Hedgehog 2 (Europe),B,Jump,knowledge
+mastersystem,Sonic The Hedgehog 2 (Europe),C,Jump,knowledge
+mastersystem,"Space Harrier (USA, Europe)",B,Fire,knowledge
+mastersystem,"Space Harrier (USA, Europe)",C,Fire,knowledge
+mastersystem,Streets of Rage (Europe),B,Attack,knowledge
+mastersystem,Streets of Rage (Europe),C,Jump,knowledge
+mastersystem,Streets of Rage II (Europe),B,Attack,knowledge
+mastersystem,Streets of Rage II (Europe),C,Jump,knowledge
+mastersystem,"Strider (USA, Europe)",B,Slash,knowledge
+mastersystem,"Strider (USA, Europe)",C,Jump,knowledge
+mastersystem,"Teddy Boy (USA, Europe)",B,Fire,knowledge
+mastersystem,"Teddy Boy (USA, Europe)",C,Jump,knowledge
+mastersystem,"TransBot (USA, Europe)",B,Fire,knowledge
+mastersystem,"TransBot (USA, Europe)",C,Fire,knowledge
+mastersystem,"Wonder Boy (USA, Europe)",B,Throw axe / Run,knowledge
+mastersystem,"Wonder Boy (USA, Europe)",C,Jump,knowledge
+mastersystem,"Wonder Boy III - The Dragon's Trap (USA, Europe)",B,Attack,knowledge
+mastersystem,"Wonder Boy III - The Dragon's Trap (USA, Europe)",C,Jump,knowledge
+mastersystem,"Wonder Boy in Monster Land (USA, Europe)",B,Attack,knowledge
+mastersystem,"Wonder Boy in Monster Land (USA, Europe)",C,Jump,knowledge
+mastersystem,Wonder Boy in Monster World (Europe),B,Attack,knowledge
+mastersystem,Wonder Boy in Monster World (Europe),C,Jump,knowledge
+mastersystem,Zillion (Europe) (v1.2),B,Fire,knowledge
+mastersystem,Zillion (Europe) (v1.2),C,Jump,knowledge
+megadrive,3 Ninjas Kick Back,A,Attack,knowledge
+megadrive,3 Ninjas Kick Back,B,Jump,knowledge
+megadrive,3 Ninjas Kick Back,C,Special,knowledge
+megadrive,AAAHH!!! Real Monsters (USA),A,Scare,knowledge
+megadrive,AAAHH!!! Real Monsters (USA),B,Jump,knowledge
+megadrive,AAAHH!!! Real Monsters (USA),C,Switch monster,knowledge
+megadrive,Addams Family,B,Jump,knowledge
+megadrive,Addams Family,C,Jump,knowledge
+megadrive,Advanced Busterhawk Gleylancer,A,Fire,knowledge
+megadrive,Advanced Busterhawk Gleylancer,B,Change mover,knowledge
+megadrive,Advanced Busterhawk Gleylancer,C,Speed,knowledge
+megadrive,Adventures of Batman & Robin,A,Gadget,knowledge
+megadrive,Adventures of Batman & Robin,B,Fire,knowledge
+megadrive,Adventures of Batman & Robin,C,Jump,knowledge
+megadrive,Aero the Acro-Bat,A,Drill,knowledge
+megadrive,Aero the Acro-Bat,B,Throw star,knowledge
+megadrive,Aero the Acro-Bat,C,Jump,knowledge
+megadrive,Aero the Acro-Bat 2 (USA),A,Drill,knowledge
+megadrive,Aero the Acro-Bat 2 (USA),B,Throw star,knowledge
+megadrive,Aero the Acro-Bat 2 (USA),C,Jump,knowledge
+megadrive,Air Buster (USA),A,Fire,knowledge
+megadrive,Air Buster (USA),B,Bomb,knowledge
+megadrive,Air Buster (USA),C,Fire,knowledge
+megadrive,AladdinMD,A,Throw apple,knowledge
+megadrive,AladdinMD,B,Slash,knowledge
+megadrive,AladdinMD,C,Jump,knowledge
+megadrive,Alex Kidd in the Enchanted Castle (USA),B,Punch,knowledge
+megadrive,Alex Kidd in the Enchanted Castle (USA),C,Jump,knowledge
+megadrive,Alien Soldier,A,Fire,knowledge
+megadrive,Alien Soldier,B,Jump,knowledge
+megadrive,Alien Soldier,C,Switch weapon,knowledge
+megadrive,Alien3MD,A,Fire,knowledge
+megadrive,Alien3MD,B,Jump,knowledge
+megadrive,Alien3MD,C,Change weapon,knowledge
+megadrive,Alisia Dragoon,A,Thunder,knowledge
+megadrive,Alisia Dragoon,B,Jump,knowledge
+megadrive,Alisia Dragoon,C,Companion,knowledge
+megadrive,"Altered Beast (USA, Europe)",A,Punch,knowledge
+megadrive,"Altered Beast (USA, Europe)",B,Kick,knowledge
+megadrive,"Altered Beast (USA, Europe)",C,Jump,knowledge
+megadrive,Animaniacs (USA),A,Switch character,knowledge
+megadrive,Animaniacs (USA),B,Action,knowledge
+megadrive,Animaniacs (USA),C,Jump,knowledge
+megadrive,Batman - Revenge of the Joker (USA),A,Change weapon,knowledge
+megadrive,Batman - Revenge of the Joker (USA),B,Fire,knowledge
+megadrive,Batman - Revenge of the Joker (USA),C,Jump,knowledge
+megadrive,Batman - The Video Game (USA),A,Gun,knowledge
+megadrive,Batman - The Video Game (USA),B,Punch,knowledge
+megadrive,Batman - The Video Game (USA),C,Jump,knowledge
+megadrive,Batman Forever (World),A,Punch,knowledge
+megadrive,Batman Forever (World),B,Kick,knowledge
+megadrive,Batman Forever (World),C,Jump,knowledge
+megadrive,Batman Returns (World),A,Gadget,knowledge
+megadrive,Batman Returns (World),B,Attack,knowledge
+megadrive,Batman Returns (World),C,Jump,knowledge
+megadrive,Battle Squadron,A,Fire,knowledge
+megadrive,Battle Squadron,B,Bomb,knowledge
+megadrive,Battle Squadron,C,Fire,knowledge
+megadrive,Battletoads (World),B,Attack,knowledge
+megadrive,Battletoads (World),C,Jump,knowledge
+megadrive,Battletoads - Double Dragon (USA),B,Attack,knowledge
+megadrive,Battletoads - Double Dragon (USA),C,Jump,knowledge
+megadrive,Beyond Oasis,A,Spirit,knowledge
+megadrive,Beyond Oasis,B,Attack,knowledge
+megadrive,Beyond Oasis,C,Jump,knowledge
+megadrive,Bio Hazard Battle,A,Fire,knowledge
+megadrive,Bio Hazard Battle,B,Fire,knowledge
+megadrive,Bio Hazard Battle,C,Fire,knowledge
+megadrive,"Blades of Vengeance (USA, Europe)",A,Magic,knowledge
+megadrive,"Blades of Vengeance (USA, Europe)",B,Attack,knowledge
+megadrive,"Blades of Vengeance (USA, Europe)",C,Jump,knowledge
+megadrive,Blaster Master 2 (USA),A,Fire,knowledge
+megadrive,Blaster Master 2 (USA),B,Jump,knowledge
+megadrive,Blaster Master 2 (USA),C,Special,knowledge
+megadrive,Bonkers,A,Throw,knowledge
+megadrive,Bonkers,B,Jump,knowledge
+megadrive,Bonkers,C,Throw,knowledge
+megadrive,Boogerman,A,Flick booger,knowledge
+megadrive,Boogerman,B,Belch / Fart,knowledge
+megadrive,Boogerman,C,Jump,knowledge
+megadrive,Bubba 'N' Stix (USA),A,Throw Stix,knowledge
+megadrive,Bubba 'N' Stix (USA),B,Use Stix,knowledge
+megadrive,Bubba 'N' Stix (USA),C,Jump,knowledge
+megadrive,Burning Force (USA),A,Fire,knowledge
+megadrive,Burning Force (USA),B,Bomb,knowledge
+megadrive,Burning Force (USA),C,Fire,knowledge
+megadrive,"Cadash (USA, Asia)",A,Magic,knowledge
+megadrive,"Cadash (USA, Asia)",B,Attack,knowledge
+megadrive,"Cadash (USA, Asia)",C,Jump,knowledge
+megadrive,Cannon Fodder,A,Fire,knowledge
+megadrive,Cannon Fodder,B,Grenade,knowledge
+megadrive,Cannon Fodder,C,Rocket,knowledge
+megadrive,Castle of Illusion,B,Throw,knowledge
+megadrive,Castle of Illusion,C,Jump,knowledge
+megadrive,Castlevania Bloodlines,A,Sub-weapon,knowledge
+megadrive,Castlevania Bloodlines,B,Attack,knowledge
+megadrive,Castlevania Bloodlines,C,Jump,knowledge
+megadrive,Cave Story (USA) (Port),A,Weapon swap,knowledge
+megadrive,Cave Story (USA) (Port),B,Fire,knowledge
+megadrive,Cave Story (USA) (Port),C,Jump,knowledge
+megadrive,"Chakan (USA, Europe)",A,Attack,knowledge
+megadrive,"Chakan (USA, Europe)",B,Jump,knowledge
+megadrive,"Chakan (USA, Europe)",C,Potion,knowledge
+megadrive,"Chiki Chiki Boys (USA, Europe)",A,Magic,knowledge
+megadrive,"Chiki Chiki Boys (USA, Europe)",B,Attack,knowledge
+megadrive,"Chiki Chiki Boys (USA, Europe)",C,Jump,knowledge
+megadrive,Clay Fighter (USA),A,Light punch,knowledge
+megadrive,Clay Fighter (USA),B,Medium punch,knowledge
+megadrive,Clay Fighter (USA),C,Hard punch,knowledge
+megadrive,Clay Fighter (USA),X,Light kick,knowledge
+megadrive,Clay Fighter (USA),Y,Medium kick,knowledge
+megadrive,Clay Fighter (USA),Z,Hard kick,knowledge
+megadrive,Comix Zone,A,Item,knowledge
+megadrive,Comix Zone,B,Attack,knowledge
+megadrive,Comix Zone,C,Jump,knowledge
+megadrive,Contra Hard Corps,A,Switch weapon,knowledge
+megadrive,Contra Hard Corps,B,Fire,knowledge
+megadrive,Contra Hard Corps,C,Jump,knowledge
+megadrive,Cool Spot,B,Fire,knowledge
+megadrive,Cool Spot,C,Jump,knowledge
+megadrive,Crusader of Centy,A,Throw,knowledge
+megadrive,Crusader of Centy,B,Attack,knowledge
+megadrive,Crusader of Centy,C,Jump,knowledge
+megadrive,DecapAttack,A,Special,knowledge
+megadrive,DecapAttack,B,Punch,knowledge
+megadrive,DecapAttack,C,Jump,knowledge
+megadrive,Desert Strike,A,Hellfire,knowledge
+megadrive,Desert Strike,B,Hydra,knowledge
+megadrive,Desert Strike,C,Gun,knowledge
+megadrive,Devilish - The Next Possession (USA),B,Paddle,knowledge
+megadrive,Devilish - The Next Possession (USA),C,Paddle,knowledge
+megadrive,Dr. Robotnik's Mean Bean Machine (USA),A,Rotate left,knowledge
+megadrive,Dr. Robotnik's Mean Bean Machine (USA),B,Rotate right,knowledge
+megadrive,Dr. Robotnik's Mean Bean Machine (USA),C,Rotate left,knowledge
+megadrive,Dragon - The Bruce Lee Story (USA),A,Punch,knowledge
+megadrive,Dragon - The Bruce Lee Story (USA),B,Kick,knowledge
+megadrive,Dragon - The Bruce Lee Story (USA),C,Jump,knowledge
+megadrive,Dynamite Headdy,B,Head attack,knowledge
+megadrive,Dynamite Headdy,C,Jump,knowledge
+megadrive,ECCO the Dolphin,A,Sonar,knowledge
+megadrive,ECCO the Dolphin,B,Charge,knowledge
+megadrive,ECCO the Dolphin,C,Swim,knowledge
+megadrive,ESWATmd,A,Special,knowledge
+megadrive,ESWATmd,B,Fire,knowledge
+megadrive,ESWATmd,C,Jump,knowledge
+megadrive,Earthworm Jim,A,Fire,knowledge
+megadrive,Earthworm Jim,B,Whip,knowledge
+megadrive,Earthworm Jim,C,Jump,knowledge
+megadrive,Earthworm Jim II,A,Fire,knowledge
+megadrive,Earthworm Jim II,B,Whip,knowledge
+megadrive,Earthworm Jim II,C,Jump,knowledge
+megadrive,Ecco Jr,A,Sonar,knowledge
+megadrive,Ecco Jr,B,Charge,knowledge
+megadrive,Ecco Jr,C,Swim,knowledge
+megadrive,Ecco The Tides of Time,A,Sonar,knowledge
+megadrive,Ecco The Tides of Time,B,Charge,knowledge
+megadrive,Ecco The Tides of Time,C,Swim,knowledge
+megadrive,El Viento,A,Magic,knowledge
+megadrive,El Viento,B,Fire,knowledge
+megadrive,El Viento,C,Jump,knowledge
+megadrive,Elemental Master,A,Change element,knowledge
+megadrive,Elemental Master,B,Fire,knowledge
+megadrive,Elemental Master,C,Special,knowledge
+megadrive,Eliminate Down,A,Fire,knowledge
+megadrive,Eliminate Down,B,Change weapon,knowledge
+megadrive,Eliminate Down,C,Speed,knowledge
+megadrive,Eternal Champions,A,Light punch,knowledge
+megadrive,Eternal Champions,B,Medium punch,knowledge
+megadrive,Eternal Champions,C,Hard punch,knowledge
+megadrive,Eternal Champions,X,Light kick,knowledge
+megadrive,Eternal Champions,Y,Medium kick,knowledge
+megadrive,Eternal Champions,Z,Hard kick,knowledge
+megadrive,"FIFA Soccer 97 (USA, Europe)",A,Shoot,knowledge
+megadrive,"FIFA Soccer 97 (USA, Europe)",B,Pass,knowledge
+megadrive,"FIFA Soccer 97 (USA, Europe)",C,Lob,knowledge
+megadrive,Fix-It Felix  Jr,B,Fix (hammer),knowledge
+megadrive,Fix-It Felix  Jr,C,Jump,knowledge
+megadrive,"Flashback - The Quest for Identity (USA) (En,Fr)",A,Draw / Fire gun,knowledge
+megadrive,"Flashback - The Quest for Identity (USA) (En,Fr)",B,Action,knowledge
+megadrive,"Flashback - The Quest for Identity (USA) (En,Fr)",C,Run,knowledge
+megadrive,Gaiares,A,Fire,knowledge
+megadrive,Gaiares,B,TOZ,knowledge
+megadrive,Gaiares,C,Speed,knowledge
+megadrive,"Gauntlet IV (USA, Europe)",A,Magic,knowledge
+megadrive,"Gauntlet IV (USA, Europe)",B,Fire,knowledge
+megadrive,"Gauntlet IV (USA, Europe)",C,Fire,knowledge
+megadrive,Ghostbusters_MD,A,Bomb,knowledge
+megadrive,Ghostbusters_MD,B,Fire,knowledge
+megadrive,Ghostbusters_MD,C,Jump,knowledge
+megadrive,Golden Axe 2,A,Magic,knowledge
+megadrive,Golden Axe 2,B,Attack,knowledge
+megadrive,Golden Axe 2,C,Jump,knowledge
+megadrive,Golden Axe 3,A,Magic,knowledge
+megadrive,Golden Axe 3,B,Attack,knowledge
+megadrive,Golden Axe 3,C,Jump,knowledge
+megadrive,Granada,A,Fire,knowledge
+megadrive,Granada,B,Rotate,knowledge
+megadrive,Granada,C,Bomb,knowledge
+megadrive,Gunstar Heroes,A,Fire,knowledge
+megadrive,Gunstar Heroes,B,Jump / Throw,knowledge
+megadrive,Gunstar Heroes,C,Jump,knowledge
+megadrive,High Seas Havoc,A,Attack,knowledge
+megadrive,High Seas Havoc,B,Jump,knowledge
+megadrive,High Seas Havoc,C,Special,knowledge
+megadrive,Jungle Strike,A,Hellfire,knowledge
+megadrive,Jungle Strike,B,Hydra,knowledge
+megadrive,Jungle Strike,C,Gun,knowledge
+megadrive,Jurassic Park,A,Weapon,knowledge
+megadrive,Jurassic Park,B,Fire,knowledge
+megadrive,Jurassic Park,C,Jump,knowledge
+megadrive,Kid Chameleon,A,Special,knowledge
+megadrive,Kid Chameleon,B,Jump,knowledge
+megadrive,Kid Chameleon,C,Run,knowledge
+megadrive,Krusty's Super Fun House,A,Throw,knowledge
+megadrive,Krusty's Super Fun House,B,Jump,knowledge
+megadrive,Krusty's Super Fun House,C,Use,knowledge
+megadrive,Light Crusader,A,Magic,knowledge
+megadrive,Light Crusader,B,Attack,knowledge
+megadrive,Light Crusader,C,Jump,knowledge
+megadrive,Lion King,A,Roar,knowledge
+megadrive,Lion King,B,Pounce,knowledge
+megadrive,Lion King,C,Jump,knowledge
+megadrive,"Lotus II (USA, Europe)",A,Accelerate,knowledge
+megadrive,"Lotus II (USA, Europe)",B,Brake,knowledge
+megadrive,"Lotus II (USA, Europe)",C,Gear,knowledge
+megadrive,"Lotus Turbo Challenge (USA, Europe)",A,Accelerate,knowledge
+megadrive,"Lotus Turbo Challenge (USA, Europe)",B,Brake,knowledge
+megadrive,"Lotus Turbo Challenge (USA, Europe)",C,Gear,knowledge
+megadrive,MUSHA,A,Fire,knowledge
+megadrive,MUSHA,B,Bomb,knowledge
+megadrive,MUSHA,C,Change formation,knowledge
+megadrive,Madden NFL 95,A,Snap / Pass,knowledge
+megadrive,Madden NFL 95,B,Pass,knowledge
+megadrive,Madden NFL 95,C,Pass,knowledge
+megadrive,Mazin Saga Mutant Fighter,A,Special,knowledge
+megadrive,Mazin Saga Mutant Fighter,B,Attack,knowledge
+megadrive,Mazin Saga Mutant Fighter,C,Jump,knowledge
+megadrive,Mega Turrican,A,Smart bomb,knowledge
+megadrive,Mega Turrican,B,Fire,knowledge
+megadrive,Mega Turrican,C,Jump,knowledge
+megadrive,Michael Jackson's Moonwalker,A,Magic,knowledge
+megadrive,Michael Jackson's Moonwalker,B,Attack,knowledge
+megadrive,Michael Jackson's Moonwalker,C,Jump,knowledge
+megadrive,Mickey Mania (USA),A,Marble,knowledge
+megadrive,Mickey Mania (USA),B,Jump,knowledge
+megadrive,Mickey Mania (USA),C,Marble,knowledge
+megadrive,Micro Machines (USA),A,Accelerate,knowledge
+megadrive,Micro Machines (USA),B,Brake,knowledge
+megadrive,Micro Machines 2,A,Accelerate,knowledge
+megadrive,Micro Machines 2,B,Brake,knowledge
+megadrive,"Monster World IV (USA, Europe)",A,Pepelogoo,knowledge
+megadrive,"Monster World IV (USA, Europe)",B,Attack,knowledge
+megadrive,"Monster World IV (USA, Europe)",C,Jump,knowledge
+megadrive,Mutant League Football,A,Snap / Pass,knowledge
+megadrive,Mutant League Football,B,Pass,knowledge
+megadrive,Mutant League Football,C,Pass,knowledge
+megadrive,"NHL '94 (USA, Europe)",A,Shoot,knowledge
+megadrive,"NHL '94 (USA, Europe)",B,Pass,knowledge
+megadrive,"NHL '94 (USA, Europe)",C,Speed,knowledge
+megadrive,Old Towers,B,Action,knowledge
 megadrive,Old-Towers,B,Action,knowledge
 megadrive,Old-Towers,note,Collect all the coins in each tower,knowledge
+megadrive,Out of This World,A,Action / Fire,knowledge
+megadrive,Out of This World,B,Jump,knowledge
+megadrive,Out of This World,C,Run,knowledge
+megadrive,Panorama Cotton,A,Magic,knowledge
+megadrive,Panorama Cotton,B,Fire,knowledge
+megadrive,Panorama Cotton,C,Bomb,knowledge
+megadrive,"Phantasy Star II (USA, Europe) (Rev A)",A,Menu,knowledge
+megadrive,"Phantasy Star II (USA, Europe) (Rev A)",B,Cancel,knowledge
+megadrive,"Phantasy Star II (USA, Europe) (Rev A)",C,Confirm / Talk,knowledge
+megadrive,"Phantasy Star III - Generations of Doom (USA, Europe, Korea)",A,Menu,knowledge
+megadrive,"Phantasy Star III - Generations of Doom (USA, Europe, Korea)",B,Cancel,knowledge
+megadrive,"Phantasy Star III - Generations of Doom (USA, Europe, Korea)",C,Confirm / Talk,knowledge
+megadrive,Phantasy Star IV (USA),A,Menu,knowledge
+megadrive,Phantasy Star IV (USA),B,Cancel,knowledge
+megadrive,Phantasy Star IV (USA),C,Confirm / Talk,knowledge
+megadrive,Pitfall The Mayan Adventure,A,Sling,knowledge
+megadrive,Pitfall The Mayan Adventure,B,Whip,knowledge
+megadrive,Pitfall The Mayan Adventure,C,Jump,knowledge
+megadrive,Puggsy,A,Pick up / Throw,knowledge
+megadrive,Puggsy,B,Use,knowledge
+megadrive,Puggsy,C,Jump,knowledge
+megadrive,Pulseman,A,Volteccer,knowledge
+megadrive,Pulseman,B,Shoot,knowledge
+megadrive,Pulseman,C,Jump,knowledge
+megadrive,QuackShot,A,Pick up / Throw,knowledge
+megadrive,QuackShot,B,Plunger,knowledge
+megadrive,QuackShot,C,Jump,knowledge
+megadrive,"Raiden Trad (Japan, USA)",A,Fire,knowledge
+megadrive,"Raiden Trad (Japan, USA)",B,Bomb,knowledge
+megadrive,"Raiden Trad (Japan, USA)",C,Fire,knowledge
+megadrive,Ranger X,A,Turn,knowledge
+megadrive,Ranger X,B,Fire,knowledge
+megadrive,Ranger X,C,Jump / Thrust,knowledge
+megadrive,Rastan Saga II,A,Magic,knowledge
+megadrive,Rastan Saga II,B,Attack,knowledge
+megadrive,Rastan Saga II,C,Jump,knowledge
+megadrive,Ristar,B,Grab,knowledge
+megadrive,Ristar,C,Jump,knowledge
+megadrive,Road Rash III,A,Brake,knowledge
+megadrive,Road Rash III,B,Gas,knowledge
+megadrive,Road Rash III,C,Punch,knowledge
+megadrive,RoboCop Versus The Terminator,A,Change weapon,knowledge
+megadrive,RoboCop Versus The Terminator,B,Fire,knowledge
+megadrive,RoboCop Versus The Terminator,C,Jump,knowledge
+megadrive,Rocket Knight Adventures,B,Sword / Rocket,knowledge
+megadrive,Rocket Knight Adventures,C,Jump,knowledge
+megadrive,Rolling Thunder 3,A,Switch weapon,knowledge
+megadrive,Rolling Thunder 3,B,Fire,knowledge
+megadrive,Rolling Thunder 3,C,Jump,knowledge
+megadrive,Second Samurai,A,Special,knowledge
+megadrive,Second Samurai,B,Attack,knowledge
+megadrive,Second Samurai,C,Jump,knowledge
+megadrive,Shadow Dancer  md,A,Ninja magic,knowledge
+megadrive,Shadow Dancer  md,B,Attack,knowledge
+megadrive,Shadow Dancer  md,C,Jump,knowledge
+megadrive,Shaq-Fu,A,Light punch,knowledge
+megadrive,Shaq-Fu,B,Medium punch,knowledge
+megadrive,Shaq-Fu,C,Hard punch,knowledge
+megadrive,Shaq-Fu,X,Light kick,knowledge
+megadrive,Shaq-Fu,Y,Medium kick,knowledge
+megadrive,Shaq-Fu,Z,Hard kick,knowledge
+megadrive,Shining Force (USA),A,Confirm,knowledge
+megadrive,Shining Force (USA),B,Cancel,knowledge
+megadrive,Shining Force (USA),C,Menu,knowledge
+megadrive,Shining Force II (USA),A,Confirm,knowledge
+megadrive,Shining Force II (USA),B,Cancel,knowledge
+megadrive,Shining Force II (USA),C,Menu,knowledge
+megadrive,Shinobi III,A,Ninja magic,knowledge
+megadrive,Shinobi III,B,Attack,knowledge
+megadrive,Shinobi III,C,Jump,knowledge
+megadrive,"Simpsons, The - Bart Vs. The Space Mutants (USA, Europe) (Rev A)",A,Use item,knowledge
+megadrive,"Simpsons, The - Bart Vs. The Space Mutants (USA, Europe) (Rev A)",B,Jump,knowledge
+megadrive,"Simpsons, The - Bart Vs. The Space Mutants (USA, Europe) (Rev A)",C,Select item,knowledge
+megadrive,Sol-Deace,A,Fire,knowledge
+megadrive,Sol-Deace,B,Change speed,knowledge
+megadrive,Sol-Deace,C,Weapon,knowledge
+megadrive,Sonic 3D Blast - Director's Cut (World) (Unl),A,Spin dash,knowledge
+megadrive,Sonic 3D Blast - Director's Cut (World) (Unl),B,Jump,knowledge
+megadrive,Sonic 3D Blast - Director's Cut (World) (Unl),C,Jump,knowledge
+megadrive,Sonic Knuckles I,A,Jump,knowledge
+megadrive,Sonic Knuckles I,B,Jump,knowledge
+megadrive,Sonic Knuckles I,C,Jump,knowledge
+megadrive,Sonic Knuckles II,A,Jump,knowledge
+megadrive,Sonic Knuckles II,B,Jump,knowledge
+megadrive,Sonic Knuckles II,C,Jump,knowledge
+megadrive,Sonic Knuckles III,A,Jump,knowledge
+megadrive,Sonic Knuckles III,B,Jump,knowledge
+megadrive,Sonic Knuckles III,C,Jump,knowledge
+megadrive,Sonic Spinball (USA),A,Left flipper,knowledge
+megadrive,Sonic Spinball (USA),B,Both flippers,knowledge
+megadrive,Sonic Spinball (USA),C,Right flipper,knowledge
+megadrive,Sonic The Hedgehog I,A,Jump,knowledge
+megadrive,Sonic The Hedgehog I,B,Jump,knowledge
+megadrive,Sonic The Hedgehog I,C,Jump,knowledge
+megadrive,Sonic The Hedgehog II,A,Jump,knowledge
+megadrive,Sonic The Hedgehog II,B,Jump,knowledge
+megadrive,Sonic The Hedgehog II,C,Jump,knowledge
+megadrive,Sonic The Hedgehog III,A,Jump,knowledge
+megadrive,Sonic The Hedgehog III,B,Jump,knowledge
+megadrive,Sonic The Hedgehog III,C,Jump,knowledge
+megadrive,Speedball 2,B,Throw / Tackle,knowledge
+megadrive,Speedball 2,C,Jump,knowledge
+megadrive,Splatterhouse 2,B,Attack,knowledge
+megadrive,Splatterhouse 2,C,Jump,knowledge
+megadrive,Splatterhouse 3,A,Transform,knowledge
+megadrive,Splatterhouse 3,B,Attack,knowledge
+megadrive,Splatterhouse 3,C,Jump,knowledge
+megadrive,Steel Empire,A,Fire right,knowledge
+megadrive,Steel Empire,B,Fire left,knowledge
+megadrive,Steel Empire,C,Bomb,knowledge
+megadrive,Streets Of Rage I,A,Police special,knowledge
+megadrive,Streets Of Rage I,B,Attack,knowledge
+megadrive,Streets Of Rage I,C,Jump,knowledge
+megadrive,Streets Of Rage II,A,Special,knowledge
+megadrive,Streets Of Rage II,B,Attack,knowledge
+megadrive,Streets Of Rage II,C,Jump,knowledge
+megadrive,Streets of Rage III,A,Special,knowledge
+megadrive,Streets of Rage III,B,Attack,knowledge
+megadrive,Streets of Rage III,C,Jump,knowledge
+megadrive,Streets of Rage III,X,Run,knowledge
+megadrive,"Strider (USA, Europe)",B,Slash,knowledge
+megadrive,"Strider (USA, Europe)",C,Jump,knowledge
+megadrive,Strider Returns - Journey from Darkness (USA),A,Throw,knowledge
+megadrive,Strider Returns - Journey from Darkness (USA),B,Slash,knowledge
+megadrive,Strider Returns - Journey from Darkness (USA),C,Jump,knowledge
+megadrive,Super Fantasy Zone (Europe),A,Bomb,knowledge
+megadrive,Super Fantasy Zone (Europe),B,Fire,knowledge
+megadrive,Super Fantasy Zone (Europe),C,Fire,knowledge
+megadrive,Super Monaco GP II,A,Shift down,knowledge
+megadrive,Super Monaco GP II,B,Accelerate,knowledge
+megadrive,Super Monaco GP II,C,Shift up,knowledge
+megadrive,"T2 - Terminator 2 - Judgment Day (USA, Europe)",A,Change weapon,knowledge
+megadrive,"T2 - Terminator 2 - Judgment Day (USA, Europe)",B,Fire,knowledge
+megadrive,"T2 - Terminator 2 - Judgment Day (USA, Europe)",C,Jump,knowledge
+megadrive,Target Earth,A,Fire,knowledge
+megadrive,Target Earth,B,Jump,knowledge
+megadrive,Target Earth,C,Change weapon,knowledge
+megadrive,Teenage Mutant Ninja Turtles The Hyperstone Heist,A,Special,knowledge
+megadrive,Teenage Mutant Ninja Turtles The Hyperstone Heist,B,Attack,knowledge
+megadrive,Teenage Mutant Ninja Turtles The Hyperstone Heist,C,Jump,knowledge
+megadrive,Thunder Force II,A,Change weapon,knowledge
+megadrive,Thunder Force II,B,Fire,knowledge
+megadrive,Thunder Force II,C,Bomb,knowledge
+megadrive,Thunder Force III,A,Change speed,knowledge
+megadrive,Thunder Force III,B,Fire,knowledge
+megadrive,Thunder Force III,C,Change weapon,knowledge
+megadrive,Thunder Force IV,A,Change speed,knowledge
+megadrive,Thunder Force IV,B,Fire,knowledge
+megadrive,Thunder Force IV,C,Change weapon,knowledge
+megadrive,Toejam and Earl,A,Present,knowledge
+megadrive,Toejam and Earl,B,Sneak,knowledge
+megadrive,Toejam and Earl,C,Jump,knowledge
+megadrive,"Toki - Going Ape Spit (USA, Europe)",B,Spit,knowledge
+megadrive,"Toki - Going Ape Spit (USA, Europe)",C,Jump,knowledge
+megadrive,Toy Story (USA),A,Whip,knowledge
+megadrive,Toy Story (USA),B,Jump,knowledge
+megadrive,Toy Story (USA),C,Spin,knowledge
+megadrive,Twinkle Tale,A,Change magic,knowledge
+megadrive,Twinkle Tale,B,Fire,knowledge
+megadrive,Twinkle Tale,C,Jump,knowledge
+megadrive,Ultracore,A,Change weapon,knowledge
+megadrive,Ultracore,B,Fire,knowledge
+megadrive,Ultracore,C,Jump,knowledge
+megadrive,Undead Line,A,Change weapon,knowledge
+megadrive,Undead Line,B,Fire,knowledge
+megadrive,Undead Line,C,Fire,knowledge
+megadrive,Urban Strike,A,Hellfire,knowledge
+megadrive,Urban Strike,B,Hydra,knowledge
+megadrive,Urban Strike,C,Gun,knowledge
+megadrive,Vectorman 1,A,Fire,knowledge
+megadrive,Vectorman 1,B,Jump,knowledge
+megadrive,Vectorman 1,C,Fire,knowledge
+megadrive,Vectorman 2,A,Fire,knowledge
+megadrive,Vectorman 2,B,Jump,knowledge
+megadrive,Vectorman 2,C,Fire,knowledge
+megadrive,Weaponlord,A,Light attack,knowledge
+megadrive,Weaponlord,B,Medium attack,knowledge
+megadrive,Weaponlord,C,Heavy attack,knowledge
+megadrive,Weaponlord,X,Light kick,knowledge
+megadrive,Weaponlord,Y,Medium kick,knowledge
+megadrive,Weaponlord,Z,Heavy kick,knowledge
+megadrive,Whip Rush,A,Fire,knowledge
+megadrive,Whip Rush,B,Speed,knowledge
+megadrive,Whip Rush,C,Option,knowledge
+megadrive,Wings of Wor,A,Fire,knowledge
+megadrive,Wings of Wor,B,Bomb,knowledge
+megadrive,Wings of Wor,C,Fire,knowledge
+megadrive,Wonder Boy in Monster World,A,Magic,knowledge
+megadrive,Wonder Boy in Monster World,B,Attack,knowledge
+megadrive,Wonder Boy in Monster World,C,Jump,knowledge
+megadrive,World of Illusion Starring Mickey Mouse and Donald Duck,B,Magic cape,knowledge
+megadrive,World of Illusion Starring Mickey Mouse and Donald Duck,C,Jump,knowledge
+megadrive,X-Men (USA),A,Mutant power,knowledge
+megadrive,X-Men (USA),B,Attack,knowledge
+megadrive,X-Men (USA),C,Jump,knowledge
+megadrive,"X-Men 2 - Clone Wars (USA, Europe)",A,Mutant power,knowledge
+megadrive,"X-Men 2 - Clone Wars (USA, Europe)",B,Attack,knowledge
+megadrive,"X-Men 2 - Clone Wars (USA, Europe)",C,Jump,knowledge
+megadrive,Xenocrisis,A,Fire,knowledge
+megadrive,Xenocrisis,B,Dodge,knowledge
+megadrive,Xenocrisis,C,Bomb,knowledge
+megadrive,Zero the Kamikaze Squirrel (USA),A,Throw,knowledge
+megadrive,Zero the Kamikaze Squirrel (USA),B,Attack,knowledge
+megadrive,Zero the Kamikaze Squirrel (USA),C,Jump,knowledge
+megadrive,Zool - Ninja of the 'Nth' Dimension,A,Fire,knowledge
+megadrive,Zool - Ninja of the 'Nth' Dimension,B,Jump,knowledge
+megadrive,Zool - Ninja of the 'Nth' Dimension,C,Fire,knowledge
 mrboom,MrBoom,A,Detonate / jump,knowledge
 mrboom,MrBoom,B,Drop bomb,knowledge
 nes,2048 (tsone),note,Slide the tiles with the joystick - match numbers to reach 2048,knowledge
+nes,Adventure Island (USA),A,Jump,knowledge
+nes,Adventure Island (USA),B,Throw axe / Run,knowledge
+nes,Adventure Island II (USA),A,Jump,knowledge
+nes,Adventure Island II (USA),B,Throw axe / Run,knowledge
+nes,Adventure Island III (USA),A,Jump,knowledge
+nes,Adventure Island III (USA),B,Throw axe / Run,knowledge
+nes,Balloon Fight,A,Flap,knowledge
+nes,Balloon Fight,B,Flap (hold),knowledge
+nes,Battle City,A,Fire,knowledge
+nes,Battle City,B,Fire,knowledge
+nes,Battletoads (USA),A,Jump,knowledge
+nes,Battletoads (USA),B,Attack,knowledge
+nes,Bionic Commando,A,Bionic arm,knowledge
+nes,Bionic Commando,B,Fire,knowledge
+nes,Blaster Master,A,Jump,knowledge
+nes,Blaster Master,B,Fire,knowledge
+nes,Boy and His Blob,A,Jump,knowledge
+nes,Boy and His Blob,B,Feed jellybean,knowledge
+nes,Castlevania (USA),A,Jump,knowledge
+nes,Castlevania (USA),B,Whip,knowledge
+nes,Castlevania II - Simon's Quest (USA),A,Jump,knowledge
+nes,Castlevania II - Simon's Quest (USA),B,Whip,knowledge
+nes,Castlevania III,A,Jump,knowledge
+nes,Castlevania III,B,Whip,knowledge
+nes,Chip n Dale,A,Jump,knowledge
+nes,Chip n Dale,B,Pick up / Throw,knowledge
+nes,Cobra Triangle,A,Accelerate,knowledge
+nes,Cobra Triangle,B,Fire,knowledge
+nes,Contra U,A,Jump,knowledge
+nes,Contra U,B,Fire,knowledge
+nes,Double Dragon (USA),A,Kick,knowledge
+nes,Double Dragon (USA),B,Punch,knowledge
+nes,Double Dragon II - The Revenge (USA),A,Attack right,knowledge
+nes,Double Dragon II - The Revenge (USA),B,Attack left,knowledge
+nes,Dr Mario,A,Rotate right,knowledge
+nes,Dr Mario,B,Rotate left,knowledge
+nes,Duck Hunt (World),A,Fire (needs Zapper),knowledge
+nes,Duck Tales,A,Jump,knowledge
+nes,Duck Tales,B,Cane / Pogo,knowledge
+nes,Excitebike,A,Accelerate,knowledge
+nes,Excitebike,B,Turbo,knowledge
+nes,Faxanadu (USA) (Rev A),A,Jump,knowledge
+nes,Faxanadu (USA) (Rev A),B,Attack,knowledge
+nes,Fire 'n Ice (USA),A,Jump,knowledge
+nes,Fire 'n Ice (USA),B,Make / Melt ice,knowledge
+nes,Gargoyle's Quest II (USA),A,Jump / Hover,knowledge
+nes,Gargoyle's Quest II (USA),B,Fire,knowledge
+nes,"Guardian Legend, The (USA)",A,Special weapon,knowledge
+nes,"Guardian Legend, The (USA)",B,Fire,knowledge
+nes,Gun-Nac,A,Bomb,knowledge
+nes,Gun-Nac,B,Fire,knowledge
+nes,Ice Climber,A,Jump,knowledge
+nes,Ice Climber,B,Hammer,knowledge
+nes,Journey to Silius (USA),A,Jump,knowledge
+nes,Journey to Silius (USA),B,Fire,knowledge
+nes,Kickle Cubicle,A,Pillar,knowledge
+nes,Kickle Cubicle,B,Freeze breath,knowledge
+nes,Kid Icarus,A,Jump,knowledge
+nes,Kid Icarus,B,Fire arrow,knowledge
+nes,Kirby's Adventure (USA),A,Jump,knowledge
+nes,Kirby's Adventure (USA),B,Inhale / Power,knowledge
+nes,Legend of Zelda,A,Sword,knowledge
+nes,Legend of Zelda,B,Item,knowledge
+nes,Legend of Zelda 2,A,Jump,knowledge
+nes,Legend of Zelda 2,B,Sword,knowledge
+nes,Life_Force,A,Power up,knowledge
+nes,Life_Force,B,Fire,knowledge
+nes,Little Nemo - The Dream Master (USA),A,Jump,knowledge
+nes,Little Nemo - The Dream Master (USA),B,Throw candy,knowledge
+nes,Little_Samson,A,Jump,knowledge
+nes,Little_Samson,B,Attack,knowledge
+nes,Lode Runner (USA),A,Dig right,knowledge
+nes,Lode Runner (USA),B,Dig left,knowledge
+nes,Mega Man 2 (USA),A,Jump,knowledge
+nes,Mega Man 2 (USA),B,Fire,knowledge
+nes,Megaman_3,A,Jump,knowledge
+nes,Megaman_3,B,Fire,knowledge
+nes,Megaman_4,A,Jump,knowledge
+nes,Megaman_4,B,Fire (hold = charge),knowledge
+nes,Megaman_5,A,Jump,knowledge
+nes,Megaman_5,B,Fire (hold = charge),knowledge
+nes,Megaman_6,A,Jump,knowledge
+nes,Megaman_6,B,Fire (hold = charge),knowledge
+nes,Metal Gear,A,Use item,knowledge
+nes,Metal Gear,B,Attack,knowledge
+nes,Metal Storm (USA),A,Flip gravity,knowledge
+nes,Metal Storm (USA),B,Fire,knowledge
+nes,Metroid,A,Jump,knowledge
+nes,Metroid,B,Fire,knowledge
+nes,Micro Mages,A,Jump,knowledge
+nes,Micro Mages,B,Fire,knowledge
+nes,Mike Tyson's Punch Out,A,Right punch,knowledge
+nes,Mike Tyson's Punch Out,B,Left punch,knowledge
+nes,Mike Tyson's Punch Out,START,Star punch,knowledge
+nes,R.C. Pro-Am (USA),A,Accelerate,knowledge
+nes,R.C. Pro-Am (USA),B,Fire,knowledge
+nes,River City Ransom,A,Kick,knowledge
+nes,River City Ransom,B,Punch,knowledge
+nes,Rygar_NES,A,Jump,knowledge
+nes,Rygar_NES,B,Attack,knowledge
+nes,Skate or Die 2 (USA),A,Jump,knowledge
+nes,Skate or Die 2 (USA),B,Trick,knowledge
+nes,Snake_Rattle_N_Roll,A,Jump,knowledge
+nes,Snake_Rattle_N_Roll,B,Tongue,knowledge
+nes,StarTropics (USA),A,Jump,knowledge
+nes,StarTropics (USA),B,Weapon,knowledge
+nes,StarTropics II - Zoda's Revenge (USA),A,Jump,knowledge
+nes,StarTropics II - Zoda's Revenge (USA),B,Weapon,knowledge
+nes,Stinger (USA),A,Ground bomb,knowledge
+nes,Stinger (USA),B,Air shot,knowledge
+nes,Summer Carnival '92 - Recca,A,Bomb,knowledge
+nes,Summer Carnival '92 - Recca,B,Fire,knowledge
+nes,Super Dodge Ball (USA),A,Jump,knowledge
+nes,Super Dodge Ball (USA),B,Throw,knowledge
+nes,Super Mario Bros 1,A,Jump,knowledge
+nes,Super Mario Bros 1,B,Run / Fireball,knowledge
+nes,Super Mario Bros 2,A,Jump,knowledge
+nes,Super Mario Bros 2,B,Pick up / Throw,knowledge
+nes,Super Mario Bros 3,A,Jump,knowledge
+nes,Super Mario Bros 3,B,Run / Attack,knowledge
+nes,Top Gun,A,Fire,knowledge
+nes,Top Gun,B,Missile,knowledge
+nes,Top Gun - The Second Mission,A,Missile,knowledge
+nes,Top Gun - The Second Mission,B,Fire,knowledge
+nes,Vice - Project Doom (USA),A,Jump,knowledge
+nes,Vice - Project Doom (USA),B,Attack,knowledge
+nes,Zombie Nation (USA),A,Fire,knowledge
+nes,Zombie Nation (USA),B,Fire,knowledge
 odcommander,od-commander,note,File manager (not a game),knowledge
+pcengine,Air Zonk,I,Fire,knowledge
+pcengine,Air Zonk,II,Fire,knowledge
+pcengine,Alien Crush,I,Right flipper,knowledge
+pcengine,Alien Crush,II,Left flipper,knowledge
+pcengine,Blazing Lazers,I,Fire,knowledge
+pcengine,Blazing Lazers,II,Fire,knowledge
+pcengine,Bloody Wolf,I,Jump,knowledge
+pcengine,Bloody Wolf,II,Fire,knowledge
+pcengine,Bomberman '94,I,Detonate,knowledge
+pcengine,Bomberman '94,II,Bomb,knowledge
+pcengine,Bonk III,I,Jump,knowledge
+pcengine,Bonk III,II,Head attack,knowledge
+pcengine,Bonk's Adventure (USA),I,Jump,knowledge
+pcengine,Bonk's Adventure (USA),II,Head attack,knowledge
+pcengine,Bonks Revenge,I,Jump,knowledge
+pcengine,Bonks Revenge,II,Head attack,knowledge
+pcengine,Bravoman,I,Jump,knowledge
+pcengine,Bravoman,II,Attack,knowledge
+pcengine,Coryoon,I,Fire,knowledge
+pcengine,Coryoon,II,Charge,knowledge
+pcengine,Cyber Core,I,Air shot,knowledge
+pcengine,Cyber Core,II,Ground bomb,knowledge
+pcengine,Detana!! TwinBee (Japan),I,Air shot,knowledge
+pcengine,Detana!! TwinBee (Japan),II,Ground bomb,knowledge
+pcengine,Devils Crush,I,Right flipper,knowledge
+pcengine,Devils Crush,II,Left flipper,knowledge
+pcengine,Final Soldier,I,Fire,knowledge
+pcengine,Final Soldier,II,Change speed,knowledge
+pcengine,Jackie Chan's Action Kung Fu,I,Jump,knowledge
+pcengine,Jackie Chan's Action Kung Fu,II,Attack,knowledge
+pcengine,Keith Courage in Alpha Zones,I,Jump,knowledge
+pcengine,Keith Courage in Alpha Zones,II,Attack,knowledge
+pcengine,Legendary Axe I,I,Jump,knowledge
+pcengine,Legendary Axe I,II,Attack,knowledge
+pcengine,Legendary Axe II,I,Jump,knowledge
+pcengine,Legendary Axe II,II,Attack,knowledge
+pcengine,Magical Chase,I,Fire,knowledge
+pcengine,Magical Chase,II,Turn,knowledge
+pcengine,Metal Stoker,I,Fire,knowledge
+pcengine,Metal Stoker,II,Special,knowledge
+pcengine,New Adventure Island,I,Jump,knowledge
+pcengine,New Adventure Island,II,Throw axe / Run,knowledge
+pcengine,Parasol Stars,I,Jump,knowledge
+pcengine,Parasol Stars,II,Parasol,knowledge
 pcengine,Reflectron (aetherbyte),I,Fire,knowledge
 pcengine,Reflectron (aetherbyte),II,Reflect,knowledge
 pcengine,Santatlantean (aetherbyte),I,Fire,knowledge
 pcengine,Santatlantean (aetherbyte),II,Special weapon,knowledge
+pcengine,Soldier Blade,I,Fire,knowledge
+pcengine,Soldier Blade,II,Special,knowledge
+pcengine,Son Son II,I,Jump,knowledge
+pcengine,Son Son II,II,Attack,knowledge
+pcengine,Super Star Soldier,I,Fire,knowledge
+pcengine,Super Star Soldier,II,Change speed,knowledge
+pcengine,Time Cruise,I,Right flipper,knowledge
+pcengine,Time Cruise,II,Left flipper,knowledge
 ports,MrBoom,A,Detonate / jump,knowledge
 ports,MrBoom,B,Drop bomb,knowledge
 ports,doom1_shareware,A,Run,knowledge
@@ -1017,7 +4133,561 @@ pygame,retrotrivia,note,Retro gaming trivia,knowledge
 sdlpop,sdlpop,a,Action (grab / pick up),knowledge
 sdlpop,sdlpop,note,"Prince of Persia - Up = jump, Down = crouch",knowledge
 sdlpop,sdlpop,pageup,Time left,knowledge
+sega32x,"After Burner Complete ~ After Burner (Japan, USA)",A,Missile,knowledge
+sega32x,"After Burner Complete ~ After Burner (Japan, USA)",B,Gun,knowledge
+sega32x,"After Burner Complete ~ After Burner (Japan, USA)",C,Throttle,knowledge
+sega32x,Blackthorne (USA),A,Shoot,knowledge
+sega32x,Blackthorne (USA),B,Action,knowledge
+sega32x,Blackthorne (USA),C,Jump,knowledge
+sega32x,"Chaotix ~ Knuckles' Chaotix (Japan, USA)",A,Jump,knowledge
+sega32x,"Chaotix ~ Knuckles' Chaotix (Japan, USA)",B,Call partner,knowledge
+sega32x,"Chaotix ~ Knuckles' Chaotix (Japan, USA)",C,Jump,knowledge
+sega32x,"Doom (Japan, USA)",A,Fire,knowledge
+sega32x,"Doom (Japan, USA)",B,Use / Open,knowledge
+sega32x,"Doom (Japan, USA)",C,Run,knowledge
+sega32x,"Kolibri (USA, Europe)",A,Fire,knowledge
+sega32x,"Kolibri (USA, Europe)",B,Change weapon,knowledge
+sega32x,"Kolibri (USA, Europe)",C,Fire,knowledge
+sega32x,"Metal Head (Japan, USA) (En,Ja)",A,Weapon,knowledge
+sega32x,"Metal Head (Japan, USA) (En,Ja)",B,Fire,knowledge
+sega32x,"Metal Head (Japan, USA) (En,Ja)",C,Change weapon,knowledge
+sega32x,"Mortal Kombat II (Japan, USA)",A,Low punch,knowledge
+sega32x,"Mortal Kombat II (Japan, USA)",B,Block,knowledge
+sega32x,"Mortal Kombat II (Japan, USA)",C,Low kick,knowledge
+sega32x,"Mortal Kombat II (Japan, USA)",X,High punch,knowledge
+sega32x,"Mortal Kombat II (Japan, USA)",Y,Block,knowledge
+sega32x,"Mortal Kombat II (Japan, USA)",Z,High kick,knowledge
+sega32x,NBA Jam - Tournament Edition (World),A,Turbo,knowledge
+sega32x,NBA Jam - Tournament Edition (World),B,Shoot / Block,knowledge
+sega32x,NBA Jam - Tournament Edition (World),C,Pass / Steal,knowledge
+sega32x,"Primal Rage (USA, Europe)",A,Fast bite,knowledge
+sega32x,"Primal Rage (USA, Europe)",B,Strong bite,knowledge
+sega32x,"Primal Rage (USA, Europe)",X,Fast swipe,knowledge
+sega32x,"Primal Rage (USA, Europe)",Y,Strong swipe,knowledge
+sega32x,"Space Harrier (Japan, USA)",A,Fire,knowledge
+sega32x,"Space Harrier (Japan, USA)",B,Fire,knowledge
+sega32x,"Space Harrier (Japan, USA)",C,Fire,knowledge
+sega32x,Star Wars Arcade (USA),A,Fire,knowledge
+sega32x,Star Wars Arcade (USA),B,Torpedo,knowledge
+sega32x,Star Wars Arcade (USA),C,Speed,knowledge
+sega32x,"Tempo (Japan, USA)",A,Kick,knowledge
+sega32x,"Tempo (Japan, USA)",B,Jump,knowledge
+sega32x,"Tempo (Japan, USA)",C,Dance,knowledge
+sega32x,"Virtua Fighter (Japan, USA)",A,Guard,knowledge
+sega32x,"Virtua Fighter (Japan, USA)",B,Punch,knowledge
+sega32x,"Virtua Fighter (Japan, USA)",C,Kick,knowledge
+sega32x,Virtua Racing Deluxe (USA),A,Brake,knowledge
+sega32x,Virtua Racing Deluxe (USA),B,Accelerate,knowledge
+sega32x,Virtua Racing Deluxe (USA),C,View,knowledge
+sega32x,WWF WrestleMania - The Arcade Game (USA),A,Punch,knowledge
+sega32x,WWF WrestleMania - The Arcade Game (USA),B,Kick,knowledge
+sega32x,WWF WrestleMania - The Arcade Game (USA),C,Run,knowledge
+snes,ActRaiser,A,Magic,knowledge
+snes,ActRaiser,B,Jump,knowledge
+snes,ActRaiser,Y,Attack,knowledge
+snes,ActRaiser 2,A,Magic,knowledge
+snes,ActRaiser 2,B,Jump,knowledge
+snes,ActRaiser 2,Y,Attack,knowledge
+snes,Aladdin,A,Throw apple,knowledge
+snes,Aladdin,B,Jump,knowledge
+snes,Aladdin,Y,Slash,knowledge
+snes,Alien III,A,Change weapon,knowledge
+snes,Alien III,B,Jump,knowledge
+snes,Alien III,Y,Fire,knowledge
+snes,Alien vs Predator,A,Special,knowledge
+snes,Alien vs Predator,B,Jump,knowledge
+snes,Alien vs Predator,Y,Attack,knowledge
+snes,Ardy Lightfoot,A,Pec,knowledge
+snes,Ardy Lightfoot,B,Jump,knowledge
+snes,Ardy Lightfoot,Y,Attack,knowledge
+snes,Axelay,A,Change weapon,knowledge
+snes,Axelay,B,Fire,knowledge
+snes,Axelay,X,Change weapon,knowledge
+snes,Axelay,Y,Fire,knowledge
+snes,Batman Returns,A,Special,knowledge
+snes,Batman Returns,B,Jump,knowledge
+snes,Batman Returns,X,Batarang,knowledge
+snes,Batman Returns,Y,Attack,knowledge
+snes,Battletoads and Double Dragon,A,Run,knowledge
+snes,Battletoads and Double Dragon,B,Jump,knowledge
+snes,Battletoads and Double Dragon,Y,Attack,knowledge
+snes,Battletoads in Battlemaniacs,A,Run,knowledge
+snes,Battletoads in Battlemaniacs,B,Jump,knowledge
+snes,Battletoads in Battlemaniacs,Y,Attack,knowledge
+snes,Biker Mice from Mars,A,Nitro,knowledge
+snes,Biker Mice from Mars,B,Accelerate,knowledge
+snes,Biker Mice from Mars,Y,Fire,knowledge
+snes,BioMetal (USA),A,Bomb,knowledge
+snes,BioMetal (USA),B,GAM,knowledge
+snes,BioMetal (USA),Y,Fire,knowledge
+snes,Blackthorne,A,Use item,knowledge
+snes,Blackthorne,B,Action,knowledge
+snes,Blackthorne,X,Item,knowledge
+snes,Blackthorne,Y,Shoot,knowledge
+snes,"Blues Brothers, The",B,Jump,knowledge
+snes,"Blues Brothers, The",Y,Throw,knowledge
+snes,Breath of Fire,A,Confirm / Talk,knowledge
+snes,Breath of Fire,B,Cancel / Run,knowledge
+snes,Breath of Fire,X,Menu,knowledge
+snes,Breath of Fire II,A,Confirm / Talk,knowledge
+snes,Breath of Fire II,B,Cancel / Run,knowledge
+snes,Breath of Fire II,X,Menu,knowledge
+snes,Breath of Fire II,Y,Search,knowledge
+snes,Castlevania - Dracula X,A,Sub-weapon,knowledge
+snes,Castlevania - Dracula X,B,Jump,knowledge
+snes,Castlevania - Dracula X,X,Item crash,knowledge
+snes,Castlevania - Dracula X,Y,Whip,knowledge
+snes,Choplifter III,A,Missile,knowledge
+snes,Choplifter III,B,Turn,knowledge
+snes,Choplifter III,Y,Fire,knowledge
+snes,Chrono Trigger,A,Confirm / Talk,knowledge
+snes,Chrono Trigger,B,Cancel / Dash,knowledge
+snes,Chrono Trigger,X,Menu,knowledge
+snes,Chrono Trigger,Y,Battle menu,knowledge
+snes,Clay Fighter - Tournament Edition,A,Medium kick,knowledge
+snes,Clay Fighter - Tournament Edition,B,Light kick,knowledge
+snes,Clay Fighter - Tournament Edition,L,Hard punch,knowledge
+snes,Clay Fighter - Tournament Edition,R,Hard kick,knowledge
+snes,Clay Fighter - Tournament Edition,X,Medium punch,knowledge
+snes,Clay Fighter - Tournament Edition,Y,Light punch,knowledge
+snes,Clay Fighter 2 - Judgment Clay,A,Medium kick,knowledge
+snes,Clay Fighter 2 - Judgment Clay,B,Light kick,knowledge
+snes,Clay Fighter 2 - Judgment Clay,L,Hard punch,knowledge
+snes,Clay Fighter 2 - Judgment Clay,R,Hard kick,knowledge
+snes,Clay Fighter 2 - Judgment Clay,X,Medium punch,knowledge
+snes,Clay Fighter 2 - Judgment Clay,Y,Light punch,knowledge
+snes,Contra III,A,Switch weapon,knowledge
+snes,Contra III,B,Jump,knowledge
+snes,Contra III,L,Spin,knowledge
+snes,Contra III,R,Lock aim,knowledge
+snes,Contra III,X,Bomb,knowledge
+snes,Contra III,Y,Fire,knowledge
+snes,Cooly Skunk (Japan) [T-En by Psyklax v1.1] [n],B,Jump,knowledge
+snes,Cooly Skunk (Japan) [T-En by Psyklax v1.1] [n],Y,Attack,knowledge
+snes,Cybernator,A,Dash,knowledge
+snes,Cybernator,B,Jump / Thrust,knowledge
+snes,Cybernator,L,Change weapon,knowledge
+snes,Cybernator,R,Change weapon,knowledge
+snes,Cybernator,X,Shield,knowledge
+snes,Cybernator,Y,Fire,knowledge
+snes,D-Force (USA),B,Bomb,knowledge
+snes,D-Force (USA),Y,Fire,knowledge
+snes,Death and Return of Superman,A,Kick,knowledge
+snes,Death and Return of Superman,B,Jump,knowledge
+snes,Death and Return of Superman,X,Special,knowledge
+snes,Death and Return of Superman,Y,Punch,knowledge
+snes,Demons Crest,A,Change crest,knowledge
+snes,Demons Crest,B,Jump / Fly,knowledge
+snes,Demons Crest,X,Item,knowledge
+snes,Demons Crest,Y,Fire,knowledge
+snes,Donkey Kong Country I,A,Switch Kong,knowledge
+snes,Donkey Kong Country I,B,Jump,knowledge
+snes,Donkey Kong Country I,X,Swap,knowledge
+snes,Donkey Kong Country I,Y,Roll / Run,knowledge
+snes,Donkey Kong Country II,A,Team up / Switch,knowledge
+snes,Donkey Kong Country II,B,Jump,knowledge
+snes,Donkey Kong Country II,Y,Roll / Run / Throw,knowledge
+snes,Donkey Kong Country III,A,Team up / Switch,knowledge
+snes,Donkey Kong Country III,B,Jump,knowledge
+snes,Donkey Kong Country III,Y,Roll / Run / Throw,knowledge
 snes,DonkeyKongClassic (Shiru),B,Jump,play-tested
 snes,DonkeyKongClassic (Shiru),note,Homebrew Donkey Kong - jump the barrels,play-tested
+snes,E.V.O,A,Kick,knowledge
+snes,E.V.O,B,Jump,knowledge
+snes,E.V.O,Y,Bite,knowledge
+snes,EarthBound,A,Talk / Confirm,knowledge
+snes,EarthBound,B,Cancel,knowledge
+snes,EarthBound,X,Map,knowledge
+snes,EarthBound,Y,Check,knowledge
+snes,F Zero,A,Boost,knowledge
+snes,F Zero,B,Accelerate,knowledge
+snes,F Zero,L,Lean left,knowledge
+snes,F Zero,R,Lean right,knowledge
+snes,F Zero,Y,Brake,knowledge
+snes,Final Fantasy II,A,Confirm / Talk,knowledge
+snes,Final Fantasy II,B,Cancel / Run,knowledge
+snes,Final Fantasy II,X,Menu,knowledge
+snes,Final Fantasy III,A,Confirm / Talk,knowledge
+snes,Final Fantasy III,B,Cancel / Run,knowledge
+snes,Final Fantasy III,X,Menu,knowledge
+snes,Final Fight II,A,Special,knowledge
+snes,Final Fight II,B,Jump,knowledge
+snes,Final Fight II,Y,Attack,knowledge
+snes,Final Fight III,A,Super,knowledge
+snes,Final Fight III,B,Jump,knowledge
+snes,Final Fight III,X,Dash,knowledge
+snes,Final Fight III,Y,Attack,knowledge
+snes,Firemen,A,Low spray,knowledge
+snes,Firemen,B,Jump,knowledge
+snes,Firemen,Y,Spray,knowledge
+snes,Firepower 2000 (USA),B,Bomb,knowledge
+snes,Firepower 2000 (USA),Y,Fire,knowledge
+snes,First Samurai,A,Magic,knowledge
+snes,First Samurai,B,Jump,knowledge
+snes,First Samurai,Y,Attack,knowledge
+snes,Ghoul Patrol,A,Weapon swap,knowledge
+snes,Ghoul Patrol,B,Jump,knowledge
+snes,Ghoul Patrol,Y,Fire,knowledge
+snes,Gods_SNES,A,Use,knowledge
+snes,Gods_SNES,B,Jump,knowledge
+snes,Gods_SNES,Y,Fire,knowledge
+snes,Goof Troop,A,Switch item,knowledge
+snes,Goof Troop,B,Use item,knowledge
+snes,Goof Troop,Y,Grab / Throw,knowledge
+snes,Hagane,A,Throw,knowledge
+snes,Hagane,B,Jump,knowledge
+snes,Hagane,X,Bomb,knowledge
+snes,Hagane,Y,Sword,knowledge
+snes,Harvest Moon,A,Talk / Pick up,knowledge
+snes,Harvest Moon,B,Use tool,knowledge
+snes,Harvest Moon,X,Menu,knowledge
+snes,Harvest Moon,Y,Switch tool,knowledge
+snes,Illusion of Gaia,A,Talk,knowledge
+snes,Illusion of Gaia,B,Dash,knowledge
+snes,Illusion of Gaia,X,Menu,knowledge
+snes,Illusion of Gaia,Y,Attack,knowledge
+snes,Imperium (USA),A,Speed,knowledge
+snes,Imperium (USA),B,Bomb,knowledge
+snes,Imperium (USA),Y,Fire,knowledge
+snes,International Superstar Soccer Deluxe,A,Lob,knowledge
+snes,International Superstar Soccer Deluxe,B,Pass,knowledge
+snes,International Superstar Soccer Deluxe,X,Through ball,knowledge
+snes,International Superstar Soccer Deluxe,Y,Shoot,knowledge
+snes,Jim Power - The Lost Dimension in 3D,A,Smart bomb,knowledge
+snes,Jim Power - The Lost Dimension in 3D,B,Jump,knowledge
+snes,Jim Power - The Lost Dimension in 3D,Y,Fire,knowledge
+snes,Joe & Mac 2 - Lost in the Tropics,B,Jump,knowledge
+snes,Joe & Mac 2 - Lost in the Tropics,Y,Attack,knowledge
+snes,Jurassic Park I,A,Weapon,knowledge
+snes,Jurassic Park I,B,Use,knowledge
+snes,Jurassic Park I,Y,Fire,knowledge
+snes,Ken Griffey Jr.'s Winning Run,A,Bunt,knowledge
+snes,Ken Griffey Jr.'s Winning Run,B,Swing / Throw,knowledge
+snes,Ken Griffey Jr.'s Winning Run,Y,Dive,knowledge
+snes,Kirby Super Star,A,Helper,knowledge
+snes,Kirby Super Star,B,Jump,knowledge
+snes,Kirby Super Star,X,Drop power,knowledge
+snes,Kirby Super Star,Y,Inhale / Power,knowledge
+snes,Kirby's Avalanche (USA),A,Rotate,knowledge
+snes,Kirby's Avalanche (USA),B,Rotate,knowledge
+snes,Kirby's Dream Course (USA),A,Shot,knowledge
+snes,Kirby's Dream Course (USA),B,Cancel,knowledge
+snes,Kirby's Dream Course (USA),Y,Ability,knowledge
+snes,Kirby's Dream Land 3,A,Spit / Drop,knowledge
+snes,Kirby's Dream Land 3,B,Jump,knowledge
+snes,Kirby's Dream Land 3,Y,Inhale,knowledge
+snes,Legend of Zelda Link to the Past,A,Action / Dash,knowledge
+snes,Legend of Zelda Link to the Past,B,Sword,knowledge
+snes,Legend of Zelda Link to the Past,R,Pick up,knowledge
+snes,Legend of Zelda Link to the Past,X,Map,knowledge
+snes,Legend of Zelda Link to the Past,Y,Item,knowledge
+snes,Legend of the Mystical Ninja,A,Throw coin,knowledge
+snes,Legend of the Mystical Ninja,B,Jump,knowledge
+snes,Legend of the Mystical Ninja,Y,Attack,knowledge
+snes,"Lion King, The",A,Pounce,knowledge
+snes,"Lion King, The",B,Jump,knowledge
+snes,"Lion King, The",Y,Roar,knowledge
+snes,Lost Vikings I,A,Use item,knowledge
+snes,Lost Vikings I,B,Ability 2,knowledge
+snes,Lost Vikings I,L,Switch viking,knowledge
+snes,Lost Vikings I,R,Switch viking,knowledge
+snes,Lost Vikings I,X,Inventory,knowledge
+snes,Lost Vikings I,Y,Ability,knowledge
+snes,Lost Vikings II,A,Use item,knowledge
+snes,Lost Vikings II,B,Ability 2,knowledge
+snes,Lost Vikings II,L,Switch viking,knowledge
+snes,Lost Vikings II,R,Switch viking,knowledge
+snes,Lost Vikings II,X,Inventory,knowledge
+snes,Lost Vikings II,Y,Ability,knowledge
+snes,Magical Quest,A,Costume power,knowledge
+snes,Magical Quest,B,Jump,knowledge
+snes,Magical Quest,Y,Grab / Throw,knowledge
+snes,Maui Mallard in Cold Shadow,A,Ninja,knowledge
+snes,Maui Mallard in Cold Shadow,B,Jump,knowledge
+snes,Maui Mallard in Cold Shadow,Y,Fire,knowledge
+snes,Mega Man 7,A,Dash / Rush,knowledge
+snes,Mega Man 7,B,Jump,knowledge
+snes,Mega Man 7,L,Weapon prev,knowledge
+snes,Mega Man 7,R,Weapon next,knowledge
+snes,Mega Man 7,X,Weapon menu,knowledge
+snes,Mega Man 7,Y,Fire,knowledge
+snes,Mega Man Soccer,A,Special,knowledge
+snes,Mega Man Soccer,B,Pass,knowledge
+snes,Mega Man Soccer,Y,Shoot,knowledge
+snes,Mega Man X1,A,Dash,knowledge
+snes,Mega Man X1,B,Jump,knowledge
+snes,Mega Man X1,L,Weapon prev,knowledge
+snes,Mega Man X1,R,Weapon next,knowledge
+snes,Mega Man X1,Y,Fire,knowledge
+snes,Mega Man X2,A,Dash,knowledge
+snes,Mega Man X2,B,Jump,knowledge
+snes,Mega Man X2,L,Weapon prev,knowledge
+snes,Mega Man X2,R,Weapon next,knowledge
+snes,Mega Man X2,X,Giga attack,knowledge
+snes,Mega Man X2,Y,Fire,knowledge
+snes,Mega Man X3,A,Dash,knowledge
+snes,Mega Man X3,B,Jump,knowledge
+snes,Mega Man X3,L,Weapon prev,knowledge
+snes,Mega Man X3,R,Weapon next,knowledge
+snes,Mega Man X3,X,Special,knowledge
+snes,Mega Man X3,Y,Fire,knowledge
+snes,Metal Marines,A,Confirm,knowledge
+snes,Metal Marines,B,Cancel,knowledge
+snes,Metal Warriors,A,Shield,knowledge
+snes,Metal Warriors,B,Jump / Thrust,knowledge
+snes,Metal Warriors,X,Special,knowledge
+snes,Metal Warriors,Y,Fire,knowledge
+snes,Mickey no Tokyo Disneyland Daibouken (Japan),B,Jump,knowledge
+snes,Mickey no Tokyo Disneyland Daibouken (Japan),Y,Inflate,knowledge
+snes,New_Super_Mario_Land,B,Jump,knowledge
+snes,New_Super_Mario_Land,Y,Run / Fire,knowledge
+snes,Ninja Gaiden Trilogy,A,Jump,knowledge
+snes,Ninja Gaiden Trilogy,B,Slash,knowledge
+snes,Ninja Gaiden Trilogy,Y,Ninpo,knowledge
+snes,Ninja Warriors,A,Special,knowledge
+snes,Ninja Warriors,B,Defend,knowledge
+snes,Ninja Warriors,Y,Attack,knowledge
+snes,Nosferatu,A,Defend,knowledge
+snes,Nosferatu,B,Jump,knowledge
+snes,Nosferatu,Y,Attack,knowledge
+snes,Ogre Battle - The March of the Black Queen,A,Confirm,knowledge
+snes,Ogre Battle - The March of the Black Queen,B,Cancel,knowledge
+snes,Ogre Battle - The March of the Black Queen,X,Menu,knowledge
+snes,Operation Logic Bomb,B,Change weapon,knowledge
+snes,Operation Logic Bomb,Y,Fire,knowledge
+snes,Phalanx - The Enforce Fighter A-144 (USA),A,Change weapon,knowledge
+snes,Phalanx - The Enforce Fighter A-144 (USA),B,Speed,knowledge
+snes,Phalanx - The Enforce Fighter A-144 (USA),Y,Fire,knowledge
+snes,Pilotwings,A,Action,knowledge
+snes,Pilotwings,B,Thrust,knowledge
+snes,Pilotwings,Y,Brake,knowledge
+snes,Pinball Dream ,A,Launch,knowledge
+snes,Pinball Dream ,L,Left flipper,knowledge
+snes,Pinball Dream ,R,Right flipper,knowledge
+snes,Pinball Fantasies,A,Launch,knowledge
+snes,Pinball Fantasies,L,Left flipper,knowledge
+snes,Pinball Fantasies,R,Right flipper,knowledge
+snes,Pocky Rocky I,A,Slide,knowledge
+snes,Pocky Rocky I,B,Swing,knowledge
+snes,Pocky Rocky I,Y,Throw,knowledge
+snes,Pocky Rocky II,A,Slide,knowledge
+snes,Pocky Rocky II,B,Swing,knowledge
+snes,Pocky Rocky II,X,Partner,knowledge
+snes,Pocky Rocky II,Y,Throw,knowledge
+snes,Pop'n TwinBee,A,Punch,knowledge
+snes,Pop'n TwinBee,B,Bomb,knowledge
+snes,Pop'n TwinBee,Y,Fire,knowledge
+snes,Prince of Persia,B,Jump,knowledge
+snes,Prince of Persia,Y,Action / Sword,knowledge
+snes,R-Type III,A,Speed,knowledge
+snes,R-Type III,B,Force,knowledge
+snes,R-Type III,Y,Fire (hold = charge),knowledge
+snes,Rendering Ranger R2,A,Change weapon,knowledge
+snes,Rendering Ranger R2,B,Jump,knowledge
+snes,Rendering Ranger R2,Y,Fire,knowledge
+snes,Rock n Roll Racing,A,Nitro,knowledge
+snes,Rock n Roll Racing,B,Accelerate,knowledge
+snes,Rock n Roll Racing,X,Drop mine,knowledge
+snes,Rock n Roll Racing,Y,Fire,knowledge
+snes,Rockman & Forte (Japan) [T-En by Aeon Genesis v1.00],A,Dash,knowledge
+snes,Rockman & Forte (Japan) [T-En by Aeon Genesis v1.00],B,Jump,knowledge
+snes,Rockman & Forte (Japan) [T-En by Aeon Genesis v1.00],L,Weapon prev,knowledge
+snes,Rockman & Forte (Japan) [T-En by Aeon Genesis v1.00],R,Weapon next,knowledge
+snes,Rockman & Forte (Japan) [T-En by Aeon Genesis v1.00],Y,Fire,knowledge
+snes,Secret of Evermore,A,Confirm,knowledge
+snes,Secret of Evermore,B,Attack,knowledge
+snes,Secret of Evermore,X,Menu,knowledge
+snes,Secret of Evermore,Y,Dash,knowledge
+snes,Secret of Mana,A,Confirm,knowledge
+snes,Secret of Mana,B,Attack,knowledge
+snes,Secret of Mana,X,Menu,knowledge
+snes,Secret of Mana,Y,Dash,knowledge
+snes,Shadowrun,A,Talk / Confirm,knowledge
+snes,Shadowrun,B,Cancel,knowledge
+snes,Shadowrun,Y,Fire,knowledge
+snes,Skyblazer,A,Magic,knowledge
+snes,Skyblazer,B,Jump,knowledge
+snes,Skyblazer,Y,Attack,knowledge
+snes,Soul Blazer (USA),A,Talk,knowledge
+snes,Soul Blazer (USA),B,Magic,knowledge
+snes,Soul Blazer (USA),Y,Attack,knowledge
+snes,Space Megaforce (USA),A,Rotate shot,knowledge
+snes,Space Megaforce (USA),B,Change speed,knowledge
+snes,Space Megaforce (USA),Y,Fire,knowledge
+snes,Sparkster,A,Rocket,knowledge
+snes,Sparkster,B,Jump,knowledge
+snes,Sparkster,Y,Attack,knowledge
+snes,Spider-Man & Venom - Maximum Carnage,A,Kick,knowledge
+snes,Spider-Man & Venom - Maximum Carnage,B,Jump,knowledge
+snes,Spider-Man & Venom - Maximum Carnage,X,Web,knowledge
+snes,Spider-Man & Venom - Maximum Carnage,Y,Punch,knowledge
+snes,Spindizzy Worlds,A,Brake,knowledge
+snes,Spindizzy Worlds,B,Accelerate,knowledge
+snes,Star Fox,A,Bomb,knowledge
+snes,Star Fox,B,Boost,knowledge
+snes,Star Fox,X,Brake,knowledge
+snes,Star Fox,Y,Fire,knowledge
+snes,Star Fox 2 (USA),A,Bomb,knowledge
+snes,Star Fox 2 (USA),B,Boost,knowledge
+snes,Star Fox 2 (USA),X,Transform,knowledge
+snes,Star Fox 2 (USA),Y,Fire,knowledge
+snes,Street Fighter II Turbo SNES,A,Forward kick,knowledge
+snes,Street Fighter II Turbo SNES,B,Short kick,knowledge
+snes,Street Fighter II Turbo SNES,L,Fierce punch,knowledge
+snes,Street Fighter II Turbo SNES,R,Roundhouse kick,knowledge
+snes,Street Fighter II Turbo SNES,X,Strong punch,knowledge
+snes,Street Fighter II Turbo SNES,Y,Jab punch,knowledge
+snes,Stunt Race FX,A,Boost,knowledge
+snes,Stunt Race FX,B,Accelerate,knowledge
+snes,Stunt Race FX,X,View,knowledge
+snes,Stunt Race FX,Y,Brake,knowledge
+snes,Super Adventure Island (USA),B,Jump,knowledge
+snes,Super Adventure Island (USA),Y,Attack,knowledge
+snes,Super Adventure Island II (USA),B,Jump,knowledge
+snes,Super Adventure Island II (USA),Y,Attack,knowledge
+snes,"Super Aquatic Games Starring the Aquabats, The (USA)",A,Action,knowledge
+snes,"Super Aquatic Games Starring the Aquabats, The (USA)",B,Action,knowledge
+snes,Super Bases Loaded (USA),A,Bunt,knowledge
+snes,Super Bases Loaded (USA),B,Swing / Throw,knowledge
+snes,Super Bases Loaded 3 - License to Steal (USA),A,Bunt,knowledge
+snes,Super Bases Loaded 3 - License to Steal (USA),B,Swing / Throw,knowledge
+snes,Super Bases Loaded II (USA),A,Bunt,knowledge
+snes,Super Bases Loaded II (USA),B,Swing / Throw,knowledge
+snes,Super Bomberman 2,A,Detonate,knowledge
+snes,Super Bomberman 2,B,Bomb,knowledge
+snes,Super Bomberman 2,Y,Bomb,knowledge
+snes,Super Bomberman V,A,Detonate,knowledge
+snes,Super Bomberman V,B,Bomb,knowledge
+snes,Super Bomberman V,Y,Bomb,knowledge
+snes,Super Bonk,B,Jump,knowledge
+snes,Super Bonk,Y,Head attack,knowledge
+snes,Super Castlevania IV,A,Sub-weapon,knowledge
+snes,Super Castlevania IV,B,Jump,knowledge
+snes,Super Castlevania IV,R,Sub-weapon,knowledge
+snes,Super Castlevania IV,Y,Whip,knowledge
+snes,Super Double Dragon,A,Kick,knowledge
+snes,Super Double Dragon,B,Jump,knowledge
+snes,Super Double Dragon,X,Guard,knowledge
+snes,Super Double Dragon,Y,Punch,knowledge
+snes,Super Ghouls n Ghosts,A,Magic,knowledge
+snes,Super Ghouls n Ghosts,B,Jump,knowledge
+snes,Super Ghouls n Ghosts,Y,Fire,knowledge
+snes,Super Godzilla (USA),B,Run,knowledge
+snes,Super Godzilla (USA),Y,Attack,knowledge
+snes,Super James Pond,B,Jump,knowledge
+snes,Super James Pond,Y,Stretch,knowledge
+snes,Super Mario All Stars,B,Jump,knowledge
+snes,Super Mario All Stars,Y,Run / Fire,knowledge
+snes,Super Mario Kart,A,Item,knowledge
+snes,Super Mario Kart,B,Accelerate,knowledge
+snes,Super Mario Kart,L,Item,knowledge
+snes,Super Mario Kart,R,Hop / Drift,knowledge
+snes,Super Mario Kart,Y,Brake,knowledge
+snes,Super Mario RPG,A,Confirm / Attack,knowledge
+snes,Super Mario RPG,B,Jump / Cancel,knowledge
+snes,Super Mario RPG,X,Menu,knowledge
+snes,Super Mario RPG,Y,Special,knowledge
+snes,Super Mario World 1,A,Spin jump,knowledge
+snes,Super Mario World 1,B,Jump,knowledge
+snes,Super Mario World 1,X,Run / Fire,knowledge
+snes,Super Mario World 1,Y,Run / Fire,knowledge
+snes,Super Mario World 2,A,Throw egg,knowledge
+snes,Super Mario World 2,B,Jump,knowledge
+snes,Super Mario World 2,Y,Eat,knowledge
+snes,Super Metroid,A,Jump,knowledge
+snes,Super Metroid,B,Dash,knowledge
+snes,Super Metroid,L,Aim down,knowledge
+snes,Super Metroid,R,Aim up,knowledge
+snes,Super Metroid,X,Fire,knowledge
+snes,Super Metroid,Y,Cancel,knowledge
+snes,Super Ninja-kun (Japan),B,Jump,knowledge
+snes,Super Ninja-kun (Japan),Y,Attack,knowledge
+snes,Super Off Road (USA),A,Nitro,knowledge
+snes,Super Off Road (USA),B,Accelerate,knowledge
+snes,Super Pinball - Behind the Mask (USA) (Rev 1),A,Launch,knowledge
+snes,Super Pinball - Behind the Mask (USA) (Rev 1),L,Left flipper,knowledge
+snes,Super Pinball - Behind the Mask (USA) (Rev 1),R,Right flipper,knowledge
+snes,Super Punch-Out!!,A,Right body,knowledge
+snes,Super Punch-Out!!,B,Left body,knowledge
+snes,Super Punch-Out!!,R,Special,knowledge
+snes,Super Punch-Out!!,X,Right face,knowledge
+snes,Super Punch-Out!!,Y,Left face,knowledge
+snes,Super Putty,A,Punch,knowledge
+snes,Super Putty,B,Jump,knowledge
+snes,Super Putty,Y,Absorb,knowledge
+snes,Super R Type,B,Fire,knowledge
+snes,Super R Type,Y,Fire,knowledge
+snes,Super Star Wars,A,Lightsaber,knowledge
+snes,Super Star Wars,B,Jump,knowledge
+snes,Super Star Wars,Y,Fire,knowledge
+snes,Super Star Wars II,A,Lightsaber,knowledge
+snes,Super Star Wars II,B,Jump,knowledge
+snes,Super Star Wars II,X,Force,knowledge
+snes,Super Star Wars II,Y,Fire,knowledge
+snes,Super Star Wars III,A,Lightsaber,knowledge
+snes,Super Star Wars III,B,Jump,knowledge
+snes,Super Star Wars III,X,Force,knowledge
+snes,Super Star Wars III,Y,Fire,knowledge
+snes,Super Tennis,A,Lob,knowledge
+snes,Super Tennis,B,Topspin,knowledge
+snes,Super Tennis,Y,Slice,knowledge
+snes,Super Turrican I,A,Smart bomb,knowledge
+snes,Super Turrican I,B,Jump,knowledge
+snes,Super Turrican I,Y,Fire,knowledge
+snes,Super Turrican II,A,Grapple,knowledge
+snes,Super Turrican II,B,Jump,knowledge
+snes,Super Turrican II,Y,Fire,knowledge
+snes,Teenage Mutant Ninja Turtles IV,A,Special,knowledge
+snes,Teenage Mutant Ninja Turtles IV,B,Jump,knowledge
+snes,Teenage Mutant Ninja Turtles IV,Y,Attack,knowledge
+snes,Terranigma,A,Talk / Dash,knowledge
+snes,Terranigma,B,Jump,knowledge
+snes,Terranigma,X,Menu,knowledge
+snes,Terranigma,Y,Attack,knowledge
+snes,Tetris 2,A,Rotate,knowledge
+snes,Tetris 2,B,Rotate,knowledge
+snes,Tetris Attack,A,Swap,knowledge
+snes,Tetris Attack,B,Swap,knowledge
+snes,Tetris Attack,L,Raise stack,knowledge
+snes,Tetris Attack,R,Raise stack,knowledge
+snes,Tetris and Dr. Mario,A,Rotate,knowledge
+snes,Tetris and Dr. Mario,B,Rotate,knowledge
+snes,Tiny Toon Adventures,A,Helper,knowledge
+snes,Tiny Toon Adventures,B,Jump,knowledge
+snes,Tiny Toon Adventures,Y,Dash,knowledge
+snes,Top Gear,A,Nitro,knowledge
+snes,Top Gear,B,Accelerate,knowledge
+snes,Top Gear,Y,Brake,knowledge
+snes,Top Gear 2,A,Nitro,knowledge
+snes,Top Gear 2,B,Accelerate,knowledge
+snes,Top Gear 2,Y,Brake,knowledge
+snes,Top Gear 3000,A,Nitro,knowledge
+snes,Top Gear 3000,B,Accelerate,knowledge
+snes,Top Gear 3000,Y,Brake,knowledge
+snes,Trials of Mana (World),A,Confirm,knowledge
+snes,Trials of Mana (World),B,Attack,knowledge
+snes,Trials of Mana (World),X,Menu,knowledge
+snes,Trials of Mana (World),Y,Dash,knowledge
+snes,U.N. Squadron snes,B,Special weapon,knowledge
+snes,U.N. Squadron snes,Y,Fire,knowledge
+snes,Uniracers,A,Jump,knowledge
+snes,Uniracers,B,Accelerate,knowledge
+snes,Uniracers,Y,Trick,knowledge
+snes,Vortex,A,Boost,knowledge
+snes,Vortex,B,Transform,knowledge
+snes,Vortex,Y,Fire,knowledge
+snes,Wario's Woods,A,Lift,knowledge
+snes,Wario's Woods,B,Kick,knowledge
+snes,Wario's Woods,Y,Grab,knowledge
+snes,Wild Guns,A,Lasso,knowledge
+snes,Wild Guns,B,Jump,knowledge
+snes,Wild Guns,X,Bomb,knowledge
+snes,Wild Guns,Y,Fire,knowledge
+snes,Yoshi's Cookie (USA),A,Shift row,knowledge
+snes,Yoshi's Cookie (USA),B,Shift row,knowledge
+snes,Zombies Ate My Neighbors,A,Weapon swap,knowledge
+snes,Zombies Ate My Neighbors,B,Item,knowledge
+snes,Zombies Ate My Neighbors,X,Item swap,knowledge
+snes,Zombies Ate My Neighbors,Y,Fire,knowledge
 superbroswar,smw,B,Jump,knowledge
 superbroswar,smw,Y,Power-up,knowledge

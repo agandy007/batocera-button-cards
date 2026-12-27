@@ -4,6 +4,8 @@ Accepts EmulationStation event args in any order: finds a ROM path under /userda
 so it works from collections (All Games, Favorites) too. Newest request always wins (sequence check)."""
 import fcntl, json, os, re, socket, sys, time
 CARDS = "/userdata/system/cardview/cards"
+if os.path.exists("/var/run/cardview.xauth") and os.path.getsize("/var/run/cardview.xauth"):
+    os.environ["XAUTHORITY"] = "/var/run/cardview.xauth"   # hostname-proof cookie made by the service
 SOCK = "/var/run/cardview.sock"
 SEQ = "/var/run/cardview.seq"
 args = sys.argv[1:]
@@ -52,7 +54,22 @@ for c in want:
     if c and os.path.exists(c):
         cand = c
         break
-OUTPUT = "HDMI-2"  # second screen used for the cards
+def card_output():
+    """Second screen used for the cards: batocera.conf cardview.output, else panel.json screen.output, else HDMI-2."""
+    import subprocess
+    try:
+        v = subprocess.run(["batocera-settings-get", "cardview.output"], capture_output=True, text=True, timeout=3).stdout.strip()
+        if v:
+            return v
+    except Exception:
+        pass
+    try:
+        return json.load(open(os.path.join(os.path.dirname(CARDS), "panel.json")))["screen"]["output"]
+    except Exception:
+        return "HDMI-2"
+
+
+OUTPUT = card_output()
 
 
 def screen_state():

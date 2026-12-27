@@ -20,10 +20,13 @@ from PIL import Image, ImageDraw, ImageFont
 
 BASE = os.environ.get("CARDVIEW_BASE", "/userdata/system/cardview")
 ES_INPUT = "/userdata/system/configs/emulationstation/es_input.cfg"
+if not os.path.exists(ES_INPUT):   # fresh install: ES uses its built-in copy until the user remaps a controller
+    ES_INPUT = "/usr/share/emulationstation/es_input.cfg"
 RA_CFG = "/userdata/system/configs/retroarch/retroarchcustom.cfg"
 BATO_CONF = "/userdata/system/batocera.conf"
 DEFAULTS = ["/usr/share/batocera/configgen/configgen-defaults.yml", "/usr/share/batocera/configgen/configgen-defaults-arch.yml"]
 EVMAPY = "/usr/share/evmapy"
+ES_SYSTEMS = "/usr/share/emulationstation/es_systems.cfg"
 FONT_B = "/usr/share/fonts/dejavu/DejaVuSans-Bold.ttf"
 FONT_C = "/usr/share/fonts/dejavu/DejaVuSansCondensed-Bold.ttf"
 BG, PANEL, DIM, DIMRING, YELLOW, CYAN, GREY = (11, 11, 16), (22, 22, 31), (30, 30, 38), (48, 48, 58), (255, 210, 63), (127, 224, 255), (170, 170, 170)
@@ -122,6 +125,12 @@ def system_cores():
             for k, v in (yaml.safe_load(open(p)) or {}).items():
                 if isinstance(v, dict):
                     res.setdefault(k, {}).update({x: v[x] for x in ("emulator", "core") if v.get(x)})
+    if not res and os.path.exists(ES_SYSTEMS):   # v39+: no configgen-defaults.yml; the menu's system list marks the defaults
+        for sy in ET.parse(ES_SYSTEMS).getroot().findall("system"):
+            for em in sy.iter("emulator"):
+                core = next((c.text for c in em.iter("core") if c.get("default") == "true"), None)
+                if core:
+                    res.setdefault(sy.findtext("name"), {}).update({"emulator": em.get("name"), "core": core})
     if os.path.exists(BATO_CONF):
         for line in open(BATO_CONF, errors="replace"):
             m = re.match(r"^([a-z0-9_]+)\.(emulator|core)=(.+)$", line.strip())
@@ -131,8 +140,11 @@ def system_cores():
 
 
 def evmapy_hotkeys(system, es_pos, targets):
-    """Hotkey combos from /usr/share/evmapy/<system>.keys -> [(position or name, label)], or None if no file."""
+    """Hotkey combos from /usr/share/evmapy/<system>.keys -> [(position or name, label)], or None if no file.
+    Batocera v39+ (hotkeygen) keeps the shared combos in hotkeys.keys: used when a system has no file of its own."""
     p = f"{EVMAPY}/{system}.keys"
+    if not os.path.exists(p):
+        p = f"{EVMAPY}/hotkeys.keys"
     if not os.path.exists(p):
         return None
     items = []
@@ -196,20 +208,46 @@ def header(d, W, s, title, meta=""):
 
 
 def panel(d, pnl, x0, x1, top, s, labels, faces, above_names, r_max=33, label_size=19):
-    """Draw the control panel. labels/faces: position -> text."""
+    """Draw the control panel. labels/faces: position -> text.
+    Extra buttons (pnl["above"]) go above the rows by default; panel.json "extra_places" can put one on the
+    "side" or the "front" (drawn as a tagged row under the buttons), and "extra_tags" names its physical spot."""
     rows = pnl["rows"]
     cols = max(len(r) for r in rows)
     colw = (x1 - x0) / cols
     centers = [x0 + colw * (i + 0.5) for i in range(cols)]
+    places, tags = pnl.get("extra_places", {}), pnl.get("extra_tags", {})
+    extras = list(zip(pnl.get("above", []), above_names))
+    top_x = [(pos, nm) for pos, nm in extras if places.get(pos, "above") == "above"]
+    low_x = [(pos, nm) for pos, nm in extras if places.get(pos, "above") != "above"]
     r = int(min(r_max * s, colw * 0.21))
+
+    def pills(items, y, w, h, tagged):
+        if not items:
+            return
+        if len(items) == 2 and not tagged:
+            xs = [centers[0] + colw * 0.5, centers[-1] - colw * 0.5] if cols >= 2 else centers
+        else:
+            step = (x1 - x0) / len(items)
+            xs = [x0 + step * (i + 0.5) for i in range(len(items))]
+        for x, (pos, name) in zip(xs, items):
+            if tagged:
+                tag = tags.get(pos, pos.replace("above-", "").upper())
+                d.text((x, y), tag, font=fit(d, tag, FONT_C, 12 * s, w), fill=(150, 160, 175), anchor="ma")
+                yy = y + 15 * s
+            else:
+                yy = y
+            if not name and not tagged:
+                continue
+            on = bool(name)
+            d.rounded_rectangle([x - w / 2, yy, x + w / 2, yy + h], radius=h / 2, fill=(58, 58, 70) if on else (30, 30, 36),
+                                outline=(120, 120, 130) if on else (60, 60, 68), width=max(1, int(2 * s)))
+            if on:
+                d.text((x, yy + h / 2), name, font=fit(d, name, FONT_B, 15 * s, w - 10 * s), fill="white", anchor="mm")
+
     pill_w, pill_h = 112 * s, 30 * s
-    ax = [centers[0] + colw * 0.5, centers[-1] - colw * 0.5] if cols >= 2 else centers
-    for x, name in zip(ax, above_names):
-        if not name:
-            continue
-        d.rounded_rectangle([x - pill_w / 2, top, x + pill_w / 2, top + pill_h], radius=pill_h / 2, fill=(58, 58, 70), outline=(120, 120, 130), width=max(1, int(2 * s)))
-        d.text((x, top + pill_h / 2), name, font=fit(d, name, FONT_B, 15 * s, pill_w - 10 * s), fill="white", anchor="mm")
-    y = top + pill_h + 10 * s + r
+    pills(top_x, top, pill_w, pill_h, False)
+    y = top + (pill_h + 10 * s if top_x else 0) + r
+    label_gap = 8 * s + 2 * label_size * s * 1.08 + 4 * s   # room for two label lines under each button
     for row in rows:
         for i, pos in enumerate(row):
             used = pos in labels
@@ -218,7 +256,8 @@ def panel(d, pnl, x0, x1, top, s, labels, faces, above_names, r_max=33, label_si
                 for li, line in enumerate(textwrap.wrap(labels[pos], width=16)[:2]):
                     d.text((centers[i], y + r + 8 * s + li * label_size * s * 1.08), line,
                            font=fit(d, line, FONT_C, label_size * s, colw - 10 * s, 10), fill="white", anchor="ma")
-        y += r * 2 + 40 * s
+        y += r * 2 + max(40 * s, label_gap)
+    pills(low_x, y - r - 4 * s, min(150 * s, (x1 - x0) / max(1, len(low_x)) - 10 * s), pill_h, True)
 
 
 def strip(d, pnl, W, s, y, title, items):
@@ -260,7 +299,8 @@ def game_card(ctx, g):
     img = Image.new("RGB", (W, H), BG); d = ImageDraw.Draw(img)
     meta = "  ·  ".join(x for x in [g["year"], (g["players"] + "P") if g["players"] else ""] if x)
     hh = header(d, W, s, g["title"], meta)
-    above = [g["faces"].get(p, "") for p in ctx["panel"]["above"]]
+    # extra buttons: show a numbered game button only if this game uses it; COIN/START etc. always
+    above = [(f if (p in g["labels"] or not f.isdigit()) else "") for p in ctx["panel"]["above"] for f in [g["faces"].get(p, "")]]
     panel(d, ctx["panel"], 20 * s, W - 20 * s, hh + 12 * s, s, g["labels"], g["faces"], above)
     if g["hotkeys"]:
         # small buttons have no colour dot: show their name (START, COIN...) instead of the position id
@@ -336,6 +376,20 @@ def load_gamelist(system):
             if not rom or g.findtext("hidden") == "true" or not os.path.exists(os.path.join(f"/userdata/roms/{system}", path)):
                 continue
             out[rom] = {k: g.findtext(k) for k in ("name", "players", "releasedate", "image")}
+    # ROM files the gamelist doesn't list (no gamelist yet, e.g. the menu never shut down cleanly)
+    folder = f"/userdata/roms/{system}"
+    mame = {}
+    if system in ("mame", "fbneo", "neogeo") and os.path.exists(f"{BASE}/mame2003plus-controls.json"):
+        mame = json.load(open(f"{BASE}/mame2003plus-controls.json"))
+    skip_ext = {".xml", ".txt", ".cfg", ".png", ".jpg", ".jpeg", ".mp4", ".pdf", ".md", ".keys", ".srm", ".state", ".sav", ".dat", ".ini"}
+    for f in sorted(os.listdir(folder)) if os.path.isdir(folder) else []:
+        rom, ext = os.path.splitext(f)
+        if rom in out or f.startswith((".", "_")) or ext.lower() in skip_ext or os.path.isdir(os.path.join(folder, f)):
+            continue
+        m = mame.get(rom, {})
+        img = next((f"./images/{rom}-image{e}" for e in (".png", ".jpg") if os.path.exists(f"{folder}/images/{rom}-image{e}")), "")
+        out[rom] = {"name": m.get("desc") or rom.replace("_", " "), "players": m.get("players") or "",
+                    "releasedate": m.get("year") or "", "image": img}
     return out
 
 
@@ -350,6 +404,7 @@ def main():
     pnl = json.load(open(f"{BASE}/panel.json"))
     prof = json.load(open(f"{BASE}/profiles.json"))
     db = json.load(open(f"{BASE}/gamedb.json"))
+    mctl = json.load(open(f"{BASE}/mame2003plus-controls.json")) if os.path.exists(f"{BASE}/mame2003plus-controls.json") else {}
     size = (pnl["screen"]["width"], pnl["screen"]["height"])
     pos_of = {code: pos for pos, code in pnl["codes"].items()}
     pal = ["#1e88e5", "#fdd835", "#f4f4f4", "#43a047", "#e53935", "#8e24aa", "#fb8c00", "#00acc1", "#6d4c41", "#d81b60"]
@@ -377,9 +432,13 @@ def main():
         v = ra.get(key, "")
         return pos_of.get(es_ids.get(int(v))) if v.lstrip("-").isdigit() else None
     ra_pad_pos = {pad: ra_pos(f"input_player1_{pad}_btn") for pad in PADS}
-    for pad, es_name in (("l", "pageup"), ("r", "pagedown")):   # RetroArch file not refreshed yet: same codes as the menu config
-        ra_pad_pos[pad] = ra_pad_pos[pad] or es_pos.get(es_name)
+    # RetroArch file missing (no game run yet) or not refreshed: Batocera writes the ES button of the same name
+    for pad, es_name in (("l", "pageup"), ("r", "pagedown"), ("a", "a"), ("b", "b"), ("x", "x"), ("y", "y"),
+                         ("start", "start"), ("select", "select")):
+        ra_pad_pos[pad] = ra_pad_pos.get(pad) or es_pos.get(es_name)
     ra_hot = [(p, label) for k, label in prof["retroarch_hotkeys"].items() if (p := ra_pos(f"input_{k}_btn"))]
+    if not ra_hot:   # v39+: RetroArch hotkeys come from hotkeygen's shared combos, not retroarchcustom.cfg
+        ra_hot = [(p, l) for p, l in (evmapy_hotkeys("_shared_", es_pos, prof["evmapy_targets"]) or []) if not isinstance(p, str) or "-" in p]
     swap = ra.get("menu_swap_ok_cancel_buttons") == "true"
     pause_note = "Pause menu: joystick = move, " + ", ".join(
         f"{p.replace('-', ' ')} = {t}" for p, t in [(ra_pad_pos.get("b"), "OK" if swap else "back"), (ra_pad_pos.get("a"), "back" if swap else "OK")] if p)
@@ -392,7 +451,10 @@ def main():
 
     cores = system_cores()
     ctx = {"panel": pnl, "size": size, "menu_labels": menu_labels, "menu_pos": menu_pos}
-    systems = [a.system] if a.system else sorted(os.path.basename(os.path.dirname(p)) for p in glob.glob("/userdata/roms/*/gamelist.xml"))
+    systems = [a.system] if a.system else sorted({os.path.basename(os.path.dirname(p)) for p in glob.glob("/userdata/roms/*/gamelist.xml")}
+                                                  | {os.path.basename(d.rstrip("/")) for d in glob.glob("/userdata/roms/*/") if any(
+                                                      not f.startswith((".", "_")) and os.path.isfile(os.path.join(d, f)) and not f.endswith((".txt", ".xml"))
+                                                      for f in os.listdir(d))})
     total, missing = 0, []
     for system in systems:
         if system in SKIP_SYSTEMS:
@@ -419,10 +481,14 @@ def main():
                         faces[p] = native
                         if e.get("labels", {}).get(native):
                             labels[p] = e["labels"][native]
-                for i in range(1, int(e.get("mame_buttons") or 0) + 1):   # arcade buttons nobody labelled yet
+                nbtn = int(e.get("mame_buttons") or 0) or max([int(c.get("buttons") or 0) for c in mctl.get(rom, {}).get("controls", [])] or [0])
+                for i in range(1, nbtn + 1):   # arcade buttons nobody labelled yet
                     p = next((pp for pp, nat in faces.items() if nat == str(i)), None)
                     if p and p not in labels:
                         labels[p] = f"Button {i}"
+                if not labels and not nbtn:   # no per-game labels: show the console's own button names
+                    grid = {pp for row in pnl["rows"] for pp in row}
+                    labels = {pp: nat for pp, nat in faces.items() if pp in grid and not nat.isdigit()}
                 hot, hot_name, note2 = ra_hot, cp["buttons"].get("select", "SELECT"), pause_note
             else:    # port / standalone emulator: labels keyed by ES input names
                 for name, lab in e.get("labels", {}).items():

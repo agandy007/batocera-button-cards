@@ -19,6 +19,9 @@ args = [a for a in sys.argv[1:] if not a.startswith("--")]
 M2P, MAME = args[0], args[1]
 APPLY = "--apply" in sys.argv
 HIST = sys.argv[sys.argv.index("--history") + 1] if "--history" in sys.argv else None
+ROMS = sys.argv[sys.argv.index("--roms") + 1] if "--roms" in sys.argv else None   # also check these games (one rom per line)
+args = [a for a in args if a not in (HIST, ROMS)]
+M2P, MAME = args[0], args[1]
 
 PORTS = re.compile(r"INPUT_PORTS_START\(\s*(\w+)\s*\)(.*?)INPUT_PORTS_END", re.S)
 GAME = re.compile(r"^\s*GAME\w*\s*\(\s*\w+\s*,\s*(\w+)\s*,\s*(\w+)\s*,\s*\w+\s*,\s*(\w+)\s*,", re.M)
@@ -117,7 +120,8 @@ for r in rows:
 hist = json.load(open(HIST)) if HIST else {}
 
 exact, changed, confirmed, report = {}, 0, 0, []
-for rom in sorted(mine):
+extra = {l.strip() for l in open(ROMS) if l.strip()} if ROMS else set()
+for rom in sorted(set(mine) | extra):
     pname2003, pnamenew = m2p_games.get(rom), mame_games.get(rom)
     if not pname2003 or not pnamenew:
         continue
@@ -136,7 +140,7 @@ for rom in sorted(mine):
     if names:
         exact[rom] = names
         for num, label in names.items():
-            r = mine[rom].get(num)
+            r = mine.get(rom, {}).get(num)
             if r is None or r["label"].lower() != label.lower():
                 report.append(f"{rom:10s} button {num}: '{r['label'] if r else '-'}' -> '{label}'  (MAME, by wire)")
                 changed += 1
