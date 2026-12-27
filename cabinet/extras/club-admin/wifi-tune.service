@@ -1,0 +1,41 @@
+#!/bin/sh
+# Batocera service: steadier Intel Wi-Fi (iwlwifi) on the cabinet.
+# The cab's Intel 9260/9560 card crashed its firmware 71 times in 9 hours under heavy downloads
+# ("iwlwifi: Device error - SW reset"). This loads the driver with the usual workarounds:
+#   bt_coex_active=0  stop sharing the radio with Bluetooth (the cab uses no Bluetooth controllers)
+#   disable_11ac=1    802.11n instead of 802.11ac/80 MHz (still ~300 Mbit/s); the crashes were "queue stuck" asserts
+#   swcrypto=1        encrypt in software instead of the card's firmware
+# (11n_disable=2 alone was tried first on 2026-12-15 and did not stop the crashes.)
+# Batocera forgets /etc changes on reboot, so this runs at every boot. Reloading drops Wi-Fi for ~10 seconds.
+# Install as /userdata/system/services/wifi_tune, then: batocera-services enable wifi_tune
+# Undo: batocera-services disable wifi_tune, then reboot.
+CONF=/etc/modprobe.d/zz-club-iwlwifi.conf
+OPTS="bt_coex_active=0 disable_11ac=1 swcrypto=1"
+LOG=/userdata/system/logs/wifi-watchdog.log
+
+tuned() {
+  [ "$(cat /sys/module/iwlwifi/parameters/bt_coex_active 2>/dev/null)" = "N" ] &&
+  [ "$(cat /sys/module/iwlwifi/parameters/disable_11ac 2>/dev/null)" = "Y" ] &&
+  [ "$(cat /sys/module/iwlwifi/parameters/swcrypto 2>/dev/null)" = "1" ]
+}
+
+case "$1" in
+  start)
+    echo "options iwlwifi $OPTS" > "$CONF"
+    lsmod | grep -q "^iwlwifi" || exit 0     # no Intel Wi-Fi in this box
+    tuned && { echo "already tuned"; exit 0; }
+    echo "$(date '+%F %T') wifi_tune: reloading iwlwifi with $OPTS" >> "$LOG"
+    modprobe -r iwlmvm iwlwifi
+    sleep 2
+    modprobe iwlwifi
+    for i in $(seq 1 20); do [ -d /sys/class/net/wlan0 ] && break; sleep 1; done
+    sleep 3
+    batocera-wifi connect "$(batocera-settings-get wifi.ssid)" >/dev/null 2>&1
+    tuned && echo "tuned" || echo "reload failed" ;;
+  stop)
+    rm -f "$CONF"
+    echo "takes effect after a reboot" ;;
+  status)
+    tuned && echo "tuned ($OPTS)" || echo "default driver settings"
+    echo "firmware resets since boot: $(dmesg | grep -c 'Device error - SW reset')" ;;
+esac

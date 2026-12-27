@@ -1,0 +1,22 @@
+#!/bin/sh
+# Batocera service: public-space lockdown. SSH accepts keys only (no passwords).
+# Needs a key in /userdata/system/.ssh/authorized_keys first (ssh-copy-id root@<cabinet>).
+# Enable: batocera-services enable lockdown   Undo: batocera-services disable lockdown, then reboot.
+restart_listener() {
+  pid=$(cat /var/run/dropbear.pid 2>/dev/null)
+  [ -n "$pid" ] && kill "$pid" 2>/dev/null   # only the listener; open sessions stay up
+  sleep 1
+  . /etc/default/dropbear
+  start-stop-daemon -S -q -p /var/run/dropbear.pid --exec /usr/sbin/dropbear -- $DROPBEAR_ARGS -R
+}
+case "$1" in
+  start)
+    if [ ! -s /userdata/system/.ssh/authorized_keys ]; then echo "no SSH key installed - leaving passwords on"; exit 0; fi
+    echo 'DROPBEAR_ARGS="-W 204800 -s"' > /etc/default/dropbear
+    restart_listener ;;
+  stop)
+    echo 'DROPBEAR_ARGS="-W 204800"' > /etc/default/dropbear
+    restart_listener ;;
+  status)
+    ps -o args= -p "$(cat /var/run/dropbear.pid 2>/dev/null)" 2>/dev/null | grep -q -- " -s" && echo "key-only" || echo "passwords allowed" ;;
+esac

@@ -1,0 +1,81 @@
+#!/bin/sh
+# Batocera service: keep an unattended cabinet on Wi-Fi.
+# Every 30 s it pings the router. After 2 minutes without an answer it reconnects to the saved network,
+# after 4 minutes it restarts the network manager, and after 20 minutes it reboots the box: only when nobody
+# is playing, and only after EmulationStation has quit cleanly so game lists and scrape results are saved.
+# Does nothing while the cabinet has a wired connection or Wi-Fi is turned off.
+# Install as /userdata/system/services/wifi_watchdog, then: batocera-services enable wifi_watchdog
+PIDF=/var/run/wifi-watchdog.pid
+LOG=/userdata/system/logs/wifi-watchdog.log
+GWF=/userdata/system/club/last-gateway
+
+log() {
+  [ -f "$LOG" ] && [ "$(wc -c < "$LOG")" -gt 200000 ] && mv "$LOG" "$LOG.old"
+  echo "$(date '+%F %T') $*" >> "$LOG"
+}
+
+gateway() {
+  gw=$(ip route show default 2>/dev/null | awk '/default/ {print $3; exit}')
+  if [ -n "$gw" ]; then
+    [ "$(cat "$GWF" 2>/dev/null)" = "$gw" ] || echo "$gw" > "$GWF"
+    echo "$gw"
+  else
+    cat "$GWF" 2>/dev/null
+  fi
+}
+
+online() {
+  gw=$(gateway)
+  [ -n "$gw" ] || return 1
+  ping -c 2 -W 3 "$gw" >/dev/null 2>&1
+}
+
+clean_reboot() {
+  if pgrep -f "[e]mulatorlauncher -" >/dev/null; then log "offline, but a game is running - not rebooting"; return 1; fi
+  log "offline for 20 minutes - quitting EmulationStation cleanly and rebooting"
+  emulationstation-standalone --stop-rebooting 2>/dev/null
+  curl -s -m 5 http://127.0.0.1:1234/quit >/dev/null 2>&1
+  for i in $(seq 1 60); do pidof emulationstation >/dev/null || break; sleep 1; done
+  sync
+  reboot
+}
+
+loop() {
+  fails=0
+  while true; do
+    if [ "$(batocera-settings-get wifi.enabled 2>/dev/null)" != "1" ] || [ "$(cat /sys/class/net/eth0/carrier 2>/dev/null)" = "1" ]; then
+      fails=0
+    elif online; then
+      [ "$fails" -ge 4 ] && log "back online after $((fails / 2)) minutes"
+      fails=0
+    else
+      fails=$((fails + 1))
+      case "$fails" in
+        4)  log "router not answering for 2 minutes - reconnecting to $(batocera-settings-get wifi.ssid)"
+            batocera-wifi connect "$(batocera-settings-get wifi.ssid)" >/dev/null 2>&1 ;;
+        8)  log "still offline - restarting the network manager"
+            /etc/init.d/S08connman restart >/dev/null 2>&1 ;;
+        16) log "still offline - restarting the network manager again"
+            /etc/init.d/S08connman restart >/dev/null 2>&1 ;;
+        40) clean_reboot || fails=17 ;;   # a game is running: keep trying to reconnect, check again in ~12 minutes
+        *)  [ "$fails" -gt 16 ] && [ $((fails % 8)) -eq 0 ] && batocera-wifi connect "$(batocera-settings-get wifi.ssid)" >/dev/null 2>&1 ;;
+      esac
+    fi
+    sleep 30
+  done
+}
+
+case "$1" in
+  start)
+    if [ -f "$PIDF" ] && kill -0 "$(cat "$PIDF")" 2>/dev/null; then echo "already running"; exit 0; fi
+    loop </dev/null >/dev/null 2>&1 &
+    echo $! > "$PIDF"
+    log "watchdog started" ;;
+  stop)
+    [ -f "$PIDF" ] && kill "$(cat "$PIDF")" 2>/dev/null
+    rm -f "$PIDF"
+    log "watchdog stopped" ;;
+  status)
+    if [ -f "$PIDF" ] && kill -0 "$(cat "$PIDF")" 2>/dev/null; then echo "running"; else echo "stopped"; fi
+    tail -3 "$LOG" 2>/dev/null ;;
+esac

@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Vibe Coding Club · Cabinet</title>
+<style>
+:root{--bg:#0e0e14;--card:#1a1a25;--line:#2c2c3c;--text:#ececf2;--dim:#9a9ab0;--accent:#ffb300;--red:#e53935;--blue:#1e88e5;--green:#43a047}
+*{box-sizing:border-box}body{margin:0;font:16px/1.45 system-ui,-apple-system,Segoe UI,sans-serif;background:var(--bg);color:var(--text)}
+header{display:flex;align-items:center;gap:12px;padding:14px 18px;border-bottom:1px solid var(--line);position:sticky;top:0;background:var(--bg);z-index:2}
+header h1{font-size:18px;margin:0;flex:1}#hlogo{height:40px;max-width:120px;object-fit:contain}
+.logoph{border:2px dashed #666;color:#888;font:700 11px system-ui;padding:0 10px;height:36px;display:grid;place-items:center;border-radius:6px;white-space:nowrap}header small{color:var(--dim)}
+nav{display:flex;gap:6px;padding:10px 14px;overflow-x:auto;border-bottom:1px solid var(--line)}
+nav button{background:none;border:1px solid var(--line);color:var(--dim);padding:8px 14px;border-radius:999px;white-space:nowrap;cursor:pointer;font-size:15px}
+nav button.on{background:var(--accent);color:#000;border-color:var(--accent);font-weight:700}
+main{max-width:980px;margin:0 auto;padding:16px}
+section{display:none}section.on{display:block}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;margin-bottom:14px}
+h2{font-size:17px;margin:0 0 10px}h3{font-size:15px;margin:14px 0 6px;color:var(--dim)}
+label{display:block;color:var(--dim);font-size:14px;margin:10px 0 4px}
+input,select,textarea{width:100%;padding:10px;border-radius:9px;border:1px solid var(--line);background:#101018;color:var(--text);font:inherit}
+textarea{min-height:110px}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:10px}@media(max-width:620px){.row{grid-template-columns:1fr}}
+.btn{display:inline-block;background:var(--accent);color:#000;border:0;padding:10px 16px;border-radius:9px;font-weight:700;cursor:pointer;font-size:15px;margin-top:12px}
+.btn.ghost{background:none;color:var(--text);border:1px solid var(--line);font-weight:500}.btn.danger{background:var(--red);color:#fff}
+.btn:disabled{opacity:.5}
+.list>div{display:flex;gap:10px;align-items:center;padding:10px 0;border-top:1px solid var(--line)}
+.list>div:first-child{border-top:0}.grow{flex:1;min-width:0}.dim{color:var(--dim);font-size:14px}
+.pill{font-size:12px;padding:2px 8px;border-radius:999px;background:#2a2a3a;color:var(--dim)}.pill.live{background:var(--green);color:#fff}
+.slides{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:10px}.slides img{width:100%;border-radius:8px;border:1px solid var(--line)}
+.games{max-height:60vh;overflow:auto;border:1px solid var(--line);border-radius:10px}
+.games label{display:flex;gap:10px;align-items:center;margin:0;padding:9px 12px;border-top:1px solid var(--line);color:var(--text);cursor:pointer}
+.games input{width:auto}.games .sys{margin-left:auto;font-size:12px;color:var(--dim)}
+#toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);background:#000;border:1px solid var(--accent);padding:10px 16px;border-radius:10px;display:none;max-width:90vw;z-index:9}
+.bar{height:8px;background:#222;border-radius:4px;overflow:hidden;margin-top:8px;display:none}.bar>i{display:block;height:100%;background:var(--accent);width:0}
+.switch{display:flex;align-items:center;gap:10px;margin-top:10px}.switch input{width:auto;transform:scale(1.4)}
+.warn{border-color:var(--accent)}
+</style>
+</head>
+<body>
+<header><span id="logoSlot" class="logoph" title="Club logo goes here - upload it on the Media tab">CLUB LOGO</span><h1>Vibe Coding Club · Cabinet</h1><small id="ip"></small><button class="btn ghost" style="margin:0" onclick="logout()">Sign out</button></header>
+<nav id="tabs">
+  <button data-t="ann" class="on">📣 Announcements</button>
+  <button data-t="picks">🎮 Club Picks</button>
+  <button data-t="media">🎵 Media &amp; Theme</button>
+  <button data-t="kiosk">🔒 Kiosk &amp; Status</button>
+</nav>
+<main>
+<div class="card warn" id="pendingBox" style="display:none"><b>Changes waiting.</b> <span class="dim">Kiosk, theme, picks and idle settings take effect when the cabinet menu restarts (about 30 s, only when nobody is playing).</span><br>
+<button class="btn" onclick="apply()">Apply &amp; restart menu</button></div>
+
+<section id="ann" class="on">
+  <div class="card">
+    <h2 id="annHead">New announcement</h2>
+    <input type="hidden" id="a_id">
+    <label>Title</label><input id="a_title" maxlength="80" placeholder="Hack night: build a game in 2 hours">
+    <div class="row">
+      <div><label>Type</label><select id="a_kind"><option value="meeting">Meeting</option><option value="event">Event</option><option value="news">News</option></select></div>
+      <div><label>When (optional)</label><input id="a_when" type="datetime-local"></div>
+    </div>
+    <label>Where (optional)</label><input id="a_where" maxlength="80" placeholder="Library lab 204">
+    <label>Details</label><textarea id="a_body" maxlength="600" placeholder="Bring a laptop. Pizza provided. Everyone welcome!"></textarea>
+    <div class="row">
+      <div><label>Show from (optional)</label><input id="a_start" type="datetime-local"></div>
+      <div><label>Stop showing after (optional)</label><input id="a_end" type="datetime-local"></div>
+    </div>
+    <label>Picture (optional)</label><input id="a_img" type="file" accept="image/*"><input type="hidden" id="a_image">
+    <div class="bar" id="a_bar"><i></i></div>
+    <button class="btn" onclick="saveAnn()">Publish</button> <button class="btn ghost" onclick="clearAnn()">Clear</button>
+  </div>
+  <div class="card"><h2>Posted</h2><div class="list" id="annList"></div></div>
+  <div class="card"><h2>What the cabinet shows when idle</h2><p class="dim">The main screen cycles these after the idle time; the small screen shows them too.</p><div class="slides" id="slides"></div></div>
+</section>
+
+<section id="picks">
+  <div class="card">
+    <h2>Club Picks <span class="dim" id="pickCount"></span></h2>
+    <p class="dim">In kiosk mode only these games are shown. Tip: 20–60 well-known 1–2 player games work best.</p>
+    <div class="row"><input id="g_q" placeholder="Search games…" oninput="drawGames()"><select id="g_sys" onchange="drawGames()"><option value="">All systems</option></select></div>
+    <div class="switch"><input type="checkbox" id="g_only" onchange="drawGames()"><span>Show only picked</span></div>
+    <div class="games" id="games" style="margin-top:10px"></div>
+    <button class="btn" onclick="savePicks()">Save picks</button>
+  </div>
+</section>
+
+<section id="media">
+  <div class="card"><h2>Club logo</h2>
+    <p class="dim">Shows in the corner of every idle slide and on this page. Until one is uploaded, a "CLUB LOGO" placeholder box is shown. A square-ish PNG with a transparent background looks best.</p>
+    <input type="file" id="logoFile" accept=".png,.jpg,.jpeg,.webp"><div class="bar" id="logoBar"><i></i></div>
+    <button class="btn ghost" onclick="upLogo()">Upload logo</button> <button class="btn danger" id="logoDel" onclick="delLogo()" style="display:none">Remove logo</button>
+  </div>
+  <div class="card"><h2>Theme</h2>
+    <label>Menu theme</label><select id="theme" onchange="setState({theme:this.value})"></select>
+    <label>Add a theme (.zip of an EmulationStation/Batocera theme)</label><input type="file" id="themeZip" accept=".zip">
+    <div class="bar" id="themeBar"><i></i></div><button class="btn ghost" onclick="upTheme()">Upload theme</button>
+  </div>
+  <div id="mediaCards"></div>
+  <div class="card"><h2>Attract mode (when nobody is playing)</h2>
+    <p class="dim">After the idle time, the main screen plays a random mix of what's ticked below. The 5" screen always shows the announcements. Club videos and announcements are repeated so they make up at least a third of the mix. Changes take effect after "Apply &amp; restart menu".</p>
+    <div class="switch"><input type="checkbox" id="attract_club" onchange="setState({attract_club:this.checked})"><span>Club videos (upload them above under "Idle videos")</span></div>
+    <div class="switch"><input type="checkbox" id="attract_slides" onchange="setState({attract_slides:this.checked})"><span>Announcements (each shows for 10 seconds)</span></div>
+    <div class="switch"><input type="checkbox" id="attract_games" onchange="setState({attract_games:this.checked})"><span>Game clips of the Club Picks</span></div>
+    <div class="switch"><input type="checkbox" id="attract_sound" onchange="setState({attract_sound:this.checked})"><span>Play the videos' sound</span></div>
+    <p class="dim" id="attractInfo"></p>
+  </div>
+  <div class="card"><h2>Music</h2><div class="switch"><input type="checkbox" id="bgmusic" onchange="setState({bgmusic:this.checked})"><span>Play background music in the menus</span></div></div>
+</section>
+
+<section id="kiosk">
+  <div class="card"><h2>Now</h2><div id="status" class="dim">…</div><button class="btn ghost" onclick="exitGame()">Exit the running game</button></div>
+  <div class="card"><h2>Kiosk mode</h2>
+    <p class="dim">Kiosk mode hides settings, quit and everything except Club Picks. Players can still exit a game (hold the side coin button + Player 1).</p>
+    <div class="switch"><input type="checkbox" id="kioskOn" onchange="setState({kiosk:this.checked})"><span>Kiosk mode on</span></div>
+    <label>Unlock code (typed on the joystick/buttons in the menu): u d l r = stick, a b x y = buttons</label>
+    <input id="passkey" maxlength="16" placeholder="e.g. uuddlrlrba"><button class="btn ghost" onclick="setState({passkey:document.getElementById('passkey').value})">Save code</button>
+    <label>Idle slideshow starts after (minutes)</label><input id="idle" type="number" min="1" max="60"><button class="btn ghost" onclick="setState({idle_minutes:+document.getElementById('idle').value})">Save</button>
+  </div>
+</section>
+</main>
+<div id="toast"></div>
+<script>
+const CSRF="__CSRF__";
+const $=id=>document.getElementById(id);
+function toast(t,ms=3500){const e=$('toast');e.textContent=t;e.style.display='block';clearTimeout(e._t);e._t=setTimeout(()=>e.style.display='none',ms)}
+async function api(path,body){const r=await fetch(path,body===undefined?{}:{method:'POST',headers:{'Content-Type':'application/json','X-CSRF':CSRF},body:JSON.stringify(body)});
+  if(r.status==401){location='/login';throw 0}const j=await r.json().catch(()=>({}));if(!r.ok){toast(j.error||'Something went wrong');throw j}return j}
+function esc(s){return String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]))}
+document.querySelectorAll('#tabs button').forEach(b=>b.onclick=()=>{document.querySelectorAll('#tabs button,section').forEach(x=>x.classList.remove('on'));b.classList.add('on');$(b.dataset.t).classList.add('on')});
+function upload(file,kind,bar){return new Promise((ok,bad)=>{const x=new XMLHttpRequest();x.open('POST',`/api/upload?kind=${kind}&name=${encodeURIComponent(file.name)}`);
+  x.setRequestHeader('X-CSRF',CSRF);const b=$(bar);if(b){b.style.display='block';x.upload.onprogress=e=>b.firstChild.style.width=(100*e.loaded/e.total)+'%'}
+  x.onload=()=>{if(b)b.style.display='none';const j=JSON.parse(x.responseText||'{}');x.status==200?ok(j):(toast(j.error||'Upload failed'),bad(j))};x.onerror=()=>{toast('Upload failed');bad()};x.send(file)})}
+// status
+async function status(){const s=await api('/api/status');$('ip').textContent=`http://${s.ip}:${location.port||80}`;
+  $('status').innerHTML=(s.playing?`Playing: <b>${esc(s.playing)}</b>`:'Nobody is playing right now.')+`<br>Club Picks: ${s.picks} games · Kiosk: ${s.applied?.state?.kiosk?'on':'off'}`+(s.applying?' · <b>applying changes…</b>':'');
+  $('pendingBox').style.display=s.pending&&!s.applying?'block':'none';
+  $('kioskOn').checked=s.state.kiosk;$('passkey').value=s.state.passkey;$('idle').value=s.state.idle_minutes;$('bgmusic').checked=s.state.bgmusic;
+  for(const k of ['attract_games','attract_club','attract_slides','attract_sound'])$(k).checked=s.state[k];
+  $('attractInfo').textContent=`In the mix now: ${s.attract.club} club video/announcement clip(s), ${s.attract.games} game clip(s).`+(s.attract.games==0&&s.state.attract_games?' (Game clips appear once the Club Picks have scraped videos.)':'');
+  $('theme').innerHTML=s.themes.map(t=>`<option ${t==(s.state.theme||s.theme_now)?'selected':''}>${esc(t)}</option>`).join('')}
+async function setState(o){const r=await api('/api/state',o);toast('Saved – press “Apply & restart menu” to use it');status()}
+async function apply(){const r=await api('/api/apply',{});toast(r.note,6000);setTimeout(status,3000);setTimeout(status,40000)}
+async function exitGame(){if(confirm('Exit the game being played?')){await api('/api/exitgame',{});toast('Sent');setTimeout(status,3000)}}
+async function logout(){await api('/api/logout',{});location='/login'}
+// announcements
+let A=[];async function anns(){const a=A=await api('/api/announcements');a.sort((x,y)=>(y.updated||'').localeCompare(x.updated||''));
+  $('annList').innerHTML=a.length?a.map(x=>`<div><div class="grow"><b>${esc(x.title)}</b> <span class="pill ${x.active?'live':''}">${x.active?'showing':'not showing'}</span><div class="dim">${esc(x.kind)} ${esc((x.when||'').replace('T',' '))} ${esc(x.where)}</div></div>
+   <button class="btn ghost" style="margin:0" onclick="editAnn(A[${a.indexOf(x)}])">Edit</button><button class="btn danger" style="margin:0" onclick="delAnn(A[${a.indexOf(x)}].id)">Delete</button></div>`).join(''):'<p class="dim">Nothing posted yet.</p>';
+  const s=await api('/api/slides');$('slides').innerHTML=s.map(f=>`<img loading="lazy" src="/slide/${encodeURIComponent(f)}?${Date.now()}">`).join('')}
+const F=['id','title','kind','when','where','body','start','end','image'];
+function clearAnn(){F.forEach(k=>$('a_'+k).value='');$('a_kind').value='meeting';$('a_img').value='';$('annHead').textContent='New announcement'}
+function editAnn(x){F.forEach(k=>$('a_'+k).value=x[k]||'');$('annHead').textContent='Edit announcement';scrollTo(0,0)}
+async function saveAnn(){const f=$('a_img').files[0];if(f){const r=await upload(f,'image','a_bar');$('a_image').value=r.name}
+  const o={};F.forEach(k=>o[k]=$('a_'+k).value);const r=await api('/api/announcement',o);toast(`Published – ${r.active} showing on the cabinet`);clearAnn();anns()}
+async function delAnn(id){if(confirm('Delete this announcement?')){await api('/api/announcement/delete',{id});anns()}}
+// games
+let G=[];async function games(){G=await api('/api/games');const sys=[...new Set(G.map(g=>g.system))].sort();
+  $('g_sys').innerHTML='<option value="">All systems</option>'+sys.map(s=>`<option>${esc(s)}</option>`).join('');drawGames()}
+function drawGames(){const q=$('g_q').value.toLowerCase(),s=$('g_sys').value,only=$('g_only').checked;
+  const list=G.filter(g=>(!s||g.system==s)&&(!only||g.pick)&&(!q||g.title.toLowerCase().includes(q))).slice(0,400);
+  $('games').innerHTML=list.map(g=>`<label><input type="checkbox" ${g.pick?'checked':''} onchange="G[${G.indexOf(g)}].pick=this.checked;count()"><span>${esc(g.title)}</span><span class="sys">${esc(g.system)}</span></label>`).join('')||'<p class="dim" style="padding:10px">No matches.</p>';count()}
+function count(){$('pickCount').textContent=`(${G.filter(g=>g.pick).length} picked)`}
+async function savePicks(){const r=await api('/api/picks',{paths:G.filter(g=>g.pick).map(g=>g.path)});toast(`${r.count} games saved. ${r.note}`,6000);status()}
+// media
+let M={};async function media(){const m=M=await api('/api/media');$('mediaCards').innerHTML=Object.entries(m).map(([k,v])=>`<div class="card"><h2>${esc(v.label)}</h2>
+  <div class="list">${v.files.map((f,i)=>`<div><span class="grow">${esc(f.name)} <span class="dim">${f.mb} MB</span></span><button class="btn danger" style="margin:0" onclick="delMedia('${k}',M['${k}'].files[${i}].name)">Delete</button></div>`).join('')||'<p class="dim">None yet.</p>'}</div>
+  <label>Add (${v.exts.join(' ')})</label><input type="file" id="f_${k}" multiple accept="${v.exts.join(',')}"><div class="bar" id="b_${k}"><i></i></div>
+  <button class="btn ghost" onclick="upMedia('${k}')">Upload</button></div>`).join('')}
+async function upMedia(k){const fs=[...$('f_'+k).files];for(const f of fs){await upload(f,k,'b_'+k)}toast(`${fs.length} file(s) uploaded`);media()}
+async function delMedia(k,n){if(confirm('Delete '+n+'?')){await api('/api/media/delete',{kind:k,name:n});media()}}
+async function upTheme(){const f=$('themeZip').files[0];if(!f)return;const r=await upload(f,'theme','themeBar');toast('Theme added: '+r.theme);status()}
+function showLogo(has){const sl=$('logoSlot');$('logoDel').style.display=has?'':'none';
+  if(has){sl.outerHTML='<img id="logoSlot" src="/logo.png?'+Date.now()+'" alt="Club logo" style="height:40px;max-width:120px;object-fit:contain">'}
+  else if(sl.tagName=='IMG'){sl.outerHTML='<span id="logoSlot" class="logoph">CLUB LOGO</span>'}}
+async function upLogo(){const f=$('logoFile').files[0];if(!f)return;await upload(f,'logo','logoBar');toast('Logo saved - idle slides redraw in a few seconds');showLogo(true)}
+async function delLogo(){if(confirm('Remove the club logo?')){await api('/api/logo/delete',{});showLogo(false)}}
+api('/api/status').then(s=>showLogo(!!s.logo));
+status();anns();games();media();setInterval(status,15000);
+</script>
+</body>
+</html>
